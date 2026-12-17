@@ -14,6 +14,7 @@ An ESP32-based retrofit for the factory VW MCD navigation head unit in a 2003 Pa
 - [Reference material](docs/references.md)
 - [Development roadmap](docs/roadmap.md)
 - [Schematic status](hardware/schematics/README.md)
+- [A0-W1 provisional placement and wiring](hardware/wiring/A0-W1/README.md)
 
 ## Constraints
 

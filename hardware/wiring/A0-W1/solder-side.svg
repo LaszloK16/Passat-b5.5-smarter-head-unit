@@ -1,0 +1,2243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1240" viewBox="0 0 1160 1240"><title>A0-W1 Solder-side view</title><style>text{font-family:Arial,sans-serif;fill:#17212a}.head{font-size:28px;font-weight:bold}.small{font-size:13px}.ref{font-size:12px;font-weight:bold}.pin{font-size:8px}.grid{fill:#fff;stroke:#cbd5e1;stroke-width:.7}.body{fill:#f1f5f9;fill-opacity:.88;stroke:#475569;stroke-width:1.3}.wire{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.78}.endpoint{fill:white;stroke:#334155;stroke-width:1.1}</style><rect width="100%" height="100%" fill="white"/><text x="35" y="40" class="head">PASSAT 3BG · A0-W1 · Solder-side view</text><text x="35" y="66" class="small">Coordinate-derived view · 39 × 39 nominal grid · 2.54 mm pitch · approximate component outlines</text><text x="35" y="88" class="small" style="fill:#b91c1c;font-weight:bold">UNVALIDATED — do not use as a released vehicle wiring plan.</text><rect x="70" y="115" width="980" height="980" rx="4" fill="#fafafa" stroke="#64748b"/>
+<circle cx="1035" cy="130" r="2" class="grid"/>
+<circle cx="1010" cy="130" r="2" class="grid"/>
+<circle cx="985" cy="130" r="2" class="grid"/>
+<circle cx="960" cy="130" r="2" class="grid"/>
+<circle cx="935" cy="130" r="2" class="grid"/>
+<circle cx="910" cy="130" r="2" class="grid"/>
+<circle cx="885" cy="130" r="2" class="grid"/>
+<circle cx="860" cy="130" r="2" class="grid"/>
+<circle cx="835" cy="130" r="2" class="grid"/>
+<circle cx="810" cy="130" r="2" class="grid"/>
+<circle cx="785" cy="130" r="2" class="grid"/>
+<circle cx="760" cy="130" r="2" class="grid"/>
+<circle cx="735" cy="130" r="2" class="grid"/>
+<circle cx="710" cy="130" r="2" class="grid"/>
+<circle cx="685" cy="130" r="2" class="grid"/>
+<circle cx="660" cy="130" r="2" class="grid"/>
+<circle cx="635" cy="130" r="2" class="grid"/>
+<circle cx="610" cy="130" r="2" class="grid"/>
+<circle cx="585" cy="130" r="2" class="grid"/>
+<circle cx="560" cy="130" r="2" class="grid"/>
+<circle cx="535" cy="130" r="2" class="grid"/>
+<circle cx="510" cy="130" r="2" class="grid"/>
+<circle cx="485" cy="130" r="2" class="grid"/>
+<circle cx="460" cy="130" r="2" class="grid"/>
+<circle cx="435" cy="130" r="2" class="grid"/>
+<circle cx="410" cy="130" r="2" class="grid"/>
+<circle cx="385" cy="130" r="2" class="grid"/>
+<circle cx="360" cy="130" r="2" class="grid"/>
+<circle cx="335" cy="130" r="2" class="grid"/>
+<circle cx="310" cy="130" r="2" class="grid"/>
+<circle cx="285" cy="130" r="2" class="grid"/>
+<circle cx="260" cy="130" r="2" class="grid"/>
+<circle cx="235" cy="130" r="2" class="grid"/>
+<circle cx="210" cy="130" r="2" class="grid"/>
+<circle cx="185" cy="130" r="2" class="grid"/>
+<circle cx="160" cy="130" r="2" class="grid"/>
+<circle cx="135" cy="130" r="2" class="grid"/>
+<circle cx="110" cy="130" r="2" class="grid"/>
+<circle cx="85" cy="130" r="2" class="grid"/>
+<text x="63" y="134" text-anchor="end" class="small">1</text>
+<circle cx="1035" cy="155" r="2" class="grid"/>
+<circle cx="1010" cy="155" r="2" class="grid"/>
+<circle cx="985" cy="155" r="2" class="grid"/>
+<circle cx="960" cy="155" r="2" class="grid"/>
+<circle cx="935" cy="155" r="2" class="grid"/>
+<circle cx="910" cy="155" r="2" class="grid"/>
+<circle cx="885" cy="155" r="2" class="grid"/>
+<circle cx="860" cy="155" r="2" class="grid"/>
+<circle cx="835" cy="155" r="2" class="grid"/>
+<circle cx="810" cy="155" r="2" class="grid"/>
+<circle cx="785" cy="155" r="2" class="grid"/>
+<circle cx="760" cy="155" r="2" class="grid"/>
+<circle cx="735" cy="155" r="2" class="grid"/>
+<circle cx="710" cy="155" r="2" class="grid"/>
+<circle cx="685" cy="155" r="2" class="grid"/>
+<circle cx="660" cy="155" r="2" class="grid"/>
+<circle cx="635" cy="155" r="2" class="grid"/>
+<circle cx="610" cy="155" r="2" class="grid"/>
+<circle cx="585" cy="155" r="2" class="grid"/>
+<circle cx="560" cy="155" r="2" class="grid"/>
+<circle cx="535" cy="155" r="2" class="grid"/>
+<circle cx="510" cy="155" r="2" class="grid"/>
+<circle cx="485" cy="155" r="2" class="grid"/>
+<circle cx="460" cy="155" r="2" class="grid"/>
+<circle cx="435" cy="155" r="2" class="grid"/>
+<circle cx="410" cy="155" r="2" class="grid"/>
+<circle cx="385" cy="155" r="2" class="grid"/>
+<circle cx="360" cy="155" r="2" class="grid"/>
+<circle cx="335" cy="155" r="2" class="grid"/>
+<circle cx="310" cy="155" r="2" class="grid"/>
+<circle cx="285" cy="155" r="2" class="grid"/>
+<circle cx="260" cy="155" r="2" class="grid"/>
+<circle cx="235" cy="155" r="2" class="grid"/>
+<circle cx="210" cy="155" r="2" class="grid"/>
+<circle cx="185" cy="155" r="2" class="grid"/>
+<circle cx="160" cy="155" r="2" class="grid"/>
+<circle cx="135" cy="155" r="2" class="grid"/>
+<circle cx="110" cy="155" r="2" class="grid"/>
+<circle cx="85" cy="155" r="2" class="grid"/>
+<text x="63" y="159" text-anchor="end" class="small">2</text>
+<circle cx="1035" cy="180" r="2" class="grid"/>
+<circle cx="1010" cy="180" r="2" class="grid"/>
+<circle cx="985" cy="180" r="2" class="grid"/>
+<circle cx="960" cy="180" r="2" class="grid"/>
+<circle cx="935" cy="180" r="2" class="grid"/>
+<circle cx="910" cy="180" r="2" class="grid"/>
+<circle cx="885" cy="180" r="2" class="grid"/>
+<circle cx="860" cy="180" r="2" class="grid"/>
+<circle cx="835" cy="180" r="2" class="grid"/>
+<circle cx="810" cy="180" r="2" class="grid"/>
+<circle cx="785" cy="180" r="2" class="grid"/>
+<circle cx="760" cy="180" r="2" class="grid"/>
+<circle cx="735" cy="180" r="2" class="grid"/>
+<circle cx="710" cy="180" r="2" class="grid"/>
+<circle cx="685" cy="180" r="2" class="grid"/>
+<circle cx="660" cy="180" r="2" class="grid"/>
+<circle cx="635" cy="180" r="2" class="grid"/>
+<circle cx="610" cy="180" r="2" class="grid"/>
+<circle cx="585" cy="180" r="2" class="grid"/>
+<circle cx="560" cy="180" r="2" class="grid"/>
+<circle cx="535" cy="180" r="2" class="grid"/>
+<circle cx="510" cy="180" r="2" class="grid"/>
+<circle cx="485" cy="180" r="2" class="grid"/>
+<circle cx="460" cy="180" r="2" class="grid"/>
+<circle cx="435" cy="180" r="2" class="grid"/>
+<circle cx="410" cy="180" r="2" class="grid"/>
+<circle cx="385" cy="180" r="2" class="grid"/>
+<circle cx="360" cy="180" r="2" class="grid"/>
+<circle cx="335" cy="180" r="2" class="grid"/>
+<circle cx="310" cy="180" r="2" class="grid"/>
+<circle cx="285" cy="180" r="2" class="grid"/>
+<circle cx="260" cy="180" r="2" class="grid"/>
+<circle cx="235" cy="180" r="2" class="grid"/>
+<circle cx="210" cy="180" r="2" class="grid"/>
+<circle cx="185" cy="180" r="2" class="grid"/>
+<circle cx="160" cy="180" r="2" class="grid"/>
+<circle cx="135" cy="180" r="2" class="grid"/>
+<circle cx="110" cy="180" r="2" class="grid"/>
+<circle cx="85" cy="180" r="2" class="grid"/>
+<text x="63" y="184" text-anchor="end" class="small">3</text>
+<circle cx="1035" cy="205" r="2" class="grid"/>
+<circle cx="1010" cy="205" r="2" class="grid"/>
+<circle cx="985" cy="205" r="2" class="grid"/>
+<circle cx="960" cy="205" r="2" class="grid"/>
+<circle cx="935" cy="205" r="2" class="grid"/>
+<circle cx="910" cy="205" r="2" class="grid"/>
+<circle cx="885" cy="205" r="2" class="grid"/>
+<circle cx="860" cy="205" r="2" class="grid"/>
+<circle cx="835" cy="205" r="2" class="grid"/>
+<circle cx="810" cy="205" r="2" class="grid"/>
+<circle cx="785" cy="205" r="2" class="grid"/>
+<circle cx="760" cy="205" r="2" class="grid"/>
+<circle cx="735" cy="205" r="2" class="grid"/>
+<circle cx="710" cy="205" r="2" class="grid"/>
+<circle cx="685" cy="205" r="2" class="grid"/>
+<circle cx="660" cy="205" r="2" class="grid"/>
+<circle cx="635" cy="205" r="2" class="grid"/>
+<circle cx="610" cy="205" r="2" class="grid"/>
+<circle cx="585" cy="205" r="2" class="grid"/>
+<circle cx="560" cy="205" r="2" class="grid"/>
+<circle cx="535" cy="205" r="2" class="grid"/>
+<circle cx="510" cy="205" r="2" class="grid"/>
+<circle cx="485" cy="205" r="2" class="grid"/>
+<circle cx="460" cy="205" r="2" class="grid"/>
+<circle cx="435" cy="205" r="2" class="grid"/>
+<circle cx="410" cy="205" r="2" class="grid"/>
+<circle cx="385" cy="205" r="2" class="grid"/>
+<circle cx="360" cy="205" r="2" class="grid"/>
+<circle cx="335" cy="205" r="2" class="grid"/>
+<circle cx="310" cy="205" r="2" class="grid"/>
+<circle cx="285" cy="205" r="2" class="grid"/>
+<circle cx="260" cy="205" r="2" class="grid"/>
+<circle cx="235" cy="205" r="2" class="grid"/>
+<circle cx="210" cy="205" r="2" class="grid"/>
+<circle cx="185" cy="205" r="2" class="grid"/>
+<circle cx="160" cy="205" r="2" class="grid"/>
+<circle cx="135" cy="205" r="2" class="grid"/>
+<circle cx="110" cy="205" r="2" class="grid"/>
+<circle cx="85" cy="205" r="2" class="grid"/>
+<text x="63" y="209" text-anchor="end" class="small">4</text>
+<circle cx="1035" cy="230" r="2" class="grid"/>
+<circle cx="1010" cy="230" r="2" class="grid"/>
+<circle cx="985" cy="230" r="2" class="grid"/>
+<circle cx="960" cy="230" r="2" class="grid"/>
+<circle cx="935" cy="230" r="2" class="grid"/>
+<circle cx="910" cy="230" r="2" class="grid"/>
+<circle cx="885" cy="230" r="2" class="grid"/>
+<circle cx="860" cy="230" r="2" class="grid"/>
+<circle cx="835" cy="230" r="2" class="grid"/>
+<circle cx="810" cy="230" r="2" class="grid"/>
+<circle cx="785" cy="230" r="2" class="grid"/>
+<circle cx="760" cy="230" r="2" class="grid"/>
+<circle cx="735" cy="230" r="2" class="grid"/>
+<circle cx="710" cy="230" r="2" class="grid"/>
+<circle cx="685" cy="230" r="2" class="grid"/>
+<circle cx="660" cy="230" r="2" class="grid"/>
+<circle cx="635" cy="230" r="2" class="grid"/>
+<circle cx="610" cy="230" r="2" class="grid"/>
+<circle cx="585" cy="230" r="2" class="grid"/>
+<circle cx="560" cy="230" r="2" class="grid"/>
+<circle cx="535" cy="230" r="2" class="grid"/>
+<circle cx="510" cy="230" r="2" class="grid"/>
+<circle cx="485" cy="230" r="2" class="grid"/>
+<circle cx="460" cy="230" r="2" class="grid"/>
+<circle cx="435" cy="230" r="2" class="grid"/>
+<circle cx="410" cy="230" r="2" class="grid"/>
+<circle cx="385" cy="230" r="2" class="grid"/>
+<circle cx="360" cy="230" r="2" class="grid"/>
+<circle cx="335" cy="230" r="2" class="grid"/>
+<circle cx="310" cy="230" r="2" class="grid"/>
+<circle cx="285" cy="230" r="2" class="grid"/>
+<circle cx="260" cy="230" r="2" class="grid"/>
+<circle cx="235" cy="230" r="2" class="grid"/>
+<circle cx="210" cy="230" r="2" class="grid"/>
+<circle cx="185" cy="230" r="2" class="grid"/>
+<circle cx="160" cy="230" r="2" class="grid"/>
+<circle cx="135" cy="230" r="2" class="grid"/>
+<circle cx="110" cy="230" r="2" class="grid"/>
+<circle cx="85" cy="230" r="2" class="grid"/>
+<text x="63" y="234" text-anchor="end" class="small">5</text>
+<circle cx="1035" cy="255" r="2" class="grid"/>
+<circle cx="1010" cy="255" r="2" class="grid"/>
+<circle cx="985" cy="255" r="2" class="grid"/>
+<circle cx="960" cy="255" r="2" class="grid"/>
+<circle cx="935" cy="255" r="2" class="grid"/>
+<circle cx="910" cy="255" r="2" class="grid"/>
+<circle cx="885" cy="255" r="2" class="grid"/>
+<circle cx="860" cy="255" r="2" class="grid"/>
+<circle cx="835" cy="255" r="2" class="grid"/>
+<circle cx="810" cy="255" r="2" class="grid"/>
+<circle cx="785" cy="255" r="2" class="grid"/>
+<circle cx="760" cy="255" r="2" class="grid"/>
+<circle cx="735" cy="255" r="2" class="grid"/>
+<circle cx="710" cy="255" r="2" class="grid"/>
+<circle cx="685" cy="255" r="2" class="grid"/>
+<circle cx="660" cy="255" r="2" class="grid"/>
+<circle cx="635" cy="255" r="2" class="grid"/>
+<circle cx="610" cy="255" r="2" class="grid"/>
+<circle cx="585" cy="255" r="2" class="grid"/>
+<circle cx="560" cy="255" r="2" class="grid"/>
+<circle cx="535" cy="255" r="2" class="grid"/>
+<circle cx="510" cy="255" r="2" class="grid"/>
+<circle cx="485" cy="255" r="2" class="grid"/>
+<circle cx="460" cy="255" r="2" class="grid"/>
+<circle cx="435" cy="255" r="2" class="grid"/>
+<circle cx="410" cy="255" r="2" class="grid"/>
+<circle cx="385" cy="255" r="2" class="grid"/>
+<circle cx="360" cy="255" r="2" class="grid"/>
+<circle cx="335" cy="255" r="2" class="grid"/>
+<circle cx="310" cy="255" r="2" class="grid"/>
+<circle cx="285" cy="255" r="2" class="grid"/>
+<circle cx="260" cy="255" r="2" class="grid"/>
+<circle cx="235" cy="255" r="2" class="grid"/>
+<circle cx="210" cy="255" r="2" class="grid"/>
+<circle cx="185" cy="255" r="2" class="grid"/>
+<circle cx="160" cy="255" r="2" class="grid"/>
+<circle cx="135" cy="255" r="2" class="grid"/>
+<circle cx="110" cy="255" r="2" class="grid"/>
+<circle cx="85" cy="255" r="2" class="grid"/>
+<text x="63" y="259" text-anchor="end" class="small">6</text>
+<circle cx="1035" cy="280" r="2" class="grid"/>
+<circle cx="1010" cy="280" r="2" class="grid"/>
+<circle cx="985" cy="280" r="2" class="grid"/>
+<circle cx="960" cy="280" r="2" class="grid"/>
+<circle cx="935" cy="280" r="2" class="grid"/>
+<circle cx="910" cy="280" r="2" class="grid"/>
+<circle cx="885" cy="280" r="2" class="grid"/>
+<circle cx="860" cy="280" r="2" class="grid"/>
+<circle cx="835" cy="280" r="2" class="grid"/>
+<circle cx="810" cy="280" r="2" class="grid"/>
+<circle cx="785" cy="280" r="2" class="grid"/>
+<circle cx="760" cy="280" r="2" class="grid"/>
+<circle cx="735" cy="280" r="2" class="grid"/>
+<circle cx="710" cy="280" r="2" class="grid"/>
+<circle cx="685" cy="280" r="2" class="grid"/>
+<circle cx="660" cy="280" r="2" class="grid"/>
+<circle cx="635" cy="280" r="2" class="grid"/>
+<circle cx="610" cy="280" r="2" class="grid"/>
+<circle cx="585" cy="280" r="2" class="grid"/>
+<circle cx="560" cy="280" r="2" class="grid"/>
+<circle cx="535" cy="280" r="2" class="grid"/>
+<circle cx="510" cy="280" r="2" class="grid"/>
+<circle cx="485" cy="280" r="2" class="grid"/>
+<circle cx="460" cy="280" r="2" class="grid"/>
+<circle cx="435" cy="280" r="2" class="grid"/>
+<circle cx="410" cy="280" r="2" class="grid"/>
+<circle cx="385" cy="280" r="2" class="grid"/>
+<circle cx="360" cy="280" r="2" class="grid"/>
+<circle cx="335" cy="280" r="2" class="grid"/>
+<circle cx="310" cy="280" r="2" class="grid"/>
+<circle cx="285" cy="280" r="2" class="grid"/>
+<circle cx="260" cy="280" r="2" class="grid"/>
+<circle cx="235" cy="280" r="2" class="grid"/>
+<circle cx="210" cy="280" r="2" class="grid"/>
+<circle cx="185" cy="280" r="2" class="grid"/>
+<circle cx="160" cy="280" r="2" class="grid"/>
+<circle cx="135" cy="280" r="2" class="grid"/>
+<circle cx="110" cy="280" r="2" class="grid"/>
+<circle cx="85" cy="280" r="2" class="grid"/>
+<text x="63" y="284" text-anchor="end" class="small">7</text>
+<circle cx="1035" cy="305" r="2" class="grid"/>
+<circle cx="1010" cy="305" r="2" class="grid"/>
+<circle cx="985" cy="305" r="2" class="grid"/>
+<circle cx="960" cy="305" r="2" class="grid"/>
+<circle cx="935" cy="305" r="2" class="grid"/>
+<circle cx="910" cy="305" r="2" class="grid"/>
+<circle cx="885" cy="305" r="2" class="grid"/>
+<circle cx="860" cy="305" r="2" class="grid"/>
+<circle cx="835" cy="305" r="2" class="grid"/>
+<circle cx="810" cy="305" r="2" class="grid"/>
+<circle cx="785" cy="305" r="2" class="grid"/>
+<circle cx="760" cy="305" r="2" class="grid"/>
+<circle cx="735" cy="305" r="2" class="grid"/>
+<circle cx="710" cy="305" r="2" class="grid"/>
+<circle cx="685" cy="305" r="2" class="grid"/>
+<circle cx="660" cy="305" r="2" class="grid"/>
+<circle cx="635" cy="305" r="2" class="grid"/>
+<circle cx="610" cy="305" r="2" class="grid"/>
+<circle cx="585" cy="305" r="2" class="grid"/>
+<circle cx="560" cy="305" r="2" class="grid"/>
+<circle cx="535" cy="305" r="2" class="grid"/>
+<circle cx="510" cy="305" r="2" class="grid"/>
+<circle cx="485" cy="305" r="2" class="grid"/>
+<circle cx="460" cy="305" r="2" class="grid"/>
+<circle cx="435" cy="305" r="2" class="grid"/>
+<circle cx="410" cy="305" r="2" class="grid"/>
+<circle cx="385" cy="305" r="2" class="grid"/>
+<circle cx="360" cy="305" r="2" class="grid"/>
+<circle cx="335" cy="305" r="2" class="grid"/>
+<circle cx="310" cy="305" r="2" class="grid"/>
+<circle cx="285" cy="305" r="2" class="grid"/>
+<circle cx="260" cy="305" r="2" class="grid"/>
+<circle cx="235" cy="305" r="2" class="grid"/>
+<circle cx="210" cy="305" r="2" class="grid"/>
+<circle cx="185" cy="305" r="2" class="grid"/>
+<circle cx="160" cy="305" r="2" class="grid"/>
+<circle cx="135" cy="305" r="2" class="grid"/>
+<circle cx="110" cy="305" r="2" class="grid"/>
+<circle cx="85" cy="305" r="2" class="grid"/>
+<text x="63" y="309" text-anchor="end" class="small">8</text>
+<circle cx="1035" cy="330" r="2" class="grid"/>
+<circle cx="1010" cy="330" r="2" class="grid"/>
+<circle cx="985" cy="330" r="2" class="grid"/>
+<circle cx="960" cy="330" r="2" class="grid"/>
+<circle cx="935" cy="330" r="2" class="grid"/>
+<circle cx="910" cy="330" r="2" class="grid"/>
+<circle cx="885" cy="330" r="2" class="grid"/>
+<circle cx="860" cy="330" r="2" class="grid"/>
+<circle cx="835" cy="330" r="2" class="grid"/>
+<circle cx="810" cy="330" r="2" class="grid"/>
+<circle cx="785" cy="330" r="2" class="grid"/>
+<circle cx="760" cy="330" r="2" class="grid"/>
+<circle cx="735" cy="330" r="2" class="grid"/>
+<circle cx="710" cy="330" r="2" class="grid"/>
+<circle cx="685" cy="330" r="2" class="grid"/>
+<circle cx="660" cy="330" r="2" class="grid"/>
+<circle cx="635" cy="330" r="2" class="grid"/>
+<circle cx="610" cy="330" r="2" class="grid"/>
+<circle cx="585" cy="330" r="2" class="grid"/>
+<circle cx="560" cy="330" r="2" class="grid"/>
+<circle cx="535" cy="330" r="2" class="grid"/>
+<circle cx="510" cy="330" r="2" class="grid"/>
+<circle cx="485" cy="330" r="2" class="grid"/>
+<circle cx="460" cy="330" r="2" class="grid"/>
+<circle cx="435" cy="330" r="2" class="grid"/>
+<circle cx="410" cy="330" r="2" class="grid"/>
+<circle cx="385" cy="330" r="2" class="grid"/>
+<circle cx="360" cy="330" r="2" class="grid"/>
+<circle cx="335" cy="330" r="2" class="grid"/>
+<circle cx="310" cy="330" r="2" class="grid"/>
+<circle cx="285" cy="330" r="2" class="grid"/>
+<circle cx="260" cy="330" r="2" class="grid"/>
+<circle cx="235" cy="330" r="2" class="grid"/>
+<circle cx="210" cy="330" r="2" class="grid"/>
+<circle cx="185" cy="330" r="2" class="grid"/>
+<circle cx="160" cy="330" r="2" class="grid"/>
+<circle cx="135" cy="330" r="2" class="grid"/>
+<circle cx="110" cy="330" r="2" class="grid"/>
+<circle cx="85" cy="330" r="2" class="grid"/>
+<text x="63" y="334" text-anchor="end" class="small">9</text>
+<circle cx="1035" cy="355" r="2" class="grid"/>
+<circle cx="1010" cy="355" r="2" class="grid"/>
+<circle cx="985" cy="355" r="2" class="grid"/>
+<circle cx="960" cy="355" r="2" class="grid"/>
+<circle cx="935" cy="355" r="2" class="grid"/>
+<circle cx="910" cy="355" r="2" class="grid"/>
+<circle cx="885" cy="355" r="2" class="grid"/>
+<circle cx="860" cy="355" r="2" class="grid"/>
+<circle cx="835" cy="355" r="2" class="grid"/>
+<circle cx="810" cy="355" r="2" class="grid"/>
+<circle cx="785" cy="355" r="2" class="grid"/>
+<circle cx="760" cy="355" r="2" class="grid"/>
+<circle cx="735" cy="355" r="2" class="grid"/>
+<circle cx="710" cy="355" r="2" class="grid"/>
+<circle cx="685" cy="355" r="2" class="grid"/>
+<circle cx="660" cy="355" r="2" class="grid"/>
+<circle cx="635" cy="355" r="2" class="grid"/>
+<circle cx="610" cy="355" r="2" class="grid"/>
+<circle cx="585" cy="355" r="2" class="grid"/>
+<circle cx="560" cy="355" r="2" class="grid"/>
+<circle cx="535" cy="355" r="2" class="grid"/>
+<circle cx="510" cy="355" r="2" class="grid"/>
+<circle cx="485" cy="355" r="2" class="grid"/>
+<circle cx="460" cy="355" r="2" class="grid"/>
+<circle cx="435" cy="355" r="2" class="grid"/>
+<circle cx="410" cy="355" r="2" class="grid"/>
+<circle cx="385" cy="355" r="2" class="grid"/>
+<circle cx="360" cy="355" r="2" class="grid"/>
+<circle cx="335" cy="355" r="2" class="grid"/>
+<circle cx="310" cy="355" r="2" class="grid"/>
+<circle cx="285" cy="355" r="2" class="grid"/>
+<circle cx="260" cy="355" r="2" class="grid"/>
+<circle cx="235" cy="355" r="2" class="grid"/>
+<circle cx="210" cy="355" r="2" class="grid"/>
+<circle cx="185" cy="355" r="2" class="grid"/>
+<circle cx="160" cy="355" r="2" class="grid"/>
+<circle cx="135" cy="355" r="2" class="grid"/>
+<circle cx="110" cy="355" r="2" class="grid"/>
+<circle cx="85" cy="355" r="2" class="grid"/>
+<text x="63" y="359" text-anchor="end" class="small">10</text>
+<circle cx="1035" cy="380" r="2" class="grid"/>
+<circle cx="1010" cy="380" r="2" class="grid"/>
+<circle cx="985" cy="380" r="2" class="grid"/>
+<circle cx="960" cy="380" r="2" class="grid"/>
+<circle cx="935" cy="380" r="2" class="grid"/>
+<circle cx="910" cy="380" r="2" class="grid"/>
+<circle cx="885" cy="380" r="2" class="grid"/>
+<circle cx="860" cy="380" r="2" class="grid"/>
+<circle cx="835" cy="380" r="2" class="grid"/>
+<circle cx="810" cy="380" r="2" class="grid"/>
+<circle cx="785" cy="380" r="2" class="grid"/>
+<circle cx="760" cy="380" r="2" class="grid"/>
+<circle cx="735" cy="380" r="2" class="grid"/>
+<circle cx="710" cy="380" r="2" class="grid"/>
+<circle cx="685" cy="380" r="2" class="grid"/>
+<circle cx="660" cy="380" r="2" class="grid"/>
+<circle cx="635" cy="380" r="2" class="grid"/>
+<circle cx="610" cy="380" r="2" class="grid"/>
+<circle cx="585" cy="380" r="2" class="grid"/>
+<circle cx="560" cy="380" r="2" class="grid"/>
+<circle cx="535" cy="380" r="2" class="grid"/>
+<circle cx="510" cy="380" r="2" class="grid"/>
+<circle cx="485" cy="380" r="2" class="grid"/>
+<circle cx="460" cy="380" r="2" class="grid"/>
+<circle cx="435" cy="380" r="2" class="grid"/>
+<circle cx="410" cy="380" r="2" class="grid"/>
+<circle cx="385" cy="380" r="2" class="grid"/>
+<circle cx="360" cy="380" r="2" class="grid"/>
+<circle cx="335" cy="380" r="2" class="grid"/>
+<circle cx="310" cy="380" r="2" class="grid"/>
+<circle cx="285" cy="380" r="2" class="grid"/>
+<circle cx="260" cy="380" r="2" class="grid"/>
+<circle cx="235" cy="380" r="2" class="grid"/>
+<circle cx="210" cy="380" r="2" class="grid"/>
+<circle cx="185" cy="380" r="2" class="grid"/>
+<circle cx="160" cy="380" r="2" class="grid"/>
+<circle cx="135" cy="380" r="2" class="grid"/>
+<circle cx="110" cy="380" r="2" class="grid"/>
+<circle cx="85" cy="380" r="2" class="grid"/>
+<text x="63" y="384" text-anchor="end" class="small">11</text>
+<circle cx="1035" cy="405" r="2" class="grid"/>
+<circle cx="1010" cy="405" r="2" class="grid"/>
+<circle cx="985" cy="405" r="2" class="grid"/>
+<circle cx="960" cy="405" r="2" class="grid"/>
+<circle cx="935" cy="405" r="2" class="grid"/>
+<circle cx="910" cy="405" r="2" class="grid"/>
+<circle cx="885" cy="405" r="2" class="grid"/>
+<circle cx="860" cy="405" r="2" class="grid"/>
+<circle cx="835" cy="405" r="2" class="grid"/>
+<circle cx="810" cy="405" r="2" class="grid"/>
+<circle cx="785" cy="405" r="2" class="grid"/>
+<circle cx="760" cy="405" r="2" class="grid"/>
+<circle cx="735" cy="405" r="2" class="grid"/>
+<circle cx="710" cy="405" r="2" class="grid"/>
+<circle cx="685" cy="405" r="2" class="grid"/>
+<circle cx="660" cy="405" r="2" class="grid"/>
+<circle cx="635" cy="405" r="2" class="grid"/>
+<circle cx="610" cy="405" r="2" class="grid"/>
+<circle cx="585" cy="405" r="2" class="grid"/>
+<circle cx="560" cy="405" r="2" class="grid"/>
+<circle cx="535" cy="405" r="2" class="grid"/>
+<circle cx="510" cy="405" r="2" class="grid"/>
+<circle cx="485" cy="405" r="2" class="grid"/>
+<circle cx="460" cy="405" r="2" class="grid"/>
+<circle cx="435" cy="405" r="2" class="grid"/>
+<circle cx="410" cy="405" r="2" class="grid"/>
+<circle cx="385" cy="405" r="2" class="grid"/>
+<circle cx="360" cy="405" r="2" class="grid"/>
+<circle cx="335" cy="405" r="2" class="grid"/>
+<circle cx="310" cy="405" r="2" class="grid"/>
+<circle cx="285" cy="405" r="2" class="grid"/>
+<circle cx="260" cy="405" r="2" class="grid"/>
+<circle cx="235" cy="405" r="2" class="grid"/>
+<circle cx="210" cy="405" r="2" class="grid"/>
+<circle cx="185" cy="405" r="2" class="grid"/>
+<circle cx="160" cy="405" r="2" class="grid"/>
+<circle cx="135" cy="405" r="2" class="grid"/>
+<circle cx="110" cy="405" r="2" class="grid"/>
+<circle cx="85" cy="405" r="2" class="grid"/>
+<text x="63" y="409" text-anchor="end" class="small">12</text>
+<circle cx="1035" cy="430" r="2" class="grid"/>
+<circle cx="1010" cy="430" r="2" class="grid"/>
+<circle cx="985" cy="430" r="2" class="grid"/>
+<circle cx="960" cy="430" r="2" class="grid"/>
+<circle cx="935" cy="430" r="2" class="grid"/>
+<circle cx="910" cy="430" r="2" class="grid"/>
+<circle cx="885" cy="430" r="2" class="grid"/>
+<circle cx="860" cy="430" r="2" class="grid"/>
+<circle cx="835" cy="430" r="2" class="grid"/>
+<circle cx="810" cy="430" r="2" class="grid"/>
+<circle cx="785" cy="430" r="2" class="grid"/>
+<circle cx="760" cy="430" r="2" class="grid"/>
+<circle cx="735" cy="430" r="2" class="grid"/>
+<circle cx="710" cy="430" r="2" class="grid"/>
+<circle cx="685" cy="430" r="2" class="grid"/>
+<circle cx="660" cy="430" r="2" class="grid"/>
+<circle cx="635" cy="430" r="2" class="grid"/>
+<circle cx="610" cy="430" r="2" class="grid"/>
+<circle cx="585" cy="430" r="2" class="grid"/>
+<circle cx="560" cy="430" r="2" class="grid"/>
+<circle cx="535" cy="430" r="2" class="grid"/>
+<circle cx="510" cy="430" r="2" class="grid"/>
+<circle cx="485" cy="430" r="2" class="grid"/>
+<circle cx="460" cy="430" r="2" class="grid"/>
+<circle cx="435" cy="430" r="2" class="grid"/>
+<circle cx="410" cy="430" r="2" class="grid"/>
+<circle cx="385" cy="430" r="2" class="grid"/>
+<circle cx="360" cy="430" r="2" class="grid"/>
+<circle cx="335" cy="430" r="2" class="grid"/>
+<circle cx="310" cy="430" r="2" class="grid"/>
+<circle cx="285" cy="430" r="2" class="grid"/>
+<circle cx="260" cy="430" r="2" class="grid"/>
+<circle cx="235" cy="430" r="2" class="grid"/>
+<circle cx="210" cy="430" r="2" class="grid"/>
+<circle cx="185" cy="430" r="2" class="grid"/>
+<circle cx="160" cy="430" r="2" class="grid"/>
+<circle cx="135" cy="430" r="2" class="grid"/>
+<circle cx="110" cy="430" r="2" class="grid"/>
+<circle cx="85" cy="430" r="2" class="grid"/>
+<text x="63" y="434" text-anchor="end" class="small">13</text>
+<circle cx="1035" cy="455" r="2" class="grid"/>
+<circle cx="1010" cy="455" r="2" class="grid"/>
+<circle cx="985" cy="455" r="2" class="grid"/>
+<circle cx="960" cy="455" r="2" class="grid"/>
+<circle cx="935" cy="455" r="2" class="grid"/>
+<circle cx="910" cy="455" r="2" class="grid"/>
+<circle cx="885" cy="455" r="2" class="grid"/>
+<circle cx="860" cy="455" r="2" class="grid"/>
+<circle cx="835" cy="455" r="2" class="grid"/>
+<circle cx="810" cy="455" r="2" class="grid"/>
+<circle cx="785" cy="455" r="2" class="grid"/>
+<circle cx="760" cy="455" r="2" class="grid"/>
+<circle cx="735" cy="455" r="2" class="grid"/>
+<circle cx="710" cy="455" r="2" class="grid"/>
+<circle cx="685" cy="455" r="2" class="grid"/>
+<circle cx="660" cy="455" r="2" class="grid"/>
+<circle cx="635" cy="455" r="2" class="grid"/>
+<circle cx="610" cy="455" r="2" class="grid"/>
+<circle cx="585" cy="455" r="2" class="grid"/>
+<circle cx="560" cy="455" r="2" class="grid"/>
+<circle cx="535" cy="455" r="2" class="grid"/>
+<circle cx="510" cy="455" r="2" class="grid"/>
+<circle cx="485" cy="455" r="2" class="grid"/>
+<circle cx="460" cy="455" r="2" class="grid"/>
+<circle cx="435" cy="455" r="2" class="grid"/>
+<circle cx="410" cy="455" r="2" class="grid"/>
+<circle cx="385" cy="455" r="2" class="grid"/>
+<circle cx="360" cy="455" r="2" class="grid"/>
+<circle cx="335" cy="455" r="2" class="grid"/>
+<circle cx="310" cy="455" r="2" class="grid"/>
+<circle cx="285" cy="455" r="2" class="grid"/>
+<circle cx="260" cy="455" r="2" class="grid"/>
+<circle cx="235" cy="455" r="2" class="grid"/>
+<circle cx="210" cy="455" r="2" class="grid"/>
+<circle cx="185" cy="455" r="2" class="grid"/>
+<circle cx="160" cy="455" r="2" class="grid"/>
+<circle cx="135" cy="455" r="2" class="grid"/>
+<circle cx="110" cy="455" r="2" class="grid"/>
+<circle cx="85" cy="455" r="2" class="grid"/>
+<text x="63" y="459" text-anchor="end" class="small">14</text>
+<circle cx="1035" cy="480" r="2" class="grid"/>
+<circle cx="1010" cy="480" r="2" class="grid"/>
+<circle cx="985" cy="480" r="2" class="grid"/>
+<circle cx="960" cy="480" r="2" class="grid"/>
+<circle cx="935" cy="480" r="2" class="grid"/>
+<circle cx="910" cy="480" r="2" class="grid"/>
+<circle cx="885" cy="480" r="2" class="grid"/>
+<circle cx="860" cy="480" r="2" class="grid"/>
+<circle cx="835" cy="480" r="2" class="grid"/>
+<circle cx="810" cy="480" r="2" class="grid"/>
+<circle cx="785" cy="480" r="2" class="grid"/>
+<circle cx="760" cy="480" r="2" class="grid"/>
+<circle cx="735" cy="480" r="2" class="grid"/>
+<circle cx="710" cy="480" r="2" class="grid"/>
+<circle cx="685" cy="480" r="2" class="grid"/>
+<circle cx="660" cy="480" r="2" class="grid"/>
+<circle cx="635" cy="480" r="2" class="grid"/>
+<circle cx="610" cy="480" r="2" class="grid"/>
+<circle cx="585" cy="480" r="2" class="grid"/>
+<circle cx="560" cy="480" r="2" class="grid"/>
+<circle cx="535" cy="480" r="2" class="grid"/>
+<circle cx="510" cy="480" r="2" class="grid"/>
+<circle cx="485" cy="480" r="2" class="grid"/>
+<circle cx="460" cy="480" r="2" class="grid"/>
+<circle cx="435" cy="480" r="2" class="grid"/>
+<circle cx="410" cy="480" r="2" class="grid"/>
+<circle cx="385" cy="480" r="2" class="grid"/>
+<circle cx="360" cy="480" r="2" class="grid"/>
+<circle cx="335" cy="480" r="2" class="grid"/>
+<circle cx="310" cy="480" r="2" class="grid"/>
+<circle cx="285" cy="480" r="2" class="grid"/>
+<circle cx="260" cy="480" r="2" class="grid"/>
+<circle cx="235" cy="480" r="2" class="grid"/>
+<circle cx="210" cy="480" r="2" class="grid"/>
+<circle cx="185" cy="480" r="2" class="grid"/>
+<circle cx="160" cy="480" r="2" class="grid"/>
+<circle cx="135" cy="480" r="2" class="grid"/>
+<circle cx="110" cy="480" r="2" class="grid"/>
+<circle cx="85" cy="480" r="2" class="grid"/>
+<text x="63" y="484" text-anchor="end" class="small">15</text>
+<circle cx="1035" cy="505" r="2" class="grid"/>
+<circle cx="1010" cy="505" r="2" class="grid"/>
+<circle cx="985" cy="505" r="2" class="grid"/>
+<circle cx="960" cy="505" r="2" class="grid"/>
+<circle cx="935" cy="505" r="2" class="grid"/>
+<circle cx="910" cy="505" r="2" class="grid"/>
+<circle cx="885" cy="505" r="2" class="grid"/>
+<circle cx="860" cy="505" r="2" class="grid"/>
+<circle cx="835" cy="505" r="2" class="grid"/>
+<circle cx="810" cy="505" r="2" class="grid"/>
+<circle cx="785" cy="505" r="2" class="grid"/>
+<circle cx="760" cy="505" r="2" class="grid"/>
+<circle cx="735" cy="505" r="2" class="grid"/>
+<circle cx="710" cy="505" r="2" class="grid"/>
+<circle cx="685" cy="505" r="2" class="grid"/>
+<circle cx="660" cy="505" r="2" class="grid"/>
+<circle cx="635" cy="505" r="2" class="grid"/>
+<circle cx="610" cy="505" r="2" class="grid"/>
+<circle cx="585" cy="505" r="2" class="grid"/>
+<circle cx="560" cy="505" r="2" class="grid"/>
+<circle cx="535" cy="505" r="2" class="grid"/>
+<circle cx="510" cy="505" r="2" class="grid"/>
+<circle cx="485" cy="505" r="2" class="grid"/>
+<circle cx="460" cy="505" r="2" class="grid"/>
+<circle cx="435" cy="505" r="2" class="grid"/>
+<circle cx="410" cy="505" r="2" class="grid"/>
+<circle cx="385" cy="505" r="2" class="grid"/>
+<circle cx="360" cy="505" r="2" class="grid"/>
+<circle cx="335" cy="505" r="2" class="grid"/>
+<circle cx="310" cy="505" r="2" class="grid"/>
+<circle cx="285" cy="505" r="2" class="grid"/>
+<circle cx="260" cy="505" r="2" class="grid"/>
+<circle cx="235" cy="505" r="2" class="grid"/>
+<circle cx="210" cy="505" r="2" class="grid"/>
+<circle cx="185" cy="505" r="2" class="grid"/>
+<circle cx="160" cy="505" r="2" class="grid"/>
+<circle cx="135" cy="505" r="2" class="grid"/>
+<circle cx="110" cy="505" r="2" class="grid"/>
+<circle cx="85" cy="505" r="2" class="grid"/>
+<text x="63" y="509" text-anchor="end" class="small">16</text>
+<circle cx="1035" cy="530" r="2" class="grid"/>
+<circle cx="1010" cy="530" r="2" class="grid"/>
+<circle cx="985" cy="530" r="2" class="grid"/>
+<circle cx="960" cy="530" r="2" class="grid"/>
+<circle cx="935" cy="530" r="2" class="grid"/>
+<circle cx="910" cy="530" r="2" class="grid"/>
+<circle cx="885" cy="530" r="2" class="grid"/>
+<circle cx="860" cy="530" r="2" class="grid"/>
+<circle cx="835" cy="530" r="2" class="grid"/>
+<circle cx="810" cy="530" r="2" class="grid"/>
+<circle cx="785" cy="530" r="2" class="grid"/>
+<circle cx="760" cy="530" r="2" class="grid"/>
+<circle cx="735" cy="530" r="2" class="grid"/>
+<circle cx="710" cy="530" r="2" class="grid"/>
+<circle cx="685" cy="530" r="2" class="grid"/>
+<circle cx="660" cy="530" r="2" class="grid"/>
+<circle cx="635" cy="530" r="2" class="grid"/>
+<circle cx="610" cy="530" r="2" class="grid"/>
+<circle cx="585" cy="530" r="2" class="grid"/>
+<circle cx="560" cy="530" r="2" class="grid"/>
+<circle cx="535" cy="530" r="2" class="grid"/>
+<circle cx="510" cy="530" r="2" class="grid"/>
+<circle cx="485" cy="530" r="2" class="grid"/>
+<circle cx="460" cy="530" r="2" class="grid"/>
+<circle cx="435" cy="530" r="2" class="grid"/>
+<circle cx="410" cy="530" r="2" class="grid"/>
+<circle cx="385" cy="530" r="2" class="grid"/>
+<circle cx="360" cy="530" r="2" class="grid"/>
+<circle cx="335" cy="530" r="2" class="grid"/>
+<circle cx="310" cy="530" r="2" class="grid"/>
+<circle cx="285" cy="530" r="2" class="grid"/>
+<circle cx="260" cy="530" r="2" class="grid"/>
+<circle cx="235" cy="530" r="2" class="grid"/>
+<circle cx="210" cy="530" r="2" class="grid"/>
+<circle cx="185" cy="530" r="2" class="grid"/>
+<circle cx="160" cy="530" r="2" class="grid"/>
+<circle cx="135" cy="530" r="2" class="grid"/>
+<circle cx="110" cy="530" r="2" class="grid"/>
+<circle cx="85" cy="530" r="2" class="grid"/>
+<text x="63" y="534" text-anchor="end" class="small">17</text>
+<circle cx="1035" cy="555" r="2" class="grid"/>
+<circle cx="1010" cy="555" r="2" class="grid"/>
+<circle cx="985" cy="555" r="2" class="grid"/>
+<circle cx="960" cy="555" r="2" class="grid"/>
+<circle cx="935" cy="555" r="2" class="grid"/>
+<circle cx="910" cy="555" r="2" class="grid"/>
+<circle cx="885" cy="555" r="2" class="grid"/>
+<circle cx="860" cy="555" r="2" class="grid"/>
+<circle cx="835" cy="555" r="2" class="grid"/>
+<circle cx="810" cy="555" r="2" class="grid"/>
+<circle cx="785" cy="555" r="2" class="grid"/>
+<circle cx="760" cy="555" r="2" class="grid"/>
+<circle cx="735" cy="555" r="2" class="grid"/>
+<circle cx="710" cy="555" r="2" class="grid"/>
+<circle cx="685" cy="555" r="2" class="grid"/>
+<circle cx="660" cy="555" r="2" class="grid"/>
+<circle cx="635" cy="555" r="2" class="grid"/>
+<circle cx="610" cy="555" r="2" class="grid"/>
+<circle cx="585" cy="555" r="2" class="grid"/>
+<circle cx="560" cy="555" r="2" class="grid"/>
+<circle cx="535" cy="555" r="2" class="grid"/>
+<circle cx="510" cy="555" r="2" class="grid"/>
+<circle cx="485" cy="555" r="2" class="grid"/>
+<circle cx="460" cy="555" r="2" class="grid"/>
+<circle cx="435" cy="555" r="2" class="grid"/>
+<circle cx="410" cy="555" r="2" class="grid"/>
+<circle cx="385" cy="555" r="2" class="grid"/>
+<circle cx="360" cy="555" r="2" class="grid"/>
+<circle cx="335" cy="555" r="2" class="grid"/>
+<circle cx="310" cy="555" r="2" class="grid"/>
+<circle cx="285" cy="555" r="2" class="grid"/>
+<circle cx="260" cy="555" r="2" class="grid"/>
+<circle cx="235" cy="555" r="2" class="grid"/>
+<circle cx="210" cy="555" r="2" class="grid"/>
+<circle cx="185" cy="555" r="2" class="grid"/>
+<circle cx="160" cy="555" r="2" class="grid"/>
+<circle cx="135" cy="555" r="2" class="grid"/>
+<circle cx="110" cy="555" r="2" class="grid"/>
+<circle cx="85" cy="555" r="2" class="grid"/>
+<text x="63" y="559" text-anchor="end" class="small">18</text>
+<circle cx="1035" cy="580" r="2" class="grid"/>
+<circle cx="1010" cy="580" r="2" class="grid"/>
+<circle cx="985" cy="580" r="2" class="grid"/>
+<circle cx="960" cy="580" r="2" class="grid"/>
+<circle cx="935" cy="580" r="2" class="grid"/>
+<circle cx="910" cy="580" r="2" class="grid"/>
+<circle cx="885" cy="580" r="2" class="grid"/>
+<circle cx="860" cy="580" r="2" class="grid"/>
+<circle cx="835" cy="580" r="2" class="grid"/>
+<circle cx="810" cy="580" r="2" class="grid"/>
+<circle cx="785" cy="580" r="2" class="grid"/>
+<circle cx="760" cy="580" r="2" class="grid"/>
+<circle cx="735" cy="580" r="2" class="grid"/>
+<circle cx="710" cy="580" r="2" class="grid"/>
+<circle cx="685" cy="580" r="2" class="grid"/>
+<circle cx="660" cy="580" r="2" class="grid"/>
+<circle cx="635" cy="580" r="2" class="grid"/>
+<circle cx="610" cy="580" r="2" class="grid"/>
+<circle cx="585" cy="580" r="2" class="grid"/>
+<circle cx="560" cy="580" r="2" class="grid"/>
+<circle cx="535" cy="580" r="2" class="grid"/>
+<circle cx="510" cy="580" r="2" class="grid"/>
+<circle cx="485" cy="580" r="2" class="grid"/>
+<circle cx="460" cy="580" r="2" class="grid"/>
+<circle cx="435" cy="580" r="2" class="grid"/>
+<circle cx="410" cy="580" r="2" class="grid"/>
+<circle cx="385" cy="580" r="2" class="grid"/>
+<circle cx="360" cy="580" r="2" class="grid"/>
+<circle cx="335" cy="580" r="2" class="grid"/>
+<circle cx="310" cy="580" r="2" class="grid"/>
+<circle cx="285" cy="580" r="2" class="grid"/>
+<circle cx="260" cy="580" r="2" class="grid"/>
+<circle cx="235" cy="580" r="2" class="grid"/>
+<circle cx="210" cy="580" r="2" class="grid"/>
+<circle cx="185" cy="580" r="2" class="grid"/>
+<circle cx="160" cy="580" r="2" class="grid"/>
+<circle cx="135" cy="580" r="2" class="grid"/>
+<circle cx="110" cy="580" r="2" class="grid"/>
+<circle cx="85" cy="580" r="2" class="grid"/>
+<text x="63" y="584" text-anchor="end" class="small">19</text>
+<circle cx="1035" cy="605" r="2" class="grid"/>
+<circle cx="1010" cy="605" r="2" class="grid"/>
+<circle cx="985" cy="605" r="2" class="grid"/>
+<circle cx="960" cy="605" r="2" class="grid"/>
+<circle cx="935" cy="605" r="2" class="grid"/>
+<circle cx="910" cy="605" r="2" class="grid"/>
+<circle cx="885" cy="605" r="2" class="grid"/>
+<circle cx="860" cy="605" r="2" class="grid"/>
+<circle cx="835" cy="605" r="2" class="grid"/>
+<circle cx="810" cy="605" r="2" class="grid"/>
+<circle cx="785" cy="605" r="2" class="grid"/>
+<circle cx="760" cy="605" r="2" class="grid"/>
+<circle cx="735" cy="605" r="2" class="grid"/>
+<circle cx="710" cy="605" r="2" class="grid"/>
+<circle cx="685" cy="605" r="2" class="grid"/>
+<circle cx="660" cy="605" r="2" class="grid"/>
+<circle cx="635" cy="605" r="2" class="grid"/>
+<circle cx="610" cy="605" r="2" class="grid"/>
+<circle cx="585" cy="605" r="2" class="grid"/>
+<circle cx="560" cy="605" r="2" class="grid"/>
+<circle cx="535" cy="605" r="2" class="grid"/>
+<circle cx="510" cy="605" r="2" class="grid"/>
+<circle cx="485" cy="605" r="2" class="grid"/>
+<circle cx="460" cy="605" r="2" class="grid"/>
+<circle cx="435" cy="605" r="2" class="grid"/>
+<circle cx="410" cy="605" r="2" class="grid"/>
+<circle cx="385" cy="605" r="2" class="grid"/>
+<circle cx="360" cy="605" r="2" class="grid"/>
+<circle cx="335" cy="605" r="2" class="grid"/>
+<circle cx="310" cy="605" r="2" class="grid"/>
+<circle cx="285" cy="605" r="2" class="grid"/>
+<circle cx="260" cy="605" r="2" class="grid"/>
+<circle cx="235" cy="605" r="2" class="grid"/>
+<circle cx="210" cy="605" r="2" class="grid"/>
+<circle cx="185" cy="605" r="2" class="grid"/>
+<circle cx="160" cy="605" r="2" class="grid"/>
+<circle cx="135" cy="605" r="2" class="grid"/>
+<circle cx="110" cy="605" r="2" class="grid"/>
+<circle cx="85" cy="605" r="2" class="grid"/>
+<text x="63" y="609" text-anchor="end" class="small">20</text>
+<circle cx="1035" cy="630" r="2" class="grid"/>
+<circle cx="1010" cy="630" r="2" class="grid"/>
+<circle cx="985" cy="630" r="2" class="grid"/>
+<circle cx="960" cy="630" r="2" class="grid"/>
+<circle cx="935" cy="630" r="2" class="grid"/>
+<circle cx="910" cy="630" r="2" class="grid"/>
+<circle cx="885" cy="630" r="2" class="grid"/>
+<circle cx="860" cy="630" r="2" class="grid"/>
+<circle cx="835" cy="630" r="2" class="grid"/>
+<circle cx="810" cy="630" r="2" class="grid"/>
+<circle cx="785" cy="630" r="2" class="grid"/>
+<circle cx="760" cy="630" r="2" class="grid"/>
+<circle cx="735" cy="630" r="2" class="grid"/>
+<circle cx="710" cy="630" r="2" class="grid"/>
+<circle cx="685" cy="630" r="2" class="grid"/>
+<circle cx="660" cy="630" r="2" class="grid"/>
+<circle cx="635" cy="630" r="2" class="grid"/>
+<circle cx="610" cy="630" r="2" class="grid"/>
+<circle cx="585" cy="630" r="2" class="grid"/>
+<circle cx="560" cy="630" r="2" class="grid"/>
+<circle cx="535" cy="630" r="2" class="grid"/>
+<circle cx="510" cy="630" r="2" class="grid"/>
+<circle cx="485" cy="630" r="2" class="grid"/>
+<circle cx="460" cy="630" r="2" class="grid"/>
+<circle cx="435" cy="630" r="2" class="grid"/>
+<circle cx="410" cy="630" r="2" class="grid"/>
+<circle cx="385" cy="630" r="2" class="grid"/>
+<circle cx="360" cy="630" r="2" class="grid"/>
+<circle cx="335" cy="630" r="2" class="grid"/>
+<circle cx="310" cy="630" r="2" class="grid"/>
+<circle cx="285" cy="630" r="2" class="grid"/>
+<circle cx="260" cy="630" r="2" class="grid"/>
+<circle cx="235" cy="630" r="2" class="grid"/>
+<circle cx="210" cy="630" r="2" class="grid"/>
+<circle cx="185" cy="630" r="2" class="grid"/>
+<circle cx="160" cy="630" r="2" class="grid"/>
+<circle cx="135" cy="630" r="2" class="grid"/>
+<circle cx="110" cy="630" r="2" class="grid"/>
+<circle cx="85" cy="630" r="2" class="grid"/>
+<text x="63" y="634" text-anchor="end" class="small">21</text>
+<circle cx="1035" cy="655" r="2" class="grid"/>
+<circle cx="1010" cy="655" r="2" class="grid"/>
+<circle cx="985" cy="655" r="2" class="grid"/>
+<circle cx="960" cy="655" r="2" class="grid"/>
+<circle cx="935" cy="655" r="2" class="grid"/>
+<circle cx="910" cy="655" r="2" class="grid"/>
+<circle cx="885" cy="655" r="2" class="grid"/>
+<circle cx="860" cy="655" r="2" class="grid"/>
+<circle cx="835" cy="655" r="2" class="grid"/>
+<circle cx="810" cy="655" r="2" class="grid"/>
+<circle cx="785" cy="655" r="2" class="grid"/>
+<circle cx="760" cy="655" r="2" class="grid"/>
+<circle cx="735" cy="655" r="2" class="grid"/>
+<circle cx="710" cy="655" r="2" class="grid"/>
+<circle cx="685" cy="655" r="2" class="grid"/>
+<circle cx="660" cy="655" r="2" class="grid"/>
+<circle cx="635" cy="655" r="2" class="grid"/>
+<circle cx="610" cy="655" r="2" class="grid"/>
+<circle cx="585" cy="655" r="2" class="grid"/>
+<circle cx="560" cy="655" r="2" class="grid"/>
+<circle cx="535" cy="655" r="2" class="grid"/>
+<circle cx="510" cy="655" r="2" class="grid"/>
+<circle cx="485" cy="655" r="2" class="grid"/>
+<circle cx="460" cy="655" r="2" class="grid"/>
+<circle cx="435" cy="655" r="2" class="grid"/>
+<circle cx="410" cy="655" r="2" class="grid"/>
+<circle cx="385" cy="655" r="2" class="grid"/>
+<circle cx="360" cy="655" r="2" class="grid"/>
+<circle cx="335" cy="655" r="2" class="grid"/>
+<circle cx="310" cy="655" r="2" class="grid"/>
+<circle cx="285" cy="655" r="2" class="grid"/>
+<circle cx="260" cy="655" r="2" class="grid"/>
+<circle cx="235" cy="655" r="2" class="grid"/>
+<circle cx="210" cy="655" r="2" class="grid"/>
+<circle cx="185" cy="655" r="2" class="grid"/>
+<circle cx="160" cy="655" r="2" class="grid"/>
+<circle cx="135" cy="655" r="2" class="grid"/>
+<circle cx="110" cy="655" r="2" class="grid"/>
+<circle cx="85" cy="655" r="2" class="grid"/>
+<text x="63" y="659" text-anchor="end" class="small">22</text>
+<circle cx="1035" cy="680" r="2" class="grid"/>
+<circle cx="1010" cy="680" r="2" class="grid"/>
+<circle cx="985" cy="680" r="2" class="grid"/>
+<circle cx="960" cy="680" r="2" class="grid"/>
+<circle cx="935" cy="680" r="2" class="grid"/>
+<circle cx="910" cy="680" r="2" class="grid"/>
+<circle cx="885" cy="680" r="2" class="grid"/>
+<circle cx="860" cy="680" r="2" class="grid"/>
+<circle cx="835" cy="680" r="2" class="grid"/>
+<circle cx="810" cy="680" r="2" class="grid"/>
+<circle cx="785" cy="680" r="2" class="grid"/>
+<circle cx="760" cy="680" r="2" class="grid"/>
+<circle cx="735" cy="680" r="2" class="grid"/>
+<circle cx="710" cy="680" r="2" class="grid"/>
+<circle cx="685" cy="680" r="2" class="grid"/>
+<circle cx="660" cy="680" r="2" class="grid"/>
+<circle cx="635" cy="680" r="2" class="grid"/>
+<circle cx="610" cy="680" r="2" class="grid"/>
+<circle cx="585" cy="680" r="2" class="grid"/>
+<circle cx="560" cy="680" r="2" class="grid"/>
+<circle cx="535" cy="680" r="2" class="grid"/>
+<circle cx="510" cy="680" r="2" class="grid"/>
+<circle cx="485" cy="680" r="2" class="grid"/>
+<circle cx="460" cy="680" r="2" class="grid"/>
+<circle cx="435" cy="680" r="2" class="grid"/>
+<circle cx="410" cy="680" r="2" class="grid"/>
+<circle cx="385" cy="680" r="2" class="grid"/>
+<circle cx="360" cy="680" r="2" class="grid"/>
+<circle cx="335" cy="680" r="2" class="grid"/>
+<circle cx="310" cy="680" r="2" class="grid"/>
+<circle cx="285" cy="680" r="2" class="grid"/>
+<circle cx="260" cy="680" r="2" class="grid"/>
+<circle cx="235" cy="680" r="2" class="grid"/>
+<circle cx="210" cy="680" r="2" class="grid"/>
+<circle cx="185" cy="680" r="2" class="grid"/>
+<circle cx="160" cy="680" r="2" class="grid"/>
+<circle cx="135" cy="680" r="2" class="grid"/>
+<circle cx="110" cy="680" r="2" class="grid"/>
+<circle cx="85" cy="680" r="2" class="grid"/>
+<text x="63" y="684" text-anchor="end" class="small">23</text>
+<circle cx="1035" cy="705" r="2" class="grid"/>
+<circle cx="1010" cy="705" r="2" class="grid"/>
+<circle cx="985" cy="705" r="2" class="grid"/>
+<circle cx="960" cy="705" r="2" class="grid"/>
+<circle cx="935" cy="705" r="2" class="grid"/>
+<circle cx="910" cy="705" r="2" class="grid"/>
+<circle cx="885" cy="705" r="2" class="grid"/>
+<circle cx="860" cy="705" r="2" class="grid"/>
+<circle cx="835" cy="705" r="2" class="grid"/>
+<circle cx="810" cy="705" r="2" class="grid"/>
+<circle cx="785" cy="705" r="2" class="grid"/>
+<circle cx="760" cy="705" r="2" class="grid"/>
+<circle cx="735" cy="705" r="2" class="grid"/>
+<circle cx="710" cy="705" r="2" class="grid"/>
+<circle cx="685" cy="705" r="2" class="grid"/>
+<circle cx="660" cy="705" r="2" class="grid"/>
+<circle cx="635" cy="705" r="2" class="grid"/>
+<circle cx="610" cy="705" r="2" class="grid"/>
+<circle cx="585" cy="705" r="2" class="grid"/>
+<circle cx="560" cy="705" r="2" class="grid"/>
+<circle cx="535" cy="705" r="2" class="grid"/>
+<circle cx="510" cy="705" r="2" class="grid"/>
+<circle cx="485" cy="705" r="2" class="grid"/>
+<circle cx="460" cy="705" r="2" class="grid"/>
+<circle cx="435" cy="705" r="2" class="grid"/>
+<circle cx="410" cy="705" r="2" class="grid"/>
+<circle cx="385" cy="705" r="2" class="grid"/>
+<circle cx="360" cy="705" r="2" class="grid"/>
+<circle cx="335" cy="705" r="2" class="grid"/>
+<circle cx="310" cy="705" r="2" class="grid"/>
+<circle cx="285" cy="705" r="2" class="grid"/>
+<circle cx="260" cy="705" r="2" class="grid"/>
+<circle cx="235" cy="705" r="2" class="grid"/>
+<circle cx="210" cy="705" r="2" class="grid"/>
+<circle cx="185" cy="705" r="2" class="grid"/>
+<circle cx="160" cy="705" r="2" class="grid"/>
+<circle cx="135" cy="705" r="2" class="grid"/>
+<circle cx="110" cy="705" r="2" class="grid"/>
+<circle cx="85" cy="705" r="2" class="grid"/>
+<text x="63" y="709" text-anchor="end" class="small">24</text>
+<circle cx="1035" cy="730" r="2" class="grid"/>
+<circle cx="1010" cy="730" r="2" class="grid"/>
+<circle cx="985" cy="730" r="2" class="grid"/>
+<circle cx="960" cy="730" r="2" class="grid"/>
+<circle cx="935" cy="730" r="2" class="grid"/>
+<circle cx="910" cy="730" r="2" class="grid"/>
+<circle cx="885" cy="730" r="2" class="grid"/>
+<circle cx="860" cy="730" r="2" class="grid"/>
+<circle cx="835" cy="730" r="2" class="grid"/>
+<circle cx="810" cy="730" r="2" class="grid"/>
+<circle cx="785" cy="730" r="2" class="grid"/>
+<circle cx="760" cy="730" r="2" class="grid"/>
+<circle cx="735" cy="730" r="2" class="grid"/>
+<circle cx="710" cy="730" r="2" class="grid"/>
+<circle cx="685" cy="730" r="2" class="grid"/>
+<circle cx="660" cy="730" r="2" class="grid"/>
+<circle cx="635" cy="730" r="2" class="grid"/>
+<circle cx="610" cy="730" r="2" class="grid"/>
+<circle cx="585" cy="730" r="2" class="grid"/>
+<circle cx="560" cy="730" r="2" class="grid"/>
+<circle cx="535" cy="730" r="2" class="grid"/>
+<circle cx="510" cy="730" r="2" class="grid"/>
+<circle cx="485" cy="730" r="2" class="grid"/>
+<circle cx="460" cy="730" r="2" class="grid"/>
+<circle cx="435" cy="730" r="2" class="grid"/>
+<circle cx="410" cy="730" r="2" class="grid"/>
+<circle cx="385" cy="730" r="2" class="grid"/>
+<circle cx="360" cy="730" r="2" class="grid"/>
+<circle cx="335" cy="730" r="2" class="grid"/>
+<circle cx="310" cy="730" r="2" class="grid"/>
+<circle cx="285" cy="730" r="2" class="grid"/>
+<circle cx="260" cy="730" r="2" class="grid"/>
+<circle cx="235" cy="730" r="2" class="grid"/>
+<circle cx="210" cy="730" r="2" class="grid"/>
+<circle cx="185" cy="730" r="2" class="grid"/>
+<circle cx="160" cy="730" r="2" class="grid"/>
+<circle cx="135" cy="730" r="2" class="grid"/>
+<circle cx="110" cy="730" r="2" class="grid"/>
+<circle cx="85" cy="730" r="2" class="grid"/>
+<text x="63" y="734" text-anchor="end" class="small">25</text>
+<circle cx="1035" cy="755" r="2" class="grid"/>
+<circle cx="1010" cy="755" r="2" class="grid"/>
+<circle cx="985" cy="755" r="2" class="grid"/>
+<circle cx="960" cy="755" r="2" class="grid"/>
+<circle cx="935" cy="755" r="2" class="grid"/>
+<circle cx="910" cy="755" r="2" class="grid"/>
+<circle cx="885" cy="755" r="2" class="grid"/>
+<circle cx="860" cy="755" r="2" class="grid"/>
+<circle cx="835" cy="755" r="2" class="grid"/>
+<circle cx="810" cy="755" r="2" class="grid"/>
+<circle cx="785" cy="755" r="2" class="grid"/>
+<circle cx="760" cy="755" r="2" class="grid"/>
+<circle cx="735" cy="755" r="2" class="grid"/>
+<circle cx="710" cy="755" r="2" class="grid"/>
+<circle cx="685" cy="755" r="2" class="grid"/>
+<circle cx="660" cy="755" r="2" class="grid"/>
+<circle cx="635" cy="755" r="2" class="grid"/>
+<circle cx="610" cy="755" r="2" class="grid"/>
+<circle cx="585" cy="755" r="2" class="grid"/>
+<circle cx="560" cy="755" r="2" class="grid"/>
+<circle cx="535" cy="755" r="2" class="grid"/>
+<circle cx="510" cy="755" r="2" class="grid"/>
+<circle cx="485" cy="755" r="2" class="grid"/>
+<circle cx="460" cy="755" r="2" class="grid"/>
+<circle cx="435" cy="755" r="2" class="grid"/>
+<circle cx="410" cy="755" r="2" class="grid"/>
+<circle cx="385" cy="755" r="2" class="grid"/>
+<circle cx="360" cy="755" r="2" class="grid"/>
+<circle cx="335" cy="755" r="2" class="grid"/>
+<circle cx="310" cy="755" r="2" class="grid"/>
+<circle cx="285" cy="755" r="2" class="grid"/>
+<circle cx="260" cy="755" r="2" class="grid"/>
+<circle cx="235" cy="755" r="2" class="grid"/>
+<circle cx="210" cy="755" r="2" class="grid"/>
+<circle cx="185" cy="755" r="2" class="grid"/>
+<circle cx="160" cy="755" r="2" class="grid"/>
+<circle cx="135" cy="755" r="2" class="grid"/>
+<circle cx="110" cy="755" r="2" class="grid"/>
+<circle cx="85" cy="755" r="2" class="grid"/>
+<text x="63" y="759" text-anchor="end" class="small">26</text>
+<circle cx="1035" cy="780" r="2" class="grid"/>
+<circle cx="1010" cy="780" r="2" class="grid"/>
+<circle cx="985" cy="780" r="2" class="grid"/>
+<circle cx="960" cy="780" r="2" class="grid"/>
+<circle cx="935" cy="780" r="2" class="grid"/>
+<circle cx="910" cy="780" r="2" class="grid"/>
+<circle cx="885" cy="780" r="2" class="grid"/>
+<circle cx="860" cy="780" r="2" class="grid"/>
+<circle cx="835" cy="780" r="2" class="grid"/>
+<circle cx="810" cy="780" r="2" class="grid"/>
+<circle cx="785" cy="780" r="2" class="grid"/>
+<circle cx="760" cy="780" r="2" class="grid"/>
+<circle cx="735" cy="780" r="2" class="grid"/>
+<circle cx="710" cy="780" r="2" class="grid"/>
+<circle cx="685" cy="780" r="2" class="grid"/>
+<circle cx="660" cy="780" r="2" class="grid"/>
+<circle cx="635" cy="780" r="2" class="grid"/>
+<circle cx="610" cy="780" r="2" class="grid"/>
+<circle cx="585" cy="780" r="2" class="grid"/>
+<circle cx="560" cy="780" r="2" class="grid"/>
+<circle cx="535" cy="780" r="2" class="grid"/>
+<circle cx="510" cy="780" r="2" class="grid"/>
+<circle cx="485" cy="780" r="2" class="grid"/>
+<circle cx="460" cy="780" r="2" class="grid"/>
+<circle cx="435" cy="780" r="2" class="grid"/>
+<circle cx="410" cy="780" r="2" class="grid"/>
+<circle cx="385" cy="780" r="2" class="grid"/>
+<circle cx="360" cy="780" r="2" class="grid"/>
+<circle cx="335" cy="780" r="2" class="grid"/>
+<circle cx="310" cy="780" r="2" class="grid"/>
+<circle cx="285" cy="780" r="2" class="grid"/>
+<circle cx="260" cy="780" r="2" class="grid"/>
+<circle cx="235" cy="780" r="2" class="grid"/>
+<circle cx="210" cy="780" r="2" class="grid"/>
+<circle cx="185" cy="780" r="2" class="grid"/>
+<circle cx="160" cy="780" r="2" class="grid"/>
+<circle cx="135" cy="780" r="2" class="grid"/>
+<circle cx="110" cy="780" r="2" class="grid"/>
+<circle cx="85" cy="780" r="2" class="grid"/>
+<text x="63" y="784" text-anchor="end" class="small">27</text>
+<circle cx="1035" cy="805" r="2" class="grid"/>
+<circle cx="1010" cy="805" r="2" class="grid"/>
+<circle cx="985" cy="805" r="2" class="grid"/>
+<circle cx="960" cy="805" r="2" class="grid"/>
+<circle cx="935" cy="805" r="2" class="grid"/>
+<circle cx="910" cy="805" r="2" class="grid"/>
+<circle cx="885" cy="805" r="2" class="grid"/>
+<circle cx="860" cy="805" r="2" class="grid"/>
+<circle cx="835" cy="805" r="2" class="grid"/>
+<circle cx="810" cy="805" r="2" class="grid"/>
+<circle cx="785" cy="805" r="2" class="grid"/>
+<circle cx="760" cy="805" r="2" class="grid"/>
+<circle cx="735" cy="805" r="2" class="grid"/>
+<circle cx="710" cy="805" r="2" class="grid"/>
+<circle cx="685" cy="805" r="2" class="grid"/>
+<circle cx="660" cy="805" r="2" class="grid"/>
+<circle cx="635" cy="805" r="2" class="grid"/>
+<circle cx="610" cy="805" r="2" class="grid"/>
+<circle cx="585" cy="805" r="2" class="grid"/>
+<circle cx="560" cy="805" r="2" class="grid"/>
+<circle cx="535" cy="805" r="2" class="grid"/>
+<circle cx="510" cy="805" r="2" class="grid"/>
+<circle cx="485" cy="805" r="2" class="grid"/>
+<circle cx="460" cy="805" r="2" class="grid"/>
+<circle cx="435" cy="805" r="2" class="grid"/>
+<circle cx="410" cy="805" r="2" class="grid"/>
+<circle cx="385" cy="805" r="2" class="grid"/>
+<circle cx="360" cy="805" r="2" class="grid"/>
+<circle cx="335" cy="805" r="2" class="grid"/>
+<circle cx="310" cy="805" r="2" class="grid"/>
+<circle cx="285" cy="805" r="2" class="grid"/>
+<circle cx="260" cy="805" r="2" class="grid"/>
+<circle cx="235" cy="805" r="2" class="grid"/>
+<circle cx="210" cy="805" r="2" class="grid"/>
+<circle cx="185" cy="805" r="2" class="grid"/>
+<circle cx="160" cy="805" r="2" class="grid"/>
+<circle cx="135" cy="805" r="2" class="grid"/>
+<circle cx="110" cy="805" r="2" class="grid"/>
+<circle cx="85" cy="805" r="2" class="grid"/>
+<text x="63" y="809" text-anchor="end" class="small">28</text>
+<circle cx="1035" cy="830" r="2" class="grid"/>
+<circle cx="1010" cy="830" r="2" class="grid"/>
+<circle cx="985" cy="830" r="2" class="grid"/>
+<circle cx="960" cy="830" r="2" class="grid"/>
+<circle cx="935" cy="830" r="2" class="grid"/>
+<circle cx="910" cy="830" r="2" class="grid"/>
+<circle cx="885" cy="830" r="2" class="grid"/>
+<circle cx="860" cy="830" r="2" class="grid"/>
+<circle cx="835" cy="830" r="2" class="grid"/>
+<circle cx="810" cy="830" r="2" class="grid"/>
+<circle cx="785" cy="830" r="2" class="grid"/>
+<circle cx="760" cy="830" r="2" class="grid"/>
+<circle cx="735" cy="830" r="2" class="grid"/>
+<circle cx="710" cy="830" r="2" class="grid"/>
+<circle cx="685" cy="830" r="2" class="grid"/>
+<circle cx="660" cy="830" r="2" class="grid"/>
+<circle cx="635" cy="830" r="2" class="grid"/>
+<circle cx="610" cy="830" r="2" class="grid"/>
+<circle cx="585" cy="830" r="2" class="grid"/>
+<circle cx="560" cy="830" r="2" class="grid"/>
+<circle cx="535" cy="830" r="2" class="grid"/>
+<circle cx="510" cy="830" r="2" class="grid"/>
+<circle cx="485" cy="830" r="2" class="grid"/>
+<circle cx="460" cy="830" r="2" class="grid"/>
+<circle cx="435" cy="830" r="2" class="grid"/>
+<circle cx="410" cy="830" r="2" class="grid"/>
+<circle cx="385" cy="830" r="2" class="grid"/>
+<circle cx="360" cy="830" r="2" class="grid"/>
+<circle cx="335" cy="830" r="2" class="grid"/>
+<circle cx="310" cy="830" r="2" class="grid"/>
+<circle cx="285" cy="830" r="2" class="grid"/>
+<circle cx="260" cy="830" r="2" class="grid"/>
+<circle cx="235" cy="830" r="2" class="grid"/>
+<circle cx="210" cy="830" r="2" class="grid"/>
+<circle cx="185" cy="830" r="2" class="grid"/>
+<circle cx="160" cy="830" r="2" class="grid"/>
+<circle cx="135" cy="830" r="2" class="grid"/>
+<circle cx="110" cy="830" r="2" class="grid"/>
+<circle cx="85" cy="830" r="2" class="grid"/>
+<text x="63" y="834" text-anchor="end" class="small">29</text>
+<circle cx="1035" cy="855" r="2" class="grid"/>
+<circle cx="1010" cy="855" r="2" class="grid"/>
+<circle cx="985" cy="855" r="2" class="grid"/>
+<circle cx="960" cy="855" r="2" class="grid"/>
+<circle cx="935" cy="855" r="2" class="grid"/>
+<circle cx="910" cy="855" r="2" class="grid"/>
+<circle cx="885" cy="855" r="2" class="grid"/>
+<circle cx="860" cy="855" r="2" class="grid"/>
+<circle cx="835" cy="855" r="2" class="grid"/>
+<circle cx="810" cy="855" r="2" class="grid"/>
+<circle cx="785" cy="855" r="2" class="grid"/>
+<circle cx="760" cy="855" r="2" class="grid"/>
+<circle cx="735" cy="855" r="2" class="grid"/>
+<circle cx="710" cy="855" r="2" class="grid"/>
+<circle cx="685" cy="855" r="2" class="grid"/>
+<circle cx="660" cy="855" r="2" class="grid"/>
+<circle cx="635" cy="855" r="2" class="grid"/>
+<circle cx="610" cy="855" r="2" class="grid"/>
+<circle cx="585" cy="855" r="2" class="grid"/>
+<circle cx="560" cy="855" r="2" class="grid"/>
+<circle cx="535" cy="855" r="2" class="grid"/>
+<circle cx="510" cy="855" r="2" class="grid"/>
+<circle cx="485" cy="855" r="2" class="grid"/>
+<circle cx="460" cy="855" r="2" class="grid"/>
+<circle cx="435" cy="855" r="2" class="grid"/>
+<circle cx="410" cy="855" r="2" class="grid"/>
+<circle cx="385" cy="855" r="2" class="grid"/>
+<circle cx="360" cy="855" r="2" class="grid"/>
+<circle cx="335" cy="855" r="2" class="grid"/>
+<circle cx="310" cy="855" r="2" class="grid"/>
+<circle cx="285" cy="855" r="2" class="grid"/>
+<circle cx="260" cy="855" r="2" class="grid"/>
+<circle cx="235" cy="855" r="2" class="grid"/>
+<circle cx="210" cy="855" r="2" class="grid"/>
+<circle cx="185" cy="855" r="2" class="grid"/>
+<circle cx="160" cy="855" r="2" class="grid"/>
+<circle cx="135" cy="855" r="2" class="grid"/>
+<circle cx="110" cy="855" r="2" class="grid"/>
+<circle cx="85" cy="855" r="2" class="grid"/>
+<text x="63" y="859" text-anchor="end" class="small">30</text>
+<circle cx="1035" cy="880" r="2" class="grid"/>
+<circle cx="1010" cy="880" r="2" class="grid"/>
+<circle cx="985" cy="880" r="2" class="grid"/>
+<circle cx="960" cy="880" r="2" class="grid"/>
+<circle cx="935" cy="880" r="2" class="grid"/>
+<circle cx="910" cy="880" r="2" class="grid"/>
+<circle cx="885" cy="880" r="2" class="grid"/>
+<circle cx="860" cy="880" r="2" class="grid"/>
+<circle cx="835" cy="880" r="2" class="grid"/>
+<circle cx="810" cy="880" r="2" class="grid"/>
+<circle cx="785" cy="880" r="2" class="grid"/>
+<circle cx="760" cy="880" r="2" class="grid"/>
+<circle cx="735" cy="880" r="2" class="grid"/>
+<circle cx="710" cy="880" r="2" class="grid"/>
+<circle cx="685" cy="880" r="2" class="grid"/>
+<circle cx="660" cy="880" r="2" class="grid"/>
+<circle cx="635" cy="880" r="2" class="grid"/>
+<circle cx="610" cy="880" r="2" class="grid"/>
+<circle cx="585" cy="880" r="2" class="grid"/>
+<circle cx="560" cy="880" r="2" class="grid"/>
+<circle cx="535" cy="880" r="2" class="grid"/>
+<circle cx="510" cy="880" r="2" class="grid"/>
+<circle cx="485" cy="880" r="2" class="grid"/>
+<circle cx="460" cy="880" r="2" class="grid"/>
+<circle cx="435" cy="880" r="2" class="grid"/>
+<circle cx="410" cy="880" r="2" class="grid"/>
+<circle cx="385" cy="880" r="2" class="grid"/>
+<circle cx="360" cy="880" r="2" class="grid"/>
+<circle cx="335" cy="880" r="2" class="grid"/>
+<circle cx="310" cy="880" r="2" class="grid"/>
+<circle cx="285" cy="880" r="2" class="grid"/>
+<circle cx="260" cy="880" r="2" class="grid"/>
+<circle cx="235" cy="880" r="2" class="grid"/>
+<circle cx="210" cy="880" r="2" class="grid"/>
+<circle cx="185" cy="880" r="2" class="grid"/>
+<circle cx="160" cy="880" r="2" class="grid"/>
+<circle cx="135" cy="880" r="2" class="grid"/>
+<circle cx="110" cy="880" r="2" class="grid"/>
+<circle cx="85" cy="880" r="2" class="grid"/>
+<text x="63" y="884" text-anchor="end" class="small">31</text>
+<circle cx="1035" cy="905" r="2" class="grid"/>
+<circle cx="1010" cy="905" r="2" class="grid"/>
+<circle cx="985" cy="905" r="2" class="grid"/>
+<circle cx="960" cy="905" r="2" class="grid"/>
+<circle cx="935" cy="905" r="2" class="grid"/>
+<circle cx="910" cy="905" r="2" class="grid"/>
+<circle cx="885" cy="905" r="2" class="grid"/>
+<circle cx="860" cy="905" r="2" class="grid"/>
+<circle cx="835" cy="905" r="2" class="grid"/>
+<circle cx="810" cy="905" r="2" class="grid"/>
+<circle cx="785" cy="905" r="2" class="grid"/>
+<circle cx="760" cy="905" r="2" class="grid"/>
+<circle cx="735" cy="905" r="2" class="grid"/>
+<circle cx="710" cy="905" r="2" class="grid"/>
+<circle cx="685" cy="905" r="2" class="grid"/>
+<circle cx="660" cy="905" r="2" class="grid"/>
+<circle cx="635" cy="905" r="2" class="grid"/>
+<circle cx="610" cy="905" r="2" class="grid"/>
+<circle cx="585" cy="905" r="2" class="grid"/>
+<circle cx="560" cy="905" r="2" class="grid"/>
+<circle cx="535" cy="905" r="2" class="grid"/>
+<circle cx="510" cy="905" r="2" class="grid"/>
+<circle cx="485" cy="905" r="2" class="grid"/>
+<circle cx="460" cy="905" r="2" class="grid"/>
+<circle cx="435" cy="905" r="2" class="grid"/>
+<circle cx="410" cy="905" r="2" class="grid"/>
+<circle cx="385" cy="905" r="2" class="grid"/>
+<circle cx="360" cy="905" r="2" class="grid"/>
+<circle cx="335" cy="905" r="2" class="grid"/>
+<circle cx="310" cy="905" r="2" class="grid"/>
+<circle cx="285" cy="905" r="2" class="grid"/>
+<circle cx="260" cy="905" r="2" class="grid"/>
+<circle cx="235" cy="905" r="2" class="grid"/>
+<circle cx="210" cy="905" r="2" class="grid"/>
+<circle cx="185" cy="905" r="2" class="grid"/>
+<circle cx="160" cy="905" r="2" class="grid"/>
+<circle cx="135" cy="905" r="2" class="grid"/>
+<circle cx="110" cy="905" r="2" class="grid"/>
+<circle cx="85" cy="905" r="2" class="grid"/>
+<text x="63" y="909" text-anchor="end" class="small">32</text>
+<circle cx="1035" cy="930" r="2" class="grid"/>
+<circle cx="1010" cy="930" r="2" class="grid"/>
+<circle cx="985" cy="930" r="2" class="grid"/>
+<circle cx="960" cy="930" r="2" class="grid"/>
+<circle cx="935" cy="930" r="2" class="grid"/>
+<circle cx="910" cy="930" r="2" class="grid"/>
+<circle cx="885" cy="930" r="2" class="grid"/>
+<circle cx="860" cy="930" r="2" class="grid"/>
+<circle cx="835" cy="930" r="2" class="grid"/>
+<circle cx="810" cy="930" r="2" class="grid"/>
+<circle cx="785" cy="930" r="2" class="grid"/>
+<circle cx="760" cy="930" r="2" class="grid"/>
+<circle cx="735" cy="930" r="2" class="grid"/>
+<circle cx="710" cy="930" r="2" class="grid"/>
+<circle cx="685" cy="930" r="2" class="grid"/>
+<circle cx="660" cy="930" r="2" class="grid"/>
+<circle cx="635" cy="930" r="2" class="grid"/>
+<circle cx="610" cy="930" r="2" class="grid"/>
+<circle cx="585" cy="930" r="2" class="grid"/>
+<circle cx="560" cy="930" r="2" class="grid"/>
+<circle cx="535" cy="930" r="2" class="grid"/>
+<circle cx="510" cy="930" r="2" class="grid"/>
+<circle cx="485" cy="930" r="2" class="grid"/>
+<circle cx="460" cy="930" r="2" class="grid"/>
+<circle cx="435" cy="930" r="2" class="grid"/>
+<circle cx="410" cy="930" r="2" class="grid"/>
+<circle cx="385" cy="930" r="2" class="grid"/>
+<circle cx="360" cy="930" r="2" class="grid"/>
+<circle cx="335" cy="930" r="2" class="grid"/>
+<circle cx="310" cy="930" r="2" class="grid"/>
+<circle cx="285" cy="930" r="2" class="grid"/>
+<circle cx="260" cy="930" r="2" class="grid"/>
+<circle cx="235" cy="930" r="2" class="grid"/>
+<circle cx="210" cy="930" r="2" class="grid"/>
+<circle cx="185" cy="930" r="2" class="grid"/>
+<circle cx="160" cy="930" r="2" class="grid"/>
+<circle cx="135" cy="930" r="2" class="grid"/>
+<circle cx="110" cy="930" r="2" class="grid"/>
+<circle cx="85" cy="930" r="2" class="grid"/>
+<text x="63" y="934" text-anchor="end" class="small">33</text>
+<circle cx="1035" cy="955" r="2" class="grid"/>
+<circle cx="1010" cy="955" r="2" class="grid"/>
+<circle cx="985" cy="955" r="2" class="grid"/>
+<circle cx="960" cy="955" r="2" class="grid"/>
+<circle cx="935" cy="955" r="2" class="grid"/>
+<circle cx="910" cy="955" r="2" class="grid"/>
+<circle cx="885" cy="955" r="2" class="grid"/>
+<circle cx="860" cy="955" r="2" class="grid"/>
+<circle cx="835" cy="955" r="2" class="grid"/>
+<circle cx="810" cy="955" r="2" class="grid"/>
+<circle cx="785" cy="955" r="2" class="grid"/>
+<circle cx="760" cy="955" r="2" class="grid"/>
+<circle cx="735" cy="955" r="2" class="grid"/>
+<circle cx="710" cy="955" r="2" class="grid"/>
+<circle cx="685" cy="955" r="2" class="grid"/>
+<circle cx="660" cy="955" r="2" class="grid"/>
+<circle cx="635" cy="955" r="2" class="grid"/>
+<circle cx="610" cy="955" r="2" class="grid"/>
+<circle cx="585" cy="955" r="2" class="grid"/>
+<circle cx="560" cy="955" r="2" class="grid"/>
+<circle cx="535" cy="955" r="2" class="grid"/>
+<circle cx="510" cy="955" r="2" class="grid"/>
+<circle cx="485" cy="955" r="2" class="grid"/>
+<circle cx="460" cy="955" r="2" class="grid"/>
+<circle cx="435" cy="955" r="2" class="grid"/>
+<circle cx="410" cy="955" r="2" class="grid"/>
+<circle cx="385" cy="955" r="2" class="grid"/>
+<circle cx="360" cy="955" r="2" class="grid"/>
+<circle cx="335" cy="955" r="2" class="grid"/>
+<circle cx="310" cy="955" r="2" class="grid"/>
+<circle cx="285" cy="955" r="2" class="grid"/>
+<circle cx="260" cy="955" r="2" class="grid"/>
+<circle cx="235" cy="955" r="2" class="grid"/>
+<circle cx="210" cy="955" r="2" class="grid"/>
+<circle cx="185" cy="955" r="2" class="grid"/>
+<circle cx="160" cy="955" r="2" class="grid"/>
+<circle cx="135" cy="955" r="2" class="grid"/>
+<circle cx="110" cy="955" r="2" class="grid"/>
+<circle cx="85" cy="955" r="2" class="grid"/>
+<text x="63" y="959" text-anchor="end" class="small">34</text>
+<circle cx="1035" cy="980" r="2" class="grid"/>
+<circle cx="1010" cy="980" r="2" class="grid"/>
+<circle cx="985" cy="980" r="2" class="grid"/>
+<circle cx="960" cy="980" r="2" class="grid"/>
+<circle cx="935" cy="980" r="2" class="grid"/>
+<circle cx="910" cy="980" r="2" class="grid"/>
+<circle cx="885" cy="980" r="2" class="grid"/>
+<circle cx="860" cy="980" r="2" class="grid"/>
+<circle cx="835" cy="980" r="2" class="grid"/>
+<circle cx="810" cy="980" r="2" class="grid"/>
+<circle cx="785" cy="980" r="2" class="grid"/>
+<circle cx="760" cy="980" r="2" class="grid"/>
+<circle cx="735" cy="980" r="2" class="grid"/>
+<circle cx="710" cy="980" r="2" class="grid"/>
+<circle cx="685" cy="980" r="2" class="grid"/>
+<circle cx="660" cy="980" r="2" class="grid"/>
+<circle cx="635" cy="980" r="2" class="grid"/>
+<circle cx="610" cy="980" r="2" class="grid"/>
+<circle cx="585" cy="980" r="2" class="grid"/>
+<circle cx="560" cy="980" r="2" class="grid"/>
+<circle cx="535" cy="980" r="2" class="grid"/>
+<circle cx="510" cy="980" r="2" class="grid"/>
+<circle cx="485" cy="980" r="2" class="grid"/>
+<circle cx="460" cy="980" r="2" class="grid"/>
+<circle cx="435" cy="980" r="2" class="grid"/>
+<circle cx="410" cy="980" r="2" class="grid"/>
+<circle cx="385" cy="980" r="2" class="grid"/>
+<circle cx="360" cy="980" r="2" class="grid"/>
+<circle cx="335" cy="980" r="2" class="grid"/>
+<circle cx="310" cy="980" r="2" class="grid"/>
+<circle cx="285" cy="980" r="2" class="grid"/>
+<circle cx="260" cy="980" r="2" class="grid"/>
+<circle cx="235" cy="980" r="2" class="grid"/>
+<circle cx="210" cy="980" r="2" class="grid"/>
+<circle cx="185" cy="980" r="2" class="grid"/>
+<circle cx="160" cy="980" r="2" class="grid"/>
+<circle cx="135" cy="980" r="2" class="grid"/>
+<circle cx="110" cy="980" r="2" class="grid"/>
+<circle cx="85" cy="980" r="2" class="grid"/>
+<text x="63" y="984" text-anchor="end" class="small">35</text>
+<circle cx="1035" cy="1005" r="2" class="grid"/>
+<circle cx="1010" cy="1005" r="2" class="grid"/>
+<circle cx="985" cy="1005" r="2" class="grid"/>
+<circle cx="960" cy="1005" r="2" class="grid"/>
+<circle cx="935" cy="1005" r="2" class="grid"/>
+<circle cx="910" cy="1005" r="2" class="grid"/>
+<circle cx="885" cy="1005" r="2" class="grid"/>
+<circle cx="860" cy="1005" r="2" class="grid"/>
+<circle cx="835" cy="1005" r="2" class="grid"/>
+<circle cx="810" cy="1005" r="2" class="grid"/>
+<circle cx="785" cy="1005" r="2" class="grid"/>
+<circle cx="760" cy="1005" r="2" class="grid"/>
+<circle cx="735" cy="1005" r="2" class="grid"/>
+<circle cx="710" cy="1005" r="2" class="grid"/>
+<circle cx="685" cy="1005" r="2" class="grid"/>
+<circle cx="660" cy="1005" r="2" class="grid"/>
+<circle cx="635" cy="1005" r="2" class="grid"/>
+<circle cx="610" cy="1005" r="2" class="grid"/>
+<circle cx="585" cy="1005" r="2" class="grid"/>
+<circle cx="560" cy="1005" r="2" class="grid"/>
+<circle cx="535" cy="1005" r="2" class="grid"/>
+<circle cx="510" cy="1005" r="2" class="grid"/>
+<circle cx="485" cy="1005" r="2" class="grid"/>
+<circle cx="460" cy="1005" r="2" class="grid"/>
+<circle cx="435" cy="1005" r="2" class="grid"/>
+<circle cx="410" cy="1005" r="2" class="grid"/>
+<circle cx="385" cy="1005" r="2" class="grid"/>
+<circle cx="360" cy="1005" r="2" class="grid"/>
+<circle cx="335" cy="1005" r="2" class="grid"/>
+<circle cx="310" cy="1005" r="2" class="grid"/>
+<circle cx="285" cy="1005" r="2" class="grid"/>
+<circle cx="260" cy="1005" r="2" class="grid"/>
+<circle cx="235" cy="1005" r="2" class="grid"/>
+<circle cx="210" cy="1005" r="2" class="grid"/>
+<circle cx="185" cy="1005" r="2" class="grid"/>
+<circle cx="160" cy="1005" r="2" class="grid"/>
+<circle cx="135" cy="1005" r="2" class="grid"/>
+<circle cx="110" cy="1005" r="2" class="grid"/>
+<circle cx="85" cy="1005" r="2" class="grid"/>
+<text x="63" y="1009" text-anchor="end" class="small">36</text>
+<circle cx="1035" cy="1030" r="2" class="grid"/>
+<circle cx="1010" cy="1030" r="2" class="grid"/>
+<circle cx="985" cy="1030" r="2" class="grid"/>
+<circle cx="960" cy="1030" r="2" class="grid"/>
+<circle cx="935" cy="1030" r="2" class="grid"/>
+<circle cx="910" cy="1030" r="2" class="grid"/>
+<circle cx="885" cy="1030" r="2" class="grid"/>
+<circle cx="860" cy="1030" r="2" class="grid"/>
+<circle cx="835" cy="1030" r="2" class="grid"/>
+<circle cx="810" cy="1030" r="2" class="grid"/>
+<circle cx="785" cy="1030" r="2" class="grid"/>
+<circle cx="760" cy="1030" r="2" class="grid"/>
+<circle cx="735" cy="1030" r="2" class="grid"/>
+<circle cx="710" cy="1030" r="2" class="grid"/>
+<circle cx="685" cy="1030" r="2" class="grid"/>
+<circle cx="660" cy="1030" r="2" class="grid"/>
+<circle cx="635" cy="1030" r="2" class="grid"/>
+<circle cx="610" cy="1030" r="2" class="grid"/>
+<circle cx="585" cy="1030" r="2" class="grid"/>
+<circle cx="560" cy="1030" r="2" class="grid"/>
+<circle cx="535" cy="1030" r="2" class="grid"/>
+<circle cx="510" cy="1030" r="2" class="grid"/>
+<circle cx="485" cy="1030" r="2" class="grid"/>
+<circle cx="460" cy="1030" r="2" class="grid"/>
+<circle cx="435" cy="1030" r="2" class="grid"/>
+<circle cx="410" cy="1030" r="2" class="grid"/>
+<circle cx="385" cy="1030" r="2" class="grid"/>
+<circle cx="360" cy="1030" r="2" class="grid"/>
+<circle cx="335" cy="1030" r="2" class="grid"/>
+<circle cx="310" cy="1030" r="2" class="grid"/>
+<circle cx="285" cy="1030" r="2" class="grid"/>
+<circle cx="260" cy="1030" r="2" class="grid"/>
+<circle cx="235" cy="1030" r="2" class="grid"/>
+<circle cx="210" cy="1030" r="2" class="grid"/>
+<circle cx="185" cy="1030" r="2" class="grid"/>
+<circle cx="160" cy="1030" r="2" class="grid"/>
+<circle cx="135" cy="1030" r="2" class="grid"/>
+<circle cx="110" cy="1030" r="2" class="grid"/>
+<circle cx="85" cy="1030" r="2" class="grid"/>
+<text x="63" y="1034" text-anchor="end" class="small">37</text>
+<circle cx="1035" cy="1055" r="2" class="grid"/>
+<circle cx="1010" cy="1055" r="2" class="grid"/>
+<circle cx="985" cy="1055" r="2" class="grid"/>
+<circle cx="960" cy="1055" r="2" class="grid"/>
+<circle cx="935" cy="1055" r="2" class="grid"/>
+<circle cx="910" cy="1055" r="2" class="grid"/>
+<circle cx="885" cy="1055" r="2" class="grid"/>
+<circle cx="860" cy="1055" r="2" class="grid"/>
+<circle cx="835" cy="1055" r="2" class="grid"/>
+<circle cx="810" cy="1055" r="2" class="grid"/>
+<circle cx="785" cy="1055" r="2" class="grid"/>
+<circle cx="760" cy="1055" r="2" class="grid"/>
+<circle cx="735" cy="1055" r="2" class="grid"/>
+<circle cx="710" cy="1055" r="2" class="grid"/>
+<circle cx="685" cy="1055" r="2" class="grid"/>
+<circle cx="660" cy="1055" r="2" class="grid"/>
+<circle cx="635" cy="1055" r="2" class="grid"/>
+<circle cx="610" cy="1055" r="2" class="grid"/>
+<circle cx="585" cy="1055" r="2" class="grid"/>
+<circle cx="560" cy="1055" r="2" class="grid"/>
+<circle cx="535" cy="1055" r="2" class="grid"/>
+<circle cx="510" cy="1055" r="2" class="grid"/>
+<circle cx="485" cy="1055" r="2" class="grid"/>
+<circle cx="460" cy="1055" r="2" class="grid"/>
+<circle cx="435" cy="1055" r="2" class="grid"/>
+<circle cx="410" cy="1055" r="2" class="grid"/>
+<circle cx="385" cy="1055" r="2" class="grid"/>
+<circle cx="360" cy="1055" r="2" class="grid"/>
+<circle cx="335" cy="1055" r="2" class="grid"/>
+<circle cx="310" cy="1055" r="2" class="grid"/>
+<circle cx="285" cy="1055" r="2" class="grid"/>
+<circle cx="260" cy="1055" r="2" class="grid"/>
+<circle cx="235" cy="1055" r="2" class="grid"/>
+<circle cx="210" cy="1055" r="2" class="grid"/>
+<circle cx="185" cy="1055" r="2" class="grid"/>
+<circle cx="160" cy="1055" r="2" class="grid"/>
+<circle cx="135" cy="1055" r="2" class="grid"/>
+<circle cx="110" cy="1055" r="2" class="grid"/>
+<circle cx="85" cy="1055" r="2" class="grid"/>
+<text x="63" y="1059" text-anchor="end" class="small">38</text>
+<circle cx="1035" cy="1080" r="2" class="grid"/>
+<circle cx="1010" cy="1080" r="2" class="grid"/>
+<circle cx="985" cy="1080" r="2" class="grid"/>
+<circle cx="960" cy="1080" r="2" class="grid"/>
+<circle cx="935" cy="1080" r="2" class="grid"/>
+<circle cx="910" cy="1080" r="2" class="grid"/>
+<circle cx="885" cy="1080" r="2" class="grid"/>
+<circle cx="860" cy="1080" r="2" class="grid"/>
+<circle cx="835" cy="1080" r="2" class="grid"/>
+<circle cx="810" cy="1080" r="2" class="grid"/>
+<circle cx="785" cy="1080" r="2" class="grid"/>
+<circle cx="760" cy="1080" r="2" class="grid"/>
+<circle cx="735" cy="1080" r="2" class="grid"/>
+<circle cx="710" cy="1080" r="2" class="grid"/>
+<circle cx="685" cy="1080" r="2" class="grid"/>
+<circle cx="660" cy="1080" r="2" class="grid"/>
+<circle cx="635" cy="1080" r="2" class="grid"/>
+<circle cx="610" cy="1080" r="2" class="grid"/>
+<circle cx="585" cy="1080" r="2" class="grid"/>
+<circle cx="560" cy="1080" r="2" class="grid"/>
+<circle cx="535" cy="1080" r="2" class="grid"/>
+<circle cx="510" cy="1080" r="2" class="grid"/>
+<circle cx="485" cy="1080" r="2" class="grid"/>
+<circle cx="460" cy="1080" r="2" class="grid"/>
+<circle cx="435" cy="1080" r="2" class="grid"/>
+<circle cx="410" cy="1080" r="2" class="grid"/>
+<circle cx="385" cy="1080" r="2" class="grid"/>
+<circle cx="360" cy="1080" r="2" class="grid"/>
+<circle cx="335" cy="1080" r="2" class="grid"/>
+<circle cx="310" cy="1080" r="2" class="grid"/>
+<circle cx="285" cy="1080" r="2" class="grid"/>
+<circle cx="260" cy="1080" r="2" class="grid"/>
+<circle cx="235" cy="1080" r="2" class="grid"/>
+<circle cx="210" cy="1080" r="2" class="grid"/>
+<circle cx="185" cy="1080" r="2" class="grid"/>
+<circle cx="160" cy="1080" r="2" class="grid"/>
+<circle cx="135" cy="1080" r="2" class="grid"/>
+<circle cx="110" cy="1080" r="2" class="grid"/>
+<circle cx="85" cy="1080" r="2" class="grid"/>
+<text x="63" y="1084" text-anchor="end" class="small">39</text>
+<text x="1035" y="110" text-anchor="middle" class="small">1</text>
+<text x="1010" y="110" text-anchor="middle" class="small">2</text>
+<text x="985" y="110" text-anchor="middle" class="small">3</text>
+<text x="960" y="110" text-anchor="middle" class="small">4</text>
+<text x="935" y="110" text-anchor="middle" class="small">5</text>
+<text x="910" y="110" text-anchor="middle" class="small">6</text>
+<text x="885" y="110" text-anchor="middle" class="small">7</text>
+<text x="860" y="110" text-anchor="middle" class="small">8</text>
+<text x="835" y="110" text-anchor="middle" class="small">9</text>
+<text x="810" y="110" text-anchor="middle" class="small">10</text>
+<text x="785" y="110" text-anchor="middle" class="small">11</text>
+<text x="760" y="110" text-anchor="middle" class="small">12</text>
+<text x="735" y="110" text-anchor="middle" class="small">13</text>
+<text x="710" y="110" text-anchor="middle" class="small">14</text>
+<text x="685" y="110" text-anchor="middle" class="small">15</text>
+<text x="660" y="110" text-anchor="middle" class="small">16</text>
+<text x="635" y="110" text-anchor="middle" class="small">17</text>
+<text x="610" y="110" text-anchor="middle" class="small">18</text>
+<text x="585" y="110" text-anchor="middle" class="small">19</text>
+<text x="560" y="110" text-anchor="middle" class="small">20</text>
+<text x="535" y="110" text-anchor="middle" class="small">21</text>
+<text x="510" y="110" text-anchor="middle" class="small">22</text>
+<text x="485" y="110" text-anchor="middle" class="small">23</text>
+<text x="460" y="110" text-anchor="middle" class="small">24</text>
+<text x="435" y="110" text-anchor="middle" class="small">25</text>
+<text x="410" y="110" text-anchor="middle" class="small">26</text>
+<text x="385" y="110" text-anchor="middle" class="small">27</text>
+<text x="360" y="110" text-anchor="middle" class="small">28</text>
+<text x="335" y="110" text-anchor="middle" class="small">29</text>
+<text x="310" y="110" text-anchor="middle" class="small">30</text>
+<text x="285" y="110" text-anchor="middle" class="small">31</text>
+<text x="260" y="110" text-anchor="middle" class="small">32</text>
+<text x="235" y="110" text-anchor="middle" class="small">33</text>
+<text x="210" y="110" text-anchor="middle" class="small">34</text>
+<text x="185" y="110" text-anchor="middle" class="small">35</text>
+<text x="160" y="110" text-anchor="middle" class="small">36</text>
+<text x="135" y="110" text-anchor="middle" class="small">37</text>
+<text x="110" y="110" text-anchor="middle" class="small">38</text>
+<text x="85" y="110" text-anchor="middle" class="small">39</text>
+<rect x="728" y="273" width="64" height="14" rx="3" class="body" />
+<rect x="703" y="323" width="139" height="14" rx="3" class="body" />
+<rect x="728" y="373" width="139" height="14" rx="3" class="body" />
+<rect x="728" y="423" width="39" height="14" rx="3" class="body" />
+<rect x="878" y="298" width="139" height="14" rx="3" class="body" />
+<rect x="928" y="398" width="64" height="14" rx="3" class="body" />
+<rect x="903" y="498" width="114" height="14" rx="3" class="body" />
+<rect x="703" y="623" width="214" height="114" rx="3" class="body" />
+<rect x="703" y="773" width="114" height="14" rx="3" class="body" />
+<rect x="553" y="1023" width="64" height="14" rx="3" class="body" />
+<rect x="453" y="923" width="39" height="14" rx="3" class="body" />
+<rect x="478" y="773" width="164" height="89" rx="3" class="body" />
+<rect x="178" y="873" width="114" height="14" rx="3" class="body" />
+<rect x="103" y="873" width="39" height="14" rx="3" class="body" />
+<rect x="103" y="923" width="264" height="164" rx="3" class="body" />
+<rect x="328" y="848" width="39" height="14" rx="3" class="body" stroke-dasharray="4 3"/>
+<rect x="403" y="148" width="264" height="364" rx="3" class="body" />
+<rect x="403" y="698" width="39" height="14" rx="3" class="body" />
+<rect x="528" y="923" width="114" height="14" rx="3" class="body" />
+<rect x="703" y="823" width="114" height="14" rx="3" class="body" />
+<rect x="703" y="873" width="114" height="14" rx="3" class="body" />
+<rect x="703" y="923" width="114" height="14" rx="3" class="body" />
+<rect x="453" y="1023" width="39" height="14" rx="3" class="body" />
+<rect x="78" y="623" width="114" height="14" rx="3" class="body" stroke-dasharray="4 3"/>
+<rect x="178" y="698" width="114" height="14" rx="3" class="body" />
+<rect x="103" y="723" width="39" height="14" rx="3" class="body" />
+<rect x="103" y="798" width="39" height="14" rx="3" class="body" />
+<rect x="578" y="623" width="64" height="14" rx="3" class="body" />
+<rect x="503" y="598" width="39" height="14" rx="3" class="body" />
+<rect x="503" y="648" width="39" height="14" rx="3" class="body" />
+<rect x="428" y="623" width="39" height="14" rx="3" class="body" />
+<rect x="328" y="723" width="39" height="14" rx="3" class="body" />
+<rect x="953" y="698" width="39" height="14" rx="3" class="body" />
+<rect x="853" y="798" width="164" height="164" rx="3" class="body" />
+<rect x="853" y="998" width="39" height="14" rx="3" class="body" />
+<rect x="228" y="323" width="114" height="14" rx="3" class="body" />
+<rect x="153" y="173" width="164" height="114" rx="3" class="body" />
+<rect x="78" y="273" width="39" height="14" rx="3" class="body" />
+<rect x="703" y="973" width="114" height="14" rx="3" class="body" />
+<rect x="903" y="998" width="114" height="14" rx="3" class="body" stroke-dasharray="4 3"/>
+<rect x="828" y="1023" width="64" height="64" rx="3" class="body" stroke-dasharray="4 3"/>
+<rect x="903" y="1048" width="114" height="14" rx="3" class="body" stroke-dasharray="4 3"/>
+<rect x="703" y="1023" width="114" height="14" rx="3" class="body" />
+<rect x="228" y="473" width="114" height="14" rx="3" class="body" />
+<rect x="78" y="523" width="114" height="14" rx="3" class="body" />
+<rect x="78" y="473" width="114" height="14" rx="3" class="body" />
+<rect x="78" y="323" width="114" height="14" rx="3" class="body" />
+<rect x="228" y="523" width="114" height="14" rx="3" class="body" />
+<rect x="103" y="423" width="64" height="14" rx="3" class="body" />
+<rect x="228" y="573" width="114" height="14" rx="3" class="body" />
+<rect x="78" y="573" width="114" height="14" rx="3" class="body" stroke-dasharray="4 3"/>
+<rect x="228" y="423" width="114" height="14" rx="3" class="body" />
+<rect x="703" y="573" width="114" height="14" rx="3" class="body" />
+<rect x="828" y="248" width="189" height="14" rx="3" class="body" />
+<rect x="803" y="473" width="64" height="14" rx="3" class="body" />
+<rect x="903" y="548" width="114" height="14" rx="3" class="body" />
+<rect x="228" y="373" width="114" height="14" rx="3" class="body" />
+<rect x="703" y="523" width="114" height="14" rx="3" class="body" />
+<path d="M735 280 L710 330" class="wire" stroke="#b91c1c" ><title>W001 12V_PROT Q1.S → D2.K | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 330 L735 380" class="wire" stroke="#b91c1c" ><title>W002 12V_PROT D2.K → D3.K | A0 előzetes – ellenőrizendő</title></path>
+<path d="M735 380 L760 430" class="wire" stroke="#b91c1c" ><title>W003 12V_PROT D3.K → C2.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M735 280 L885 305" class="wire" stroke="#b91c1c" ><title>W004 12V_PROT Q1.S → D1.K | A0 előzetes – ellenőrizendő</title></path>
+<path d="M885 305 L985 405" class="wire" stroke="#b91c1c" ><title>W005 12V_PROT D1.K → C1.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M985 405 L1010 505" class="wire" stroke="#b91c1c" ><title>W006 12V_PROT C1.+ → R1.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M760 280 L910 630" class="wire" stroke="#b91c1c" ><title>W007 12V_SW Q1.D → U1.IN+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M910 630 L810 780" class="wire" stroke="#b91c1c" ><title>W008 12V_SW U1.IN+ → R14.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M810 780 L610 1030" class="wire" stroke="#b91c1c" ><title>W009 12V_SW R14.1 → C18.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M610 1030 L485 930" class="wire" stroke="#b91c1c" ><title>W010 12V_SW C18.+ → C17.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M485 930 L485 805" class="wire" stroke="#b91c1c" ><title>W011 12V_SW C17.1 → U7.7 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M185 880 L135 880" class="wire" stroke="#b91c1c" ><title>W012 3V3_AUDIO U3.OUT → C10.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M185 880 L360 930" class="wire" stroke="#b91c1c" ><title>W013 3V3_AUDIO U3.OUT → U4.VCC | A0 előzetes – ellenőrizendő</title></path>
+<path d="M360 930 L360 855" class="wire" stroke="#b91c1c" stroke-dasharray="5 4"><title>W014 3V3_AUDIO U4.VCC → C9.+ | DNP – ne kösd be</title></path>
+<path d="M410 505 L435 705" class="wire" stroke="#b91c1c" ><title>W015 3V3_LOG U2.3V3 → C11.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M435 705 L635 830" class="wire" stroke="#b91c1c" ><title>W016 3V3_LOG C11.1 → U7.3 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M635 830 L635 930" class="wire" stroke="#b91c1c" ><title>W017 3V3_LOG U7.3 → R22.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M635 830 L810 830" class="wire" stroke="#b91c1c" ><title>W018 3V3_LOG U7.3 → R15.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M810 830 L810 880" class="wire" stroke="#b91c1c" ><title>W019 3V3_LOG R15.1 → R16.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M810 880 L810 930" class="wire" stroke="#b91c1c" ><title>W020 3V3_LOG R16.1 → R17.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M635 930 L485 1030" class="wire" stroke="#b91c1c" ><title>W021 3V3_LOG R22.1 → C19.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 505 L85 630" class="wire" stroke="#b91c1c" stroke-dasharray="5 4"><title>W022 3V3_LOG U2.3V3 → D5.K | DNP – ne kösd be</title></path>
+<path d="M185 705 L135 730" class="wire" stroke="#b91c1c" ><title>W023 5V_FILT L1.2 → C7.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M135 730 L135 805" class="wire" stroke="#b91c1c" ><title>W024 5V_FILT C7.+ → C8.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M135 805 L285 880" class="wire" stroke="#b91c1c" ><title>W025 5V_FILT C8.1 → U3.IN | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 630 L635 630" class="wire" stroke="#b91c1c" ><title>W026 5V_SYS U1.OUT+ → C3.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M635 630 L535 605" class="wire" stroke="#b91c1c" ><title>W027 5V_SYS C3.+ → C4.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M535 605 L535 655" class="wire" stroke="#b91c1c" ><title>W028 5V_SYS C4.1 → C6.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M535 605 L460 630" class="wire" stroke="#b91c1c" ><title>W029 5V_SYS C4.1 → C12.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M635 630 L660 505" class="wire" stroke="#b91c1c" ><title>W030 5V_SYS C3.+ → U2.5V | A0 előzetes – ellenőrizendő</title></path>
+<path d="M460 630 L360 730" class="wire" stroke="#b91c1c" ><title>W031 5V_SYS C12.+ → C5.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M360 730 L285 705" class="wire" stroke="#b91c1c" ><title>W032 5V_SYS C5.+ → L1.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 630 L985 705" class="wire" stroke="#b91c1c" ><title>W033 5V_SYS U1.OUT+ → C16.+ | A0 előzetes – ellenőrizendő</title></path>
+<path d="M985 705 L860 905" class="wire" stroke="#b91c1c" ><title>W034 5V_SYS C16.+ → U6.10 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 905 L885 1005" class="wire" stroke="#b91c1c" ><title>W035 5V_SYS U6.10 → C15.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M460 630 L335 330" class="wire" stroke="#b91c1c" ><title>W036 5V_SYS C12.+ → R5.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M335 330 L310 180" class="wire" stroke="#b91c1c" ><title>W037 5V_SYS R5.1 → U5.14 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M310 180 L285 180" class="wire" stroke="#b91c1c" ><title>W038 5V_SYS U5.14 → U5.13 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M285 180 L210 180" class="wire" stroke="#b91c1c" ><title>W039 5V_SYS U5.13 → U5.10 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M210 180 L110 280" class="wire" stroke="#b91c1c" ><title>W040 5V_SYS U5.10 → C13.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M135 1080 L85 1080" class="wire" stroke="#2563eb" ><title>W041 AUDIO_L U4.L → PAD.AUDIO_L | A0 előzetes – ellenőrizendő</title></path>
+<path d="M110 1080 L85 1055" class="wire" stroke="#2563eb" ><title>W042 AUDIO_R U4.R → PAD.AUDIO_R | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 805 L710 780" class="wire" stroke="#b91c1c" ><title>W043 CAN_BAT U6.14 → R14.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 805 L1010 955" class="wire" stroke="#b91c1c" ><title>W044 CAN_BAT U6.14 → U6.7 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 280 L810 980" class="wire" stroke="#15803d" ><title>W045 CAN_EN U2.GPIO32 → R18.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M810 980 L1010 930" class="wire" stroke="#15803d" ><title>W046 CAN_EN R18.1 → U6.6 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 230 L710 880" class="wire" stroke="#15803d" ><title>W047 CAN_ERR U2.GPIO34 → R16.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 880 L1010 880" class="wire" stroke="#15803d" ><title>W048 CAN_ERR R16.2 → U6.4 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 880 L785 1080" class="wire" stroke="#15803d" ><title>W049 CAN_H U6.11 → PAD.CAN_H | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 880 L910 1005" class="wire" stroke="#15803d" stroke-dasharray="5 4"><title>W050 CAN_H U6.11 → R20.2 | DNP – ne kösd be</title></path>
+<path d="M910 1005 L885 1080" class="wire" stroke="#15803d" stroke-dasharray="5 4"><title>W051 CAN_H R20.2 → D6.IO1 | DNP – ne kösd be</title></path>
+<path d="M860 855 L735 1080" class="wire" stroke="#15803d" ><title>W052 CAN_L U6.12 → PAD.CAN_L | A0 előzetes – ellenőrizendő</title></path>
+<path d="M735 1080 L910 1055" class="wire" stroke="#15803d" stroke-dasharray="5 4"><title>W053 CAN_L PAD.CAN_L → R21.2 | DNP – ne kösd be</title></path>
+<path d="M910 1055 L835 1080" class="wire" stroke="#15803d" stroke-dasharray="5 4"><title>W054 CAN_L R21.2 → D6.IO2 | DNP – ne kösd be</title></path>
+<path d="M860 955 L1010 1005" class="wire" stroke="#15803d" stroke-dasharray="5 4"><title>W055 CAN_RTH U6.8 → R20.1 | DNP – ne kösd be</title></path>
+<path d="M860 930 L1010 1055" class="wire" stroke="#15803d" stroke-dasharray="5 4"><title>W056 CAN_RTL U6.9 → R21.1 | DNP – ne kösd be</title></path>
+<path d="M410 355 L710 830" class="wire" stroke="#15803d" ><title>W057 CAN_RX U2.GPIO17 → R15.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 830 L1010 855" class="wire" stroke="#15803d" ><title>W058 CAN_RX R15.2 → U6.3 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 305 L1010 905" class="wire" stroke="#15803d" ><title>W059 CAN_STB U2.GPIO33 → U6.5 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M1010 905 L810 1030" class="wire" stroke="#15803d" ><title>W060 CAN_STB U6.5 → R19.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 380 L660 730" class="wire" stroke="#15803d" ><title>W061 CAN_TX U2.GPIO16 → PAD.CAN_TX_A | A0 előzetes – ellenőrizendő</title></path>
+<path d="M1010 830 L710 930" class="wire" stroke="#15803d" ><title>W062 CAN_TXD U6.2 → R17.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 930 L685 755" class="wire" stroke="#15803d" ><title>W063 CAN_TXD R17.2 → PAD.CAN_TX_B | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 255 L210 280" class="wire" stroke="#a16207" ><title>W064 CDC_CLK U2.GPIO21 → U5.5 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M210 280 L335 480" class="wire" stroke="#a16207" ><title>W065 CDC_CLK U5.5 → R9.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M185 280 L185 530" class="wire" stroke="#a16207" ><title>W066 CDC_CLK_BUF U5.6 → R11.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M85 530 L85 705" class="wire" stroke="#a16207" ><title>W067 CDC_CLK_OUT R11.2 → PAD.CDC_CLK | A0 előzetes – ellenőrizendő</title></path>
+<path d="M260 280 L185 480" class="wire" stroke="#a16207" ><title>W068 CDC_DATA_BUF U5.3 → R10.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M85 480 L85 680" class="wire" stroke="#a16207" ><title>W069 CDC_DATA_OUT R10.2 → PAD.CDC_DATA | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 305 L185 330" class="wire" stroke="#a16207" ><title>W070 CDC_EN U2.GPIO18 → R6.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M335 530 L85 405" class="wire" stroke="#a16207" ><title>W071 CDC_IN R12.1 → PAD.CDC_IN | A0 előzetes – ellenőrizendő</title></path>
+<path d="M310 280 L235 280" class="wire" stroke="#a16207" ><title>W072 CDC_OE_N U5.1 → U5.4 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 280 L235 330" class="wire" stroke="#a16207" ><title>W073 CDC_OE_N U5.4 → R5.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 330 L110 430" class="wire" stroke="#a16207" ><title>W074 CDC_OE_N R5.2 → Q3.C | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 280 L235 530" class="wire" stroke="#a16207" ><title>W075 CDC_RX U2.GPIO19 → R12.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 530 L335 580" class="wire" stroke="#a16207" ><title>W076 CDC_RX R12.2 → R13.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 530 L85 580" class="wire" stroke="#a16207" stroke-dasharray="5 4"><title>W077 CDC_RX R12.2 → D4.K | DNP – ne kösd be</title></path>
+<path d="M235 530 L185 630" class="wire" stroke="#a16207" stroke-dasharray="5 4"><title>W078 CDC_RX R12.2 → D5.A | DNP – ne kösd be</title></path>
+<path d="M410 155 L285 280" class="wire" stroke="#a16207" ><title>W079 CDC_TX U2.GPIO23 → U5.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M285 280 L335 430" class="wire" stroke="#a16207" ><title>W080 CDC_TX U5.2 → R8.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M810 580 L1035 605" class="wire" stroke="#b91c1c" ><title>W081 ENABLE12 R3.1 → PAD.ENABLE12 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M835 255 L1010 305" class="wire" stroke="#b91c1c" ><title>W082 FUSED F1.2 → D1.A | A0 előzetes – ellenőrizendő</title></path>
+<path d="M835 330 L935 405" class="wire" stroke="#374151" ><title>W083 GND D2.A → C1.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M935 405 L860 480" class="wire" stroke="#374151" ><title>W084 GND C1.- → Q2.E | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 480 L910 555" class="wire" stroke="#374151" ><title>W085 GND Q2.E → R4.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 480 L735 430" class="wire" stroke="#374151" ><title>W086 GND Q2.E → C2.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M735 430 L660 480" class="wire" stroke="#374151" ><title>W087 GND C2.2 → U2.GND_L | A0 előzetes – ellenőrizendő</title></path>
+<path d="M910 555 L1035 630" class="wire" stroke="#374151" ><title>W088 GND R4.2 → PAD.GND | A0 előzetes – ellenőrizendő</title></path>
+<path d="M1035 630 L960 705" class="wire" stroke="#374151" ><title>W089 GND PAD.GND → C16.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M960 705 L910 730" class="wire" stroke="#374151" ><title>W090 GND C16.- → U1.IN− | A0 előzetes – ellenőrizendő</title></path>
+<path d="M910 730 L860 830" class="wire" stroke="#374151" ><title>W091 GND U1.IN− → U6.13 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 480 L585 630" class="wire" stroke="#374151" ><title>W092 GND U2.GND_L → C3.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M585 630 L510 605" class="wire" stroke="#374151" ><title>W093 GND C3.- → C4.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M510 605 L510 655" class="wire" stroke="#374151" ><title>W094 GND C4.2 → C6.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M510 605 L435 630" class="wire" stroke="#374151" ><title>W095 GND C4.2 → C12.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M435 630 L410 705" class="wire" stroke="#374151" ><title>W096 GND C12.- → C11.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 705 L335 730" class="wire" stroke="#374151" ><title>W097 GND C11.2 → C5.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 705 L485 780" class="wire" stroke="#374151" ><title>W098 GND C11.2 → U7.8 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M485 780 L485 855" class="wire" stroke="#374151" ><title>W099 GND U7.8 → U7.5 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M485 855 L460 930" class="wire" stroke="#374151" ><title>W100 GND U7.5 → C17.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M460 930 L460 1030" class="wire" stroke="#374151" ><title>W101 GND C17.2 → C19.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M460 1030 L560 1030" class="wire" stroke="#374151" ><title>W102 GND C19.2 → C18.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M460 930 L335 930" class="wire" stroke="#374151" ><title>W103 GND C17.2 → U4.GND | A0 előzetes – ellenőrizendő</title></path>
+<path d="M335 930 L235 930" class="wire" stroke="#374151" ><title>W104 GND U4.GND → U4.SCK | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 930 L235 880" class="wire" stroke="#374151" ><title>W105 GND U4.SCK → U3.GND | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 880 L110 880" class="wire" stroke="#374151" ><title>W106 GND U3.GND → C10.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M110 880 L110 805" class="wire" stroke="#374151" ><title>W107 GND C10.2 → C8.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M110 805 L110 730" class="wire" stroke="#374151" ><title>W108 GND C8.2 → C7.- | A0 előzetes – ellenőrizendő</title></path>
+<path d="M560 1030 L710 1030" class="wire" stroke="#374151" ><title>W109 GND C18.- → R19.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 1030 L710 980" class="wire" stroke="#374151" ><title>W110 GND R19.2 → R18.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M435 630 L410 480" class="wire" stroke="#374151" ><title>W111 GND C12.- → U2.GND_R | A0 előzetes – ellenőrizendő</title></path>
+<path d="M710 1030 L860 1005" class="wire" stroke="#374151" ><title>W112 GND R19.2 → C15.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 930 L185 1080" class="wire" stroke="#374151" ><title>W113 GND U4.SCK → PAD.AUDIO_GND | A0 előzetes – ellenőrizendő</title></path>
+<path d="M185 1080 L160 1080" class="wire" stroke="#374151" ><title>W114 GND PAD.AUDIO_GND → U4.AGND | A0 előzetes – ellenőrizendő</title></path>
+<path d="M585 630 L710 730" class="wire" stroke="#374151" ><title>W115 GND C3.- → U1.OUT− | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 480 L235 480" class="wire" stroke="#374151" ><title>W116 GND U2.GND_R → R9.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 480 L235 430" class="wire" stroke="#374151" ><title>W117 GND R9.2 → R8.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 430 L235 380" class="wire" stroke="#374151" ><title>W118 GND R8.2 → R7.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 430 L160 430" class="wire" stroke="#374151" ><title>W119 GND R8.2 → Q3.E | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 480 L235 580" class="wire" stroke="#374151" ><title>W120 GND R9.2 → R13.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 380 L160 280" class="wire" stroke="#374151" ><title>W121 GND R7.2 → U5.7 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M160 280 L85 280" class="wire" stroke="#374151" ><title>W122 GND U5.7 → C13.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M160 280 L185 180" class="wire" stroke="#374151" ><title>W123 GND U5.7 → U5.9 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M185 180 L260 180" class="wire" stroke="#374151" ><title>W124 GND U5.9 → U5.12 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M235 580 L185 580" class="wire" stroke="#374151" stroke-dasharray="5 4"><title>W125 GND R13.2 → D4.A | DNP – ne kösd be</title></path>
+<path d="M860 1005 L860 1030" class="wire" stroke="#374151" stroke-dasharray="5 4"><title>W126 GND C15.2 → D6.GND | DNP – ne kösd be</title></path>
+<path d="M335 930 L335 855" class="wire" stroke="#374151" stroke-dasharray="5 4"><title>W127 GND U4.GND → C9.- | DNP – ne kösd be</title></path>
+<path d="M660 355 L310 930" class="wire" stroke="#2563eb" ><title>W128 I2S_BCK U2.GPIO26 → U4.BCK | A0 előzetes – ellenőrizendő</title></path>
+<path d="M410 180 L260 930" class="wire" stroke="#2563eb" ><title>W129 I2S_DATA U2.GPIO22 → U4.DIN | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 330 L285 930" class="wire" stroke="#2563eb" ><title>W130 I2S_LR U2.GPIO25 → U4.LCK | A0 előzetes – ellenőrizendő</title></path>
+<path d="M485 830 L510 1080" class="wire" stroke="#7e22ce" ><title>W131 K_BUS U7.6 → PAD.K_BUS | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 255 L635 780" class="wire" stroke="#7e22ce" ><title>W132 K_RX U2.GPIO35 → U7.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M660 380 L685 1055" class="wire" stroke="#7e22ce" ><title>W133 K_TX U2.GPIO27 → PAD.K_TX_A | A0 előzetes – ellenőrizendő</title></path>
+<path d="M635 855 L535 930" class="wire" stroke="#7e22ce" ><title>W134 K_TXD U7.4 → R22.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M535 930 L535 1080" class="wire" stroke="#7e22ce" ><title>W135 K_TXD R22.2 → PAD.K_TX_B | A0 előzetes – ellenőrizendő</title></path>
+<path d="M85 330 L135 430" class="wire" stroke="#a16207" ><title>W136 OE_BASE R6.2 → Q3.B | A0 előzetes – ellenőrizendő</title></path>
+<path d="M135 430 L335 380" class="wire" stroke="#a16207" ><title>W137 OE_BASE Q3.B → R7.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M835 480 L710 580" class="wire" stroke="#b91c1c" ><title>W138 P_BASE Q2.B → R3.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M835 480 L1010 555" class="wire" stroke="#b91c1c" ><title>W139 P_BASE Q2.B → R4.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M785 280 L860 380" class="wire" stroke="#b91c1c" ><title>W140 P_GATE Q1.G → D3.A | A0 előzetes – ellenőrizendő</title></path>
+<path d="M860 380 L910 505" class="wire" stroke="#b91c1c" ><title>W141 P_GATE D3.A → R1.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M910 505 L810 530" class="wire" stroke="#b91c1c" ><title>W142 P_GATE R1.2 → R2.1 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M810 480 L710 530" class="wire" stroke="#b91c1c" ><title>W143 P_SINK Q2.C → R2.2 | A0 előzetes – ellenőrizendő</title></path>
+<path d="M1010 255 L1035 155" class="wire" stroke="#b91c1c" ><title>W144 VIN12 F1.1 → PAD.VIN12 | A0 előzetes – ellenőrizendő</title></path>
+<text x="760" y="270" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">Q1 IRF9540N</text>
+<text x="772.5" y="320" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">D2 1.5KE18A</text>
+<text x="797.5" y="370" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">D3 BZX55C12</text>
+<text x="747.5" y="420" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C2</text>
+<text x="947.5" y="295" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">D1 SB560</text>
+<text x="960" y="395" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C1</text>
+<text x="960" y="495" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R1</text>
+<text x="810" y="620" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U1 CR-4030S-05</text>
+<text x="760" y="770" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R14</text>
+<text x="585" y="1020" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C18</text>
+<text x="472.5" y="920" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C17</text>
+<text x="560" y="770" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U7 E-L9637D</text>
+<text x="235" y="870" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U3 PAC-3V3-3P</text>
+<text x="122.5" y="870" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C10</text>
+<text x="235" y="920" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U4 PCM5102A</text>
+<text x="347.5" y="845" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C9</text>
+<text x="535" y="145" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U2 ESP32</text>
+<text x="422.5" y="695" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C11</text>
+<text x="585" y="920" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R22</text>
+<text x="760" y="820" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R15</text>
+<text x="760" y="870" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R16</text>
+<text x="760" y="920" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R17</text>
+<text x="472.5" y="1020" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C19</text>
+<text x="135" y="620" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">D5 BAT85</text>
+<text x="235" y="695" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">L1 10 µH</text>
+<text x="122.5" y="720" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C7</text>
+<text x="122.5" y="795" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C8</text>
+<text x="610" y="620" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C3</text>
+<text x="522.5" y="595" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C4</text>
+<text x="522.5" y="645" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C6</text>
+<text x="447.5" y="620" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C12</text>
+<text x="347.5" y="720" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C5</text>
+<text x="972.5" y="695" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C16</text>
+<text x="935" y="795" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U6 TJA1055</text>
+<text x="872.5" y="995" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C15</text>
+<text x="285" y="320" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R5</text>
+<text x="235" y="170" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">U5 SN74AHCT125N</text>
+<text x="97.5" y="270" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">C13</text>
+<text x="760" y="970" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R18</text>
+<text x="960" y="995" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R20</text>
+<text x="860" y="1020" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">D6 PESD2CAN</text>
+<text x="960" y="1045" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R21</text>
+<text x="760" y="1020" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R19</text>
+<text x="285" y="470" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R9</text>
+<text x="135" y="520" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R11</text>
+<text x="135" y="470" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R10</text>
+<text x="135" y="320" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R6</text>
+<text x="285" y="520" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R12</text>
+<text x="135" y="420" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">Q3 2N5551</text>
+<text x="285" y="570" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R13</text>
+<text x="135" y="570" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">D4 BAT85</text>
+<text x="285" y="420" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R8</text>
+<text x="760" y="570" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R3</text>
+<text x="922.5" y="245" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">F1 1 A</text>
+<text x="835" y="470" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">Q2 2N5551</text>
+<text x="960" y="545" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R4</text>
+<text x="285" y="370" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R7</text>
+<text x="760" y="520" text-anchor="middle" class="ref" style="paint-order:stroke;stroke:white;stroke-width:3px">R2</text>
+<circle cx="735" cy="280" r="4" class="endpoint" opacity="1"><title>Q1.S · 13,7</title></circle>
+<text x="740" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q1.S</text>
+<circle cx="710" cy="330" r="4" class="endpoint" opacity="1"><title>D2.K · 14,9</title></circle>
+<text x="715" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D2.K</text>
+<circle cx="735" cy="380" r="4" class="endpoint" opacity="1"><title>D3.K · 13,11</title></circle>
+<text x="740" y="375" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D3.K</text>
+<circle cx="760" cy="430" r="4" class="endpoint" opacity="1"><title>C2.1 · 12,13</title></circle>
+<text x="765" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C2.1</text>
+<circle cx="885" cy="305" r="4" class="endpoint" opacity="1"><title>D1.K · 7,8</title></circle>
+<text x="890" y="300" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D1.K</text>
+<circle cx="985" cy="405" r="4" class="endpoint" opacity="1"><title>C1.+ · 3,12</title></circle>
+<text x="990" y="400" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C1.+</text>
+<circle cx="1010" cy="505" r="4" class="endpoint" opacity="1"><title>R1.1 · 2,16</title></circle>
+<text x="1015" y="500" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R1.1</text>
+<circle cx="760" cy="280" r="4" class="endpoint" opacity="1"><title>Q1.D · 12,7</title></circle>
+<text x="765" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q1.D</text>
+<circle cx="910" cy="630" r="4" class="endpoint" opacity="1"><title>U1.IN+ · 6,21</title></circle>
+<text x="915" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U1.IN+</text>
+<circle cx="810" cy="780" r="4" class="endpoint" opacity="1"><title>R14.1 · 10,27</title></circle>
+<text x="815" y="775" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R14.1</text>
+<circle cx="610" cy="1030" r="4" class="endpoint" opacity="1"><title>C18.+ · 18,37</title></circle>
+<text x="615" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C18.+</text>
+<circle cx="485" cy="930" r="4" class="endpoint" opacity="1"><title>C17.1 · 23,33</title></circle>
+<text x="490" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C17.1</text>
+<circle cx="485" cy="805" r="4" class="endpoint" opacity="1"><title>U7.7 · 23,28</title></circle>
+<text x="490" y="800" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.7</text>
+<circle cx="185" cy="880" r="4" class="endpoint" opacity="1"><title>U3.OUT · 35,31</title></circle>
+<text x="190" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U3.OUT</text>
+<circle cx="135" cy="880" r="4" class="endpoint" opacity="1"><title>C10.1 · 37,31</title></circle>
+<text x="140" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C10.1</text>
+<circle cx="360" cy="930" r="4" class="endpoint" opacity="1"><title>U4.VCC · 28,33</title></circle>
+<text x="365" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.VCC</text>
+<circle cx="360" cy="855" r="4" class="endpoint" opacity="1"><title>C9.+ · 28,30</title></circle>
+<text x="365" y="850" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C9.+</text>
+<circle cx="410" cy="505" r="4" class="endpoint" opacity="1"><title>U2.3V3 · 26,16</title></circle>
+<text x="415" y="500" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.3V3</text>
+<circle cx="435" cy="705" r="4" class="endpoint" opacity="1"><title>C11.1 · 25,24</title></circle>
+<text x="440" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C11.1</text>
+<circle cx="635" cy="830" r="4" class="endpoint" opacity="1"><title>U7.3 · 17,29</title></circle>
+<text x="640" y="825" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.3</text>
+<circle cx="635" cy="930" r="4" class="endpoint" opacity="1"><title>R22.1 · 17,33</title></circle>
+<text x="640" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R22.1</text>
+<circle cx="810" cy="830" r="4" class="endpoint" opacity="1"><title>R15.1 · 10,29</title></circle>
+<text x="815" y="825" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R15.1</text>
+<circle cx="810" cy="880" r="4" class="endpoint" opacity="1"><title>R16.1 · 10,31</title></circle>
+<text x="815" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R16.1</text>
+<circle cx="810" cy="930" r="4" class="endpoint" opacity="1"><title>R17.1 · 10,33</title></circle>
+<text x="815" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R17.1</text>
+<circle cx="485" cy="1030" r="4" class="endpoint" opacity="1"><title>C19.1 · 23,37</title></circle>
+<text x="490" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C19.1</text>
+<circle cx="85" cy="630" r="4" class="endpoint" opacity="1"><title>D5.K · 39,21</title></circle>
+<text x="90" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D5.K</text>
+<circle cx="185" cy="705" r="4" class="endpoint" opacity="1"><title>L1.2 · 35,24</title></circle>
+<text x="190" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">L1.2</text>
+<circle cx="135" cy="730" r="4" class="endpoint" opacity="1"><title>C7.+ · 37,25</title></circle>
+<text x="140" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C7.+</text>
+<circle cx="135" cy="805" r="4" class="endpoint" opacity="1"><title>C8.1 · 37,28</title></circle>
+<text x="140" y="800" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C8.1</text>
+<circle cx="285" cy="880" r="4" class="endpoint" opacity="1"><title>U3.IN · 31,31</title></circle>
+<text x="290" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U3.IN</text>
+<circle cx="710" cy="630" r="4" class="endpoint" opacity="1"><title>U1.OUT+ · 14,21</title></circle>
+<text x="715" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U1.OUT+</text>
+<circle cx="635" cy="630" r="4" class="endpoint" opacity="1"><title>C3.+ · 17,21</title></circle>
+<text x="640" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C3.+</text>
+<circle cx="535" cy="605" r="4" class="endpoint" opacity="1"><title>C4.1 · 21,20</title></circle>
+<text x="540" y="600" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C4.1</text>
+<circle cx="535" cy="655" r="4" class="endpoint" opacity="1"><title>C6.1 · 21,22</title></circle>
+<text x="540" y="650" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C6.1</text>
+<circle cx="460" cy="630" r="4" class="endpoint" opacity="1"><title>C12.+ · 24,21</title></circle>
+<text x="465" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C12.+</text>
+<circle cx="660" cy="505" r="4" class="endpoint" opacity="1"><title>U2.5V · 16,16</title></circle>
+<text x="665" y="500" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.5V</text>
+<circle cx="360" cy="730" r="4" class="endpoint" opacity="1"><title>C5.+ · 28,25</title></circle>
+<text x="365" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C5.+</text>
+<circle cx="285" cy="705" r="4" class="endpoint" opacity="1"><title>L1.1 · 31,24</title></circle>
+<text x="290" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">L1.1</text>
+<circle cx="985" cy="705" r="4" class="endpoint" opacity="1"><title>C16.+ · 3,24</title></circle>
+<text x="990" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C16.+</text>
+<circle cx="860" cy="905" r="4" class="endpoint" opacity="1"><title>U6.10 · 8,32</title></circle>
+<text x="865" y="900" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.10</text>
+<circle cx="885" cy="1005" r="4" class="endpoint" opacity="1"><title>C15.1 · 7,36</title></circle>
+<text x="890" y="1000" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C15.1</text>
+<circle cx="335" cy="330" r="4" class="endpoint" opacity="1"><title>R5.1 · 29,9</title></circle>
+<text x="340" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R5.1</text>
+<circle cx="310" cy="180" r="4" class="endpoint" opacity="1"><title>U5.14 · 30,3</title></circle>
+<text x="315" y="175" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.14</text>
+<circle cx="285" cy="180" r="4" class="endpoint" opacity="1"><title>U5.13 · 31,3</title></circle>
+<text x="290" y="175" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.13</text>
+<circle cx="210" cy="180" r="4" class="endpoint" opacity="1"><title>U5.10 · 34,3</title></circle>
+<text x="215" y="175" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.10</text>
+<circle cx="110" cy="280" r="4" class="endpoint" opacity="1"><title>C13.1 · 38,7</title></circle>
+<text x="115" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C13.1</text>
+<circle cx="135" cy="1080" r="4" class="endpoint" opacity="1"><title>U4.L · 37,39</title></circle>
+<text x="140" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.L</text>
+<circle cx="85" cy="1080" r="4" class="endpoint" opacity="1"><title>PAD.AUDIO_L · 39,39</title></circle>
+<text x="90" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">AUDIO_L</text>
+<circle cx="110" cy="1080" r="4" class="endpoint" opacity="1"><title>U4.R · 38,39</title></circle>
+<text x="115" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.R</text>
+<circle cx="85" cy="1055" r="4" class="endpoint" opacity="1"><title>PAD.AUDIO_R · 39,38</title></circle>
+<text x="90" y="1050" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">AUDIO_R</text>
+<circle cx="860" cy="805" r="4" class="endpoint" opacity="1"><title>U6.14 · 8,28</title></circle>
+<text x="865" y="800" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.14</text>
+<circle cx="710" cy="780" r="4" class="endpoint" opacity="1"><title>R14.2 · 14,27</title></circle>
+<text x="715" y="775" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R14.2</text>
+<circle cx="1010" cy="955" r="4" class="endpoint" opacity="1"><title>U6.7 · 2,34</title></circle>
+<text x="1015" y="950" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.7</text>
+<circle cx="660" cy="280" r="4" class="endpoint" opacity="1"><title>U2.GPIO32 · 16,7</title></circle>
+<text x="665" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO32</text>
+<circle cx="810" cy="980" r="4" class="endpoint" opacity="1"><title>R18.1 · 10,35</title></circle>
+<text x="815" y="975" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R18.1</text>
+<circle cx="1010" cy="930" r="4" class="endpoint" opacity="1"><title>U6.6 · 2,33</title></circle>
+<text x="1015" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.6</text>
+<circle cx="660" cy="230" r="4" class="endpoint" opacity="1"><title>U2.GPIO34 · 16,5</title></circle>
+<text x="665" y="225" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO34</text>
+<circle cx="710" cy="880" r="4" class="endpoint" opacity="1"><title>R16.2 · 14,31</title></circle>
+<text x="715" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R16.2</text>
+<circle cx="1010" cy="880" r="4" class="endpoint" opacity="1"><title>U6.4 · 2,31</title></circle>
+<text x="1015" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.4</text>
+<circle cx="860" cy="880" r="4" class="endpoint" opacity="1"><title>U6.11 · 8,31</title></circle>
+<text x="865" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.11</text>
+<circle cx="785" cy="1080" r="4" class="endpoint" opacity="1"><title>PAD.CAN_H · 11,39</title></circle>
+<text x="790" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CAN_H</text>
+<circle cx="910" cy="1005" r="4" class="endpoint" opacity="1"><title>R20.2 · 6,36</title></circle>
+<text x="915" y="1000" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R20.2</text>
+<circle cx="885" cy="1080" r="4" class="endpoint" opacity="1"><title>D6.IO1 · 7,39</title></circle>
+<text x="890" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D6.IO1</text>
+<circle cx="860" cy="855" r="4" class="endpoint" opacity="1"><title>U6.12 · 8,30</title></circle>
+<text x="865" y="850" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.12</text>
+<circle cx="735" cy="1080" r="4" class="endpoint" opacity="1"><title>PAD.CAN_L · 13,39</title></circle>
+<text x="740" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CAN_L</text>
+<circle cx="910" cy="1055" r="4" class="endpoint" opacity="1"><title>R21.2 · 6,38</title></circle>
+<text x="915" y="1050" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R21.2</text>
+<circle cx="835" cy="1080" r="4" class="endpoint" opacity="1"><title>D6.IO2 · 9,39</title></circle>
+<text x="840" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D6.IO2</text>
+<circle cx="860" cy="955" r="4" class="endpoint" opacity="1"><title>U6.8 · 8,34</title></circle>
+<text x="865" y="950" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.8</text>
+<circle cx="1010" cy="1005" r="4" class="endpoint" opacity="1"><title>R20.1 · 2,36</title></circle>
+<text x="1015" y="1000" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R20.1</text>
+<circle cx="860" cy="930" r="4" class="endpoint" opacity="1"><title>U6.9 · 8,33</title></circle>
+<text x="865" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.9</text>
+<circle cx="1010" cy="1055" r="4" class="endpoint" opacity="1"><title>R21.1 · 2,38</title></circle>
+<text x="1015" y="1050" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R21.1</text>
+<circle cx="410" cy="355" r="4" class="endpoint" opacity="1"><title>U2.GPIO17 · 26,10</title></circle>
+<text x="415" y="350" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO17</text>
+<circle cx="710" cy="830" r="4" class="endpoint" opacity="1"><title>R15.2 · 14,29</title></circle>
+<text x="715" y="825" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R15.2</text>
+<circle cx="1010" cy="855" r="4" class="endpoint" opacity="1"><title>U6.3 · 2,30</title></circle>
+<text x="1015" y="850" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.3</text>
+<circle cx="660" cy="305" r="4" class="endpoint" opacity="1"><title>U2.GPIO33 · 16,8</title></circle>
+<text x="665" y="300" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO33</text>
+<circle cx="1010" cy="905" r="4" class="endpoint" opacity="1"><title>U6.5 · 2,32</title></circle>
+<text x="1015" y="900" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.5</text>
+<circle cx="810" cy="1030" r="4" class="endpoint" opacity="1"><title>R19.1 · 10,37</title></circle>
+<text x="815" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R19.1</text>
+<circle cx="410" cy="380" r="4" class="endpoint" opacity="1"><title>U2.GPIO16 · 26,11</title></circle>
+<text x="415" y="375" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO16</text>
+<circle cx="660" cy="730" r="4" class="endpoint" opacity="1"><title>PAD.CAN_TX_A · 16,25</title></circle>
+<text x="665" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CAN_TX_A</text>
+<circle cx="1010" cy="830" r="4" class="endpoint" opacity="1"><title>U6.2 · 2,29</title></circle>
+<text x="1015" y="825" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.2</text>
+<circle cx="710" cy="930" r="4" class="endpoint" opacity="1"><title>R17.2 · 14,33</title></circle>
+<text x="715" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R17.2</text>
+<circle cx="685" cy="755" r="4" class="endpoint" opacity="1"><title>PAD.CAN_TX_B · 15,26</title></circle>
+<text x="690" y="750" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CAN_TX_B</text>
+<circle cx="410" cy="255" r="4" class="endpoint" opacity="1"><title>U2.GPIO21 · 26,6</title></circle>
+<text x="415" y="250" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO21</text>
+<circle cx="210" cy="280" r="4" class="endpoint" opacity="1"><title>U5.5 · 34,7</title></circle>
+<text x="215" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.5</text>
+<circle cx="335" cy="480" r="4" class="endpoint" opacity="1"><title>R9.1 · 29,15</title></circle>
+<text x="340" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R9.1</text>
+<circle cx="185" cy="280" r="4" class="endpoint" opacity="1"><title>U5.6 · 35,7</title></circle>
+<text x="190" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.6</text>
+<circle cx="185" cy="530" r="4" class="endpoint" opacity="1"><title>R11.1 · 35,17</title></circle>
+<text x="190" y="525" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R11.1</text>
+<circle cx="85" cy="530" r="4" class="endpoint" opacity="1"><title>R11.2 · 39,17</title></circle>
+<text x="90" y="525" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R11.2</text>
+<circle cx="85" cy="705" r="4" class="endpoint" opacity="1"><title>PAD.CDC_CLK · 39,24</title></circle>
+<text x="90" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CDC_CLK</text>
+<circle cx="260" cy="280" r="4" class="endpoint" opacity="1"><title>U5.3 · 32,7</title></circle>
+<text x="265" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.3</text>
+<circle cx="185" cy="480" r="4" class="endpoint" opacity="1"><title>R10.1 · 35,15</title></circle>
+<text x="190" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R10.1</text>
+<circle cx="85" cy="480" r="4" class="endpoint" opacity="1"><title>R10.2 · 39,15</title></circle>
+<text x="90" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R10.2</text>
+<circle cx="85" cy="680" r="4" class="endpoint" opacity="1"><title>PAD.CDC_DATA · 39,23</title></circle>
+<text x="90" y="675" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CDC_DATA</text>
+<circle cx="410" cy="305" r="4" class="endpoint" opacity="1"><title>U2.GPIO18 · 26,8</title></circle>
+<text x="415" y="300" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO18</text>
+<circle cx="185" cy="330" r="4" class="endpoint" opacity="1"><title>R6.1 · 35,9</title></circle>
+<text x="190" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R6.1</text>
+<circle cx="335" cy="530" r="4" class="endpoint" opacity="1"><title>R12.1 · 29,17</title></circle>
+<text x="340" y="525" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R12.1</text>
+<circle cx="85" cy="405" r="4" class="endpoint" opacity="1"><title>PAD.CDC_IN · 39,12</title></circle>
+<text x="90" y="400" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">CDC_IN</text>
+<circle cx="310" cy="280" r="4" class="endpoint" opacity="1"><title>U5.1 · 30,7</title></circle>
+<text x="315" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.1</text>
+<circle cx="235" cy="280" r="4" class="endpoint" opacity="1"><title>U5.4 · 33,7</title></circle>
+<text x="240" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.4</text>
+<circle cx="235" cy="330" r="4" class="endpoint" opacity="1"><title>R5.2 · 33,9</title></circle>
+<text x="240" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R5.2</text>
+<circle cx="110" cy="430" r="4" class="endpoint" opacity="1"><title>Q3.C · 38,13</title></circle>
+<text x="115" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q3.C</text>
+<circle cx="410" cy="280" r="4" class="endpoint" opacity="1"><title>U2.GPIO19 · 26,7</title></circle>
+<text x="415" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO19</text>
+<circle cx="235" cy="530" r="4" class="endpoint" opacity="1"><title>R12.2 · 33,17</title></circle>
+<text x="240" y="525" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R12.2</text>
+<circle cx="335" cy="580" r="4" class="endpoint" opacity="1"><title>R13.1 · 29,19</title></circle>
+<text x="340" y="575" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R13.1</text>
+<circle cx="85" cy="580" r="4" class="endpoint" opacity="1"><title>D4.K · 39,19</title></circle>
+<text x="90" y="575" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D4.K</text>
+<circle cx="185" cy="630" r="4" class="endpoint" opacity="1"><title>D5.A · 35,21</title></circle>
+<text x="190" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D5.A</text>
+<circle cx="410" cy="155" r="4" class="endpoint" opacity="1"><title>U2.GPIO23 · 26,2</title></circle>
+<text x="415" y="150" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO23</text>
+<circle cx="285" cy="280" r="4" class="endpoint" opacity="1"><title>U5.2 · 31,7</title></circle>
+<text x="290" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.2</text>
+<circle cx="335" cy="430" r="4" class="endpoint" opacity="1"><title>R8.1 · 29,13</title></circle>
+<text x="340" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R8.1</text>
+<circle cx="810" cy="580" r="4" class="endpoint" opacity="1"><title>R3.1 · 10,19</title></circle>
+<text x="815" y="575" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R3.1</text>
+<circle cx="1035" cy="605" r="4" class="endpoint" opacity="1"><title>PAD.ENABLE12 · 1,20</title></circle>
+<text x="1040" y="600" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">ENABLE12</text>
+<circle cx="835" cy="255" r="4" class="endpoint" opacity="1"><title>F1.2 · 9,6</title></circle>
+<text x="840" y="250" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">F1.2</text>
+<circle cx="1010" cy="305" r="4" class="endpoint" opacity="1"><title>D1.A · 2,8</title></circle>
+<text x="1015" y="300" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D1.A</text>
+<circle cx="835" cy="330" r="4" class="endpoint" opacity="1"><title>D2.A · 9,9</title></circle>
+<text x="840" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D2.A</text>
+<circle cx="935" cy="405" r="4" class="endpoint" opacity="1"><title>C1.- · 5,12</title></circle>
+<text x="940" y="400" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C1.-</text>
+<circle cx="860" cy="480" r="4" class="endpoint" opacity="1"><title>Q2.E · 8,15</title></circle>
+<text x="865" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q2.E</text>
+<circle cx="910" cy="555" r="4" class="endpoint" opacity="1"><title>R4.2 · 6,18</title></circle>
+<text x="915" y="550" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R4.2</text>
+<circle cx="735" cy="430" r="4" class="endpoint" opacity="1"><title>C2.2 · 13,13</title></circle>
+<text x="740" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C2.2</text>
+<circle cx="660" cy="480" r="4" class="endpoint" opacity="1"><title>U2.GND_L · 16,15</title></circle>
+<text x="665" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GND_L</text>
+<circle cx="1035" cy="630" r="4" class="endpoint" opacity="1"><title>PAD.GND · 1,21</title></circle>
+<text x="1040" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">GND</text>
+<circle cx="960" cy="705" r="4" class="endpoint" opacity="1"><title>C16.- · 4,24</title></circle>
+<text x="965" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C16.-</text>
+<circle cx="910" cy="730" r="4" class="endpoint" opacity="1"><title>U1.IN− · 6,25</title></circle>
+<text x="915" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U1.IN−</text>
+<circle cx="860" cy="830" r="4" class="endpoint" opacity="1"><title>U6.13 · 8,29</title></circle>
+<text x="865" y="825" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U6.13</text>
+<circle cx="585" cy="630" r="4" class="endpoint" opacity="1"><title>C3.- · 19,21</title></circle>
+<text x="590" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C3.-</text>
+<circle cx="510" cy="605" r="4" class="endpoint" opacity="1"><title>C4.2 · 22,20</title></circle>
+<text x="515" y="600" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C4.2</text>
+<circle cx="510" cy="655" r="4" class="endpoint" opacity="1"><title>C6.2 · 22,22</title></circle>
+<text x="515" y="650" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C6.2</text>
+<circle cx="435" cy="630" r="4" class="endpoint" opacity="1"><title>C12.- · 25,21</title></circle>
+<text x="440" y="625" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C12.-</text>
+<circle cx="410" cy="705" r="4" class="endpoint" opacity="1"><title>C11.2 · 26,24</title></circle>
+<text x="415" y="700" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C11.2</text>
+<circle cx="335" cy="730" r="4" class="endpoint" opacity="1"><title>C5.- · 29,25</title></circle>
+<text x="340" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C5.-</text>
+<circle cx="485" cy="780" r="4" class="endpoint" opacity="1"><title>U7.8 · 23,27</title></circle>
+<text x="490" y="775" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.8</text>
+<circle cx="485" cy="855" r="4" class="endpoint" opacity="1"><title>U7.5 · 23,30</title></circle>
+<text x="490" y="850" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.5</text>
+<circle cx="460" cy="930" r="4" class="endpoint" opacity="1"><title>C17.2 · 24,33</title></circle>
+<text x="465" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C17.2</text>
+<circle cx="460" cy="1030" r="4" class="endpoint" opacity="1"><title>C19.2 · 24,37</title></circle>
+<text x="465" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C19.2</text>
+<circle cx="560" cy="1030" r="4" class="endpoint" opacity="1"><title>C18.- · 20,37</title></circle>
+<text x="565" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C18.-</text>
+<circle cx="335" cy="930" r="4" class="endpoint" opacity="1"><title>U4.GND · 29,33</title></circle>
+<text x="340" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.GND</text>
+<circle cx="235" cy="930" r="4" class="endpoint" opacity="1"><title>U4.SCK · 33,33</title></circle>
+<text x="240" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.SCK</text>
+<circle cx="235" cy="880" r="4" class="endpoint" opacity="1"><title>U3.GND · 33,31</title></circle>
+<text x="240" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U3.GND</text>
+<circle cx="110" cy="880" r="4" class="endpoint" opacity="1"><title>C10.2 · 38,31</title></circle>
+<text x="115" y="875" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C10.2</text>
+<circle cx="110" cy="805" r="4" class="endpoint" opacity="1"><title>C8.2 · 38,28</title></circle>
+<text x="115" y="800" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C8.2</text>
+<circle cx="110" cy="730" r="4" class="endpoint" opacity="1"><title>C7.- · 38,25</title></circle>
+<text x="115" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C7.-</text>
+<circle cx="710" cy="1030" r="4" class="endpoint" opacity="1"><title>R19.2 · 14,37</title></circle>
+<text x="715" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R19.2</text>
+<circle cx="710" cy="980" r="4" class="endpoint" opacity="1"><title>R18.2 · 14,35</title></circle>
+<text x="715" y="975" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R18.2</text>
+<circle cx="410" cy="480" r="4" class="endpoint" opacity="1"><title>U2.GND_R · 26,15</title></circle>
+<text x="415" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GND_R</text>
+<circle cx="860" cy="1005" r="4" class="endpoint" opacity="1"><title>C15.2 · 8,36</title></circle>
+<text x="865" y="1000" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C15.2</text>
+<circle cx="185" cy="1080" r="4" class="endpoint" opacity="1"><title>PAD.AUDIO_GND · 35,39</title></circle>
+<text x="190" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">AUDIO_GND</text>
+<circle cx="160" cy="1080" r="4" class="endpoint" opacity="1"><title>U4.AGND · 36,39</title></circle>
+<text x="165" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.AGND</text>
+<circle cx="710" cy="730" r="4" class="endpoint" opacity="1"><title>U1.OUT− · 14,25</title></circle>
+<text x="715" y="725" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U1.OUT−</text>
+<circle cx="235" cy="480" r="4" class="endpoint" opacity="1"><title>R9.2 · 33,15</title></circle>
+<text x="240" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R9.2</text>
+<circle cx="235" cy="430" r="4" class="endpoint" opacity="1"><title>R8.2 · 33,13</title></circle>
+<text x="240" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R8.2</text>
+<circle cx="235" cy="380" r="4" class="endpoint" opacity="1"><title>R7.2 · 33,11</title></circle>
+<text x="240" y="375" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R7.2</text>
+<circle cx="160" cy="430" r="4" class="endpoint" opacity="1"><title>Q3.E · 36,13</title></circle>
+<text x="165" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q3.E</text>
+<circle cx="235" cy="580" r="4" class="endpoint" opacity="1"><title>R13.2 · 33,19</title></circle>
+<text x="240" y="575" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R13.2</text>
+<circle cx="160" cy="280" r="4" class="endpoint" opacity="1"><title>U5.7 · 36,7</title></circle>
+<text x="165" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.7</text>
+<circle cx="85" cy="280" r="4" class="endpoint" opacity="1"><title>C13.2 · 39,7</title></circle>
+<text x="90" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C13.2</text>
+<circle cx="185" cy="180" r="4" class="endpoint" opacity="1"><title>U5.9 · 35,3</title></circle>
+<text x="190" y="175" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.9</text>
+<circle cx="260" cy="180" r="4" class="endpoint" opacity="1"><title>U5.12 · 32,3</title></circle>
+<text x="265" y="175" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U5.12</text>
+<circle cx="185" cy="580" r="4" class="endpoint" opacity="1"><title>D4.A · 35,19</title></circle>
+<text x="190" y="575" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D4.A</text>
+<circle cx="860" cy="1030" r="4" class="endpoint" opacity="1"><title>D6.GND · 8,37</title></circle>
+<text x="865" y="1025" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D6.GND</text>
+<circle cx="335" cy="855" r="4" class="endpoint" opacity="1"><title>C9.- · 29,30</title></circle>
+<text x="340" y="850" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">C9.-</text>
+<circle cx="660" cy="355" r="4" class="endpoint" opacity="1"><title>U2.GPIO26 · 16,10</title></circle>
+<text x="665" y="350" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO26</text>
+<circle cx="310" cy="930" r="4" class="endpoint" opacity="1"><title>U4.BCK · 30,33</title></circle>
+<text x="315" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.BCK</text>
+<circle cx="410" cy="180" r="4" class="endpoint" opacity="1"><title>U2.GPIO22 · 26,3</title></circle>
+<text x="415" y="175" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO22</text>
+<circle cx="260" cy="930" r="4" class="endpoint" opacity="1"><title>U4.DIN · 32,33</title></circle>
+<text x="265" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.DIN</text>
+<circle cx="660" cy="330" r="4" class="endpoint" opacity="1"><title>U2.GPIO25 · 16,9</title></circle>
+<text x="665" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO25</text>
+<circle cx="285" cy="930" r="4" class="endpoint" opacity="1"><title>U4.LCK · 31,33</title></circle>
+<text x="290" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U4.LCK</text>
+<circle cx="485" cy="830" r="4" class="endpoint" opacity="1"><title>U7.6 · 23,29</title></circle>
+<text x="490" y="825" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.6</text>
+<circle cx="510" cy="1080" r="4" class="endpoint" opacity="1"><title>PAD.K_BUS · 22,39</title></circle>
+<text x="515" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">K_BUS</text>
+<circle cx="660" cy="255" r="4" class="endpoint" opacity="1"><title>U2.GPIO35 · 16,6</title></circle>
+<text x="665" y="250" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO35</text>
+<circle cx="635" cy="780" r="4" class="endpoint" opacity="1"><title>U7.1 · 17,27</title></circle>
+<text x="640" y="775" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.1</text>
+<circle cx="660" cy="380" r="4" class="endpoint" opacity="1"><title>U2.GPIO27 · 16,11</title></circle>
+<text x="665" y="375" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U2.GPIO27</text>
+<circle cx="685" cy="1055" r="4" class="endpoint" opacity="1"><title>PAD.K_TX_A · 15,38</title></circle>
+<text x="690" y="1050" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">K_TX_A</text>
+<circle cx="635" cy="855" r="4" class="endpoint" opacity="1"><title>U7.4 · 17,30</title></circle>
+<text x="640" y="850" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">U7.4</text>
+<circle cx="535" cy="930" r="4" class="endpoint" opacity="1"><title>R22.2 · 21,33</title></circle>
+<text x="540" y="925" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R22.2</text>
+<circle cx="535" cy="1080" r="4" class="endpoint" opacity="1"><title>PAD.K_TX_B · 21,39</title></circle>
+<text x="540" y="1075" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">K_TX_B</text>
+<circle cx="85" cy="330" r="4" class="endpoint" opacity="1"><title>R6.2 · 39,9</title></circle>
+<text x="90" y="325" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R6.2</text>
+<circle cx="135" cy="430" r="4" class="endpoint" opacity="1"><title>Q3.B · 37,13</title></circle>
+<text x="140" y="425" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q3.B</text>
+<circle cx="335" cy="380" r="4" class="endpoint" opacity="1"><title>R7.1 · 29,11</title></circle>
+<text x="340" y="375" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R7.1</text>
+<circle cx="835" cy="480" r="4" class="endpoint" opacity="1"><title>Q2.B · 9,15</title></circle>
+<text x="840" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q2.B</text>
+<circle cx="710" cy="580" r="4" class="endpoint" opacity="1"><title>R3.2 · 14,19</title></circle>
+<text x="715" y="575" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R3.2</text>
+<circle cx="1010" cy="555" r="4" class="endpoint" opacity="1"><title>R4.1 · 2,18</title></circle>
+<text x="1015" y="550" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R4.1</text>
+<circle cx="785" cy="280" r="4" class="endpoint" opacity="1"><title>Q1.G · 11,7</title></circle>
+<text x="790" y="275" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q1.G</text>
+<circle cx="860" cy="380" r="4" class="endpoint" opacity="1"><title>D3.A · 8,11</title></circle>
+<text x="865" y="375" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">D3.A</text>
+<circle cx="910" cy="505" r="4" class="endpoint" opacity="1"><title>R1.2 · 6,16</title></circle>
+<text x="915" y="500" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R1.2</text>
+<circle cx="810" cy="530" r="4" class="endpoint" opacity="1"><title>R2.1 · 10,17</title></circle>
+<text x="815" y="525" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R2.1</text>
+<circle cx="810" cy="480" r="4" class="endpoint" opacity="1"><title>Q2.C · 10,15</title></circle>
+<text x="815" y="475" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">Q2.C</text>
+<circle cx="710" cy="530" r="4" class="endpoint" opacity="1"><title>R2.2 · 14,17</title></circle>
+<text x="715" y="525" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">R2.2</text>
+<circle cx="1010" cy="255" r="4" class="endpoint" opacity="1"><title>F1.1 · 2,6</title></circle>
+<text x="1015" y="250" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">F1.1</text>
+<circle cx="1035" cy="155" r="4" class="endpoint" opacity="1"><title>PAD.VIN12 · 1,2</title></circle>
+<text x="1040" y="150" class="pin" style="paint-order:stroke;stroke:white;stroke-width:2px">VIN12</text>
+<path d="M85 1120 h26" stroke="#b91c1c" stroke-width="3"/><text x="118" y="1125" class="small">power</text>
+<path d="M240 1120 h26" stroke="#2563eb" stroke-width="3"/><text x="273" y="1125" class="small">audio</text>
+<path d="M395 1120 h26" stroke="#15803d" stroke-width="3"/><text x="428" y="1125" class="small">can</text>
+<path d="M550 1120 h26" stroke="#a16207" stroke-width="3"/><text x="583" y="1125" class="small">cdc</text>
+<path d="M705 1120 h26" stroke="#374151" stroke-width="3"/><text x="738" y="1125" class="small">gnd</text>
+<path d="M860 1120 h26" stroke="#7e22ce" stroke-width="3"/><text x="893" y="1125" class="small">kline</text>
+<text x="85" y="1154" class="small">Dashed wires / outlines = optional DNP. Wire crossings are NOT junctions. Straight lines are endpoints, not physical routes.</text><text x="85" y="1176" class="small">Use the CSV for individual pin-to-pin connections. Column labels refer to original component-side coordinates.</text><text x="85" y="1198" class="small">Actual module dimensions, pinout, automotive transient protection and bus compatibility are pending verification.</text></svg>

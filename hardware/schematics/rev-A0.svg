@@ -1,0 +1,1064 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="3063" viewBox="0 0 1800 3063"><title>Passat 3BG ESP32 adapter — revision A0 electrical schematic</title><style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#1c2633}.txt{font-size:13px}.head{font-size:30px;font-weight:bold;fill:#fff}.subhead{font-size:15px;fill:#cbd5e1}.sect{font-size:21px;font-weight:bold;fill:#123c55}.sub{font-size:14px;fill:#506170}.panel{fill:#fff;stroke:#b3c2cf;stroke-width:1.5}.chip{fill:#e9f1f5;stroke:#1d4058;stroke-width:1.5}.chiptitle{font-size:12px;font-weight:bold}.pin{font-size:12px}.net{font-size:12px;fill:#145b6c;font-weight:bold}.nc{font-size:12px;fill:#89929b}.part{font-size:12px;font-weight:bold}.wire{stroke:#263844;stroke-width:1.6;fill:none;stroke-linecap:round}.ncwire{stroke:#89929b;stroke-width:1.4;fill:none}.symbol{fill:white;stroke:#263844;stroke-width:1.6}.dot{fill:#263844}.note{font-size:12.5px;fill:#465464}.warning{font-size:14px;font-weight:bold;fill:#a13b13}</style><rect width="100%" height="100%" fill="#f3f6f8"/><rect width="100%" height="96" fill="#16364b"/>
+<text x="30" y="40" class="head" text-anchor="start">PASSAT 3BG / ESP32 retrofit — electrical schematic</text>
+<text x="30" y="68" class="subhead" text-anchor="start">REV A0  •  2026-12-17  •  net-labelled schematic  •  component-level bench design / NOT FOR VEHICLE INSTALLATION</text>
+<rect x="30" y="116" width="860" height="1109" rx="8" class="panel"/>
+<text x="50" y="146" class="sect" text-anchor="start">01 / Input protection and high-side power switch</text>
+<text x="50" y="169" class="sub" text-anchor="start">12 V bench input • vehicle source and C17 logic not yet approved</text>
+<rect x="310" y="186" width="280" height="90" rx="5" class="chip"/>
+<text x="450" y="206" class="chiptitle" text-anchor="middle">Q1  IRF9540N · P-MOSFET</text>
+<path d="M310 226 L245 226" class="wire"/>
+<circle cx="245" cy="226" r="2.8" class="dot"/>
+<text x="319" y="230" class="pin" text-anchor="start">3  S</text>
+<text x="239" y="220" class="net" text-anchor="end">12V_PROT</text>
+<path d="M310 251 L245 251" class="wire"/>
+<circle cx="245" cy="251" r="2.8" class="dot"/>
+<text x="319" y="255" class="pin" text-anchor="start">1  G</text>
+<text x="239" y="245" class="net" text-anchor="end">P_GATE</text>
+<path d="M590 226 L655 226" class="wire"/>
+<circle cx="655" cy="226" r="2.8" class="dot"/>
+<text x="581" y="230" class="pin" text-anchor="end">2  D</text>
+<text x="661" y="220" class="net" text-anchor="start">12V_SW</text>
+<rect x="310" y="293" width="280" height="90" rx="5" class="chip"/>
+<text x="450" y="313" class="chiptitle" text-anchor="middle">Q2  2N5551-CF · NPN</text>
+<path d="M310 333 L245 333" class="wire"/>
+<circle cx="245" cy="333" r="2.8" class="dot"/>
+<text x="319" y="337" class="pin" text-anchor="start">B  base</text>
+<text x="239" y="327" class="net" text-anchor="end">P_BASE</text>
+<path d="M590 333 L655 333" class="wire"/>
+<circle cx="655" cy="333" r="2.8" class="dot"/>
+<text x="581" y="337" class="pin" text-anchor="end">C  collector</text>
+<text x="661" y="327" class="net" text-anchor="start">P_SINK</text>
+<path d="M590 358 L655 358" class="wire"/>
+<circle cx="655" cy="358" r="2.8" class="dot"/>
+<text x="581" y="362" class="pin" text-anchor="end">E  emitter</text>
+<text x="661" y="352" class="net" text-anchor="start">GND</text>
+<rect x="310" y="400" width="280" height="90" rx="5" class="chip"/>
+<text x="450" y="420" class="chiptitle" text-anchor="middle">U1  CR-4030S-05 · buck module</text>
+<path d="M310 440 L245 440" class="wire"/>
+<circle cx="245" cy="440" r="2.8" class="dot"/>
+<text x="319" y="444" class="pin" text-anchor="start">IN+  input</text>
+<text x="239" y="434" class="net" text-anchor="end">12V_SW</text>
+<path d="M310 465 L245 465" class="wire"/>
+<circle cx="245" cy="465" r="2.8" class="dot"/>
+<text x="319" y="469" class="pin" text-anchor="start">IN−  return</text>
+<text x="239" y="459" class="net" text-anchor="end">GND</text>
+<path d="M590 440 L655 440" class="wire"/>
+<circle cx="655" cy="440" r="2.8" class="dot"/>
+<text x="581" y="444" class="pin" text-anchor="end">OUT+  5 V</text>
+<text x="661" y="434" class="net" text-anchor="start">5V_SYS</text>
+<path d="M590 465 L655 465" class="wire"/>
+<circle cx="655" cy="465" r="2.8" class="dot"/>
+<text x="581" y="469" class="pin" text-anchor="end">OUT−  return</text>
+<text x="661" y="459" class="net" text-anchor="start">GND</text>
+<text x="250" y="517" class="part" text-anchor="middle">JP1  link · OPEN</text>
+<text x="180" y="534" class="net" text-anchor="end">C16_CAND</text>
+<text x="320" y="534" class="net" text-anchor="start">VIN12</text>
+<circle cx="185" cy="540" r="2.8" class="dot"/>
+<circle cx="315" cy="540" r="2.8" class="dot"/>
+<path d="M185 540 L227 540" class="wire"/>
+<path d="M273 540 L315 540" class="wire"/>
+<path d="M227 540 L237 540" class="wire"/>
+<path d="M263 540 L273 540" class="wire"/>
+<circle cx="237" cy="540" r="3" class="symbol"/><circle cx="263" cy="540" r="3" class="symbol"/>
+<path d="M237 538 L258 528" class="wire"/>
+<text x="660" y="517" class="part" text-anchor="middle">F1  1 A</text>
+<text x="590" y="534" class="net" text-anchor="end">VIN12</text>
+<text x="730" y="534" class="net" text-anchor="start">FUSED</text>
+<circle cx="595" cy="540" r="2.8" class="dot"/>
+<circle cx="725" cy="540" r="2.8" class="dot"/>
+<path d="M595 540 L637 540" class="wire"/>
+<path d="M683 540 L725 540" class="wire"/>
+<rect x="637" y="533" width="46" height="14" rx="0" class="symbol"/>
+<path d="M637 540 L683 540" class="wire"/>
+<text x="250" y="575" class="part" text-anchor="middle">D1  SB560-3G</text>
+<text x="180" y="592" class="net" text-anchor="end">FUSED</text>
+<text x="320" y="592" class="net" text-anchor="start">12V_PROT</text>
+<circle cx="185" cy="598" r="2.8" class="dot"/>
+<circle cx="315" cy="598" r="2.8" class="dot"/>
+<path d="M185 598 L227 598" class="wire"/>
+<path d="M273 598 L315 598" class="wire"/>
+<path d="M227 598 L241 598" class="wire"/>
+<path d="M259 598 L273 598" class="wire"/>
+<path d="M241 588 L259 598 L241 608 Z" class="symbol"/>
+<path d="M259 587 L259 609" class="wire"/>
+<path d="M259 587 L255 587" class="wire"/>
+<path d="M259 609 L263 609" class="wire"/>
+<text x="660" y="575" class="part" text-anchor="middle">D2  1.5KE18A</text>
+<text x="590" y="592" class="net" text-anchor="end">GND</text>
+<text x="730" y="592" class="net" text-anchor="start">12V_PROT</text>
+<circle cx="595" cy="598" r="2.8" class="dot"/>
+<circle cx="725" cy="598" r="2.8" class="dot"/>
+<path d="M595 598 L637 598" class="wire"/>
+<path d="M683 598 L725 598" class="wire"/>
+<path d="M637 598 L651 598" class="wire"/>
+<path d="M669 598 L683 598" class="wire"/>
+<path d="M651 588 L669 598 L651 608 Z" class="symbol"/>
+<path d="M669 587 L669 609" class="wire"/>
+<path d="M669 587 L675 584" class="wire"/>
+<path d="M669 609 L663 612" class="wire"/>
+<text x="250" y="633" class="part" text-anchor="middle">C1  100 µF / 50 V</text>
+<text x="180" y="650" class="net" text-anchor="end">12V_PROT</text>
+<text x="320" y="650" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="656" r="2.8" class="dot"/>
+<circle cx="315" cy="656" r="2.8" class="dot"/>
+<path d="M185 656 L227 656" class="wire"/>
+<path d="M273 656 L315 656" class="wire"/>
+<path d="M227 656 L246 656" class="wire"/>
+<path d="M254 656 L273 656" class="wire"/>
+<path d="M246 644 L246 668" class="wire"/>
+<path d="M254 644 L254 668" class="wire"/>
+<text x="236" y="643" class="pin" text-anchor="middle">+</text>
+<text x="660" y="633" class="part" text-anchor="middle">C2  100 nF / 50 V</text>
+<text x="590" y="650" class="net" text-anchor="end">12V_PROT</text>
+<text x="730" y="650" class="net" text-anchor="start">GND</text>
+<circle cx="595" cy="656" r="2.8" class="dot"/>
+<circle cx="725" cy="656" r="2.8" class="dot"/>
+<path d="M595 656 L637 656" class="wire"/>
+<path d="M683 656 L725 656" class="wire"/>
+<path d="M637 656 L656 656" class="wire"/>
+<path d="M664 656 L683 656" class="wire"/>
+<path d="M656 644 L656 668" class="wire"/>
+<path d="M664 644 L664 668" class="wire"/>
+<text x="250" y="691" class="part" text-anchor="middle">R1  47 kΩ</text>
+<text x="180" y="708" class="net" text-anchor="end">12V_PROT</text>
+<text x="320" y="708" class="net" text-anchor="start">P_GATE</text>
+<circle cx="185" cy="714" r="2.8" class="dot"/>
+<circle cx="315" cy="714" r="2.8" class="dot"/>
+<path d="M185 714 L227 714" class="wire"/>
+<path d="M273 714 L315 714" class="wire"/>
+<rect x="227" y="707" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="691" class="part" text-anchor="middle">D3  BZX55C12</text>
+<text x="590" y="708" class="net" text-anchor="end">P_GATE</text>
+<text x="730" y="708" class="net" text-anchor="start">12V_PROT</text>
+<circle cx="595" cy="714" r="2.8" class="dot"/>
+<circle cx="725" cy="714" r="2.8" class="dot"/>
+<path d="M595 714 L637 714" class="wire"/>
+<path d="M683 714 L725 714" class="wire"/>
+<path d="M637 714 L651 714" class="wire"/>
+<path d="M669 714 L683 714" class="wire"/>
+<path d="M651 704 L669 714 L651 724 Z" class="symbol"/>
+<path d="M669 703 L669 725" class="wire"/>
+<path d="M669 703 L675 700" class="wire"/>
+<path d="M669 725 L663 728" class="wire"/>
+<text x="250" y="749" class="part" text-anchor="middle">R2  4.7 kΩ</text>
+<text x="180" y="766" class="net" text-anchor="end">P_GATE</text>
+<text x="320" y="766" class="net" text-anchor="start">P_SINK</text>
+<circle cx="185" cy="772" r="2.8" class="dot"/>
+<circle cx="315" cy="772" r="2.8" class="dot"/>
+<path d="M185 772 L227 772" class="wire"/>
+<path d="M273 772 L315 772" class="wire"/>
+<rect x="227" y="765" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="749" class="part" text-anchor="middle">JP2  link · OPEN</text>
+<text x="590" y="766" class="net" text-anchor="end">C17_CAND</text>
+<text x="730" y="766" class="net" text-anchor="start">ENABLE12</text>
+<circle cx="595" cy="772" r="2.8" class="dot"/>
+<circle cx="725" cy="772" r="2.8" class="dot"/>
+<path d="M595 772 L637 772" class="wire"/>
+<path d="M683 772 L725 772" class="wire"/>
+<path d="M637 772 L647 772" class="wire"/>
+<path d="M673 772 L683 772" class="wire"/>
+<circle cx="647" cy="772" r="3" class="symbol"/><circle cx="673" cy="772" r="3" class="symbol"/>
+<path d="M647 770 L668 760" class="wire"/>
+<text x="250" y="807" class="part" text-anchor="middle">R3  22 kΩ</text>
+<text x="180" y="824" class="net" text-anchor="end">ENABLE12</text>
+<text x="320" y="824" class="net" text-anchor="start">P_BASE</text>
+<circle cx="185" cy="830" r="2.8" class="dot"/>
+<circle cx="315" cy="830" r="2.8" class="dot"/>
+<path d="M185 830 L227 830" class="wire"/>
+<path d="M273 830 L315 830" class="wire"/>
+<rect x="227" y="823" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="807" class="part" text-anchor="middle">R4  100 kΩ</text>
+<text x="590" y="824" class="net" text-anchor="end">P_BASE</text>
+<text x="730" y="824" class="net" text-anchor="start">GND</text>
+<circle cx="595" cy="830" r="2.8" class="dot"/>
+<circle cx="725" cy="830" r="2.8" class="dot"/>
+<path d="M595 830 L637 830" class="wire"/>
+<path d="M683 830 L725 830" class="wire"/>
+<rect x="637" y="823" width="46" height="14" rx="0" class="symbol"/>
+<text x="250" y="865" class="part" text-anchor="middle">C3  470 µF / 16 V*</text>
+<text x="180" y="882" class="net" text-anchor="end">5V_SYS</text>
+<text x="320" y="882" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="888" r="2.8" class="dot"/>
+<circle cx="315" cy="888" r="2.8" class="dot"/>
+<path d="M185 888 L227 888" class="wire"/>
+<path d="M273 888 L315 888" class="wire"/>
+<path d="M227 888 L246 888" class="wire"/>
+<path d="M254 888 L273 888" class="wire"/>
+<path d="M246 876 L246 900" class="wire"/>
+<path d="M254 876 L254 900" class="wire"/>
+<text x="236" y="875" class="pin" text-anchor="middle">+</text>
+<text x="660" y="865" class="part" text-anchor="middle">C4  100 nF</text>
+<text x="590" y="882" class="net" text-anchor="end">5V_SYS</text>
+<text x="730" y="882" class="net" text-anchor="start">GND</text>
+<circle cx="595" cy="888" r="2.8" class="dot"/>
+<circle cx="725" cy="888" r="2.8" class="dot"/>
+<path d="M595 888 L637 888" class="wire"/>
+<path d="M683 888 L725 888" class="wire"/>
+<path d="M637 888 L656 888" class="wire"/>
+<path d="M664 888 L683 888" class="wire"/>
+<path d="M656 876 L656 900" class="wire"/>
+<path d="M664 876 L664 900" class="wire"/>
+<text x="50" y="925" class="note" text-anchor="start">• Bench: inject current-limited 12 V at VIN12 and test enable at ENABLE12.</text>
+<text x="50" y="947" class="note" text-anchor="start">• Q1 pin 2/tab is drain; insulate it. Q2 physical pin order: confirm delivered CF datasheet.</text>
+<text x="50" y="969" class="note" text-anchor="start">• D2/D3 cathode is the right-hand terminal; D3 clamps G–S, not GND.</text>
+<text x="50" y="991" class="note" text-anchor="start">• * C3 is a trial fit; verify buck startup, allowed output capacitance and inrush.</text>
+<text x="50" y="1013" class="note" text-anchor="start">• C16 current capability unknown. No automotive load-dump/jump-start qualification.</text>
+<rect x="910" y="116" width="860" height="1109" rx="8" class="panel"/>
+<text x="930" y="146" class="sect" text-anchor="start">02 / ESP32, digital audio and analog supply</text>
+<text x="930" y="169" class="sub" text-anchor="start">Separate DAC rail • GPIO numbers are proposed firmware assignments</text>
+<rect x="1190" y="186" width="280" height="290" rx="5" class="chip"/>
+<text x="1330" y="206" class="chiptitle" text-anchor="middle">U2  ESP-WROOM32 development board</text>
+<path d="M1190 226 L1125 226" class="wire"/>
+<circle cx="1125" cy="226" r="2.8" class="dot"/>
+<text x="1199" y="230" class="pin" text-anchor="start">5V  board input</text>
+<text x="1119" y="220" class="net" text-anchor="end">5V_SYS</text>
+<path d="M1190 251 L1125 251" class="wire"/>
+<circle cx="1125" cy="251" r="2.8" class="dot"/>
+<text x="1199" y="255" class="pin" text-anchor="start">GND  return</text>
+<text x="1119" y="245" class="net" text-anchor="end">GND</text>
+<path d="M1190 276 L1125 276" class="wire"/>
+<circle cx="1125" cy="276" r="2.8" class="dot"/>
+<text x="1199" y="280" class="pin" text-anchor="start">3V3  board output</text>
+<text x="1119" y="270" class="net" text-anchor="end">3V3_LOG</text>
+<path d="M1190 301 L1125 301" class="wire"/>
+<circle cx="1125" cy="301" r="2.8" class="dot"/>
+<text x="1199" y="305" class="pin" text-anchor="start">GPIO19  CDC RX</text>
+<text x="1119" y="295" class="net" text-anchor="end">CDC_RX</text>
+<path d="M1190 326 L1125 326" class="wire"/>
+<circle cx="1125" cy="326" r="2.8" class="dot"/>
+<text x="1199" y="330" class="pin" text-anchor="start">GPIO17  CAN RX</text>
+<text x="1119" y="320" class="net" text-anchor="end">CAN_RX</text>
+<path d="M1190 351 L1125 351" class="wire"/>
+<circle cx="1125" cy="351" r="2.8" class="dot"/>
+<text x="1199" y="355" class="pin" text-anchor="start">GPIO34  CAN ERR</text>
+<text x="1119" y="345" class="net" text-anchor="end">CAN_ERR</text>
+<path d="M1190 376 L1125 376" class="wire"/>
+<circle cx="1125" cy="376" r="2.8" class="dot"/>
+<text x="1199" y="380" class="pin" text-anchor="start">GPIO35  K RX</text>
+<text x="1119" y="370" class="net" text-anchor="end">K_RX</text>
+<path d="M1470 226 L1535 226" class="wire"/>
+<circle cx="1535" cy="226" r="2.8" class="dot"/>
+<text x="1461" y="230" class="pin" text-anchor="end">GPIO26  I²S BCK</text>
+<text x="1541" y="220" class="net" text-anchor="start">I2S_BCK</text>
+<path d="M1470 251 L1535 251" class="wire"/>
+<circle cx="1535" cy="251" r="2.8" class="dot"/>
+<text x="1461" y="255" class="pin" text-anchor="end">GPIO25  I²S LRCK</text>
+<text x="1541" y="245" class="net" text-anchor="start">I2S_LR</text>
+<path d="M1470 276 L1535 276" class="wire"/>
+<circle cx="1535" cy="276" r="2.8" class="dot"/>
+<text x="1461" y="280" class="pin" text-anchor="end">GPIO22  I²S data</text>
+<text x="1541" y="270" class="net" text-anchor="start">I2S_DATA</text>
+<path d="M1470 301 L1535 301" class="wire"/>
+<circle cx="1535" cy="301" r="2.8" class="dot"/>
+<text x="1461" y="305" class="pin" text-anchor="end">GPIO23  CDC data</text>
+<text x="1541" y="295" class="net" text-anchor="start">CDC_TX</text>
+<path d="M1470 326 L1535 326" class="wire"/>
+<circle cx="1535" cy="326" r="2.8" class="dot"/>
+<text x="1461" y="330" class="pin" text-anchor="end">GPIO21  CDC clock</text>
+<text x="1541" y="320" class="net" text-anchor="start">CDC_CLK</text>
+<path d="M1470 351 L1535 351" class="wire"/>
+<circle cx="1535" cy="351" r="2.8" class="dot"/>
+<text x="1461" y="355" class="pin" text-anchor="end">GPIO18  CDC enable</text>
+<text x="1541" y="345" class="net" text-anchor="start">CDC_EN</text>
+<path d="M1470 376 L1535 376" class="wire"/>
+<circle cx="1535" cy="376" r="2.8" class="dot"/>
+<text x="1461" y="380" class="pin" text-anchor="end">GPIO16  CAN TX</text>
+<text x="1541" y="370" class="net" text-anchor="start">CAN_TX</text>
+<path d="M1470 401 L1535 401" class="wire"/>
+<circle cx="1535" cy="401" r="2.8" class="dot"/>
+<text x="1461" y="405" class="pin" text-anchor="end">GPIO32  CAN EN</text>
+<text x="1541" y="395" class="net" text-anchor="start">CAN_EN</text>
+<path d="M1470 426 L1535 426" class="wire"/>
+<circle cx="1535" cy="426" r="2.8" class="dot"/>
+<text x="1461" y="430" class="pin" text-anchor="end">GPIO33  CAN STB</text>
+<text x="1541" y="420" class="net" text-anchor="start">CAN_STB</text>
+<path d="M1470 451 L1535 451" class="wire"/>
+<circle cx="1535" cy="451" r="2.8" class="dot"/>
+<text x="1461" y="455" class="pin" text-anchor="end">GPIO27  K TX</text>
+<text x="1541" y="445" class="net" text-anchor="start">K_TX</text>
+<rect x="1190" y="493" width="280" height="90" rx="5" class="chip"/>
+<text x="1330" y="513" class="chiptitle" text-anchor="middle">U3  PAC-3V3-3P · AMS1117 module</text>
+<path d="M1190 533 L1125 533" class="wire"/>
+<circle cx="1125" cy="533" r="2.8" class="dot"/>
+<text x="1199" y="537" class="pin" text-anchor="start">IN  5 V filtered</text>
+<text x="1119" y="527" class="net" text-anchor="end">5V_FILT</text>
+<path d="M1190 558 L1125 558" class="wire"/>
+<circle cx="1125" cy="558" r="2.8" class="dot"/>
+<text x="1199" y="562" class="pin" text-anchor="start">GND  return</text>
+<text x="1119" y="552" class="net" text-anchor="end">GND</text>
+<path d="M1470 533 L1535 533" class="wire"/>
+<circle cx="1535" cy="533" r="2.8" class="dot"/>
+<text x="1461" y="537" class="pin" text-anchor="end">OUT  3.3 V</text>
+<text x="1541" y="527" class="net" text-anchor="start">3V3_AUDIO</text>
+<rect x="1190" y="600" width="280" height="190" rx="5" class="chip"/>
+<text x="1330" y="620" class="chiptitle" text-anchor="middle">U4  GY-PCM5102 · I²S DAC module</text>
+<path d="M1190 640 L1125 640" class="wire"/>
+<circle cx="1125" cy="640" r="2.8" class="dot"/>
+<text x="1199" y="644" class="pin" text-anchor="start">VCC  3.3 V*</text>
+<text x="1119" y="634" class="net" text-anchor="end">3V3_AUDIO</text>
+<path d="M1190 665 L1125 665" class="wire"/>
+<circle cx="1125" cy="665" r="2.8" class="dot"/>
+<text x="1199" y="669" class="pin" text-anchor="start">GND  return</text>
+<text x="1119" y="659" class="net" text-anchor="end">GND</text>
+<path d="M1190 690 L1125 690" class="wire"/>
+<circle cx="1125" cy="690" r="2.8" class="dot"/>
+<text x="1199" y="694" class="pin" text-anchor="start">BCK  bit clock</text>
+<text x="1119" y="684" class="net" text-anchor="end">I2S_BCK</text>
+<path d="M1190 715 L1125 715" class="wire"/>
+<circle cx="1125" cy="715" r="2.8" class="dot"/>
+<text x="1199" y="719" class="pin" text-anchor="start">LCK  word clock</text>
+<text x="1119" y="709" class="net" text-anchor="end">I2S_LR</text>
+<path d="M1190 740 L1125 740" class="wire"/>
+<circle cx="1125" cy="740" r="2.8" class="dot"/>
+<text x="1199" y="744" class="pin" text-anchor="start">DIN  audio data</text>
+<text x="1119" y="734" class="net" text-anchor="end">I2S_DATA</text>
+<path d="M1190 765 L1125 765" class="wire"/>
+<circle cx="1125" cy="765" r="2.8" class="dot"/>
+<text x="1199" y="769" class="pin" text-anchor="start">SCK  PLL mode*</text>
+<text x="1119" y="759" class="net" text-anchor="end">GND</text>
+<path d="M1470 640 L1535 640" class="wire"/>
+<circle cx="1535" cy="640" r="2.8" class="dot"/>
+<text x="1461" y="644" class="pin" text-anchor="end">L  analog left</text>
+<text x="1541" y="634" class="net" text-anchor="start">AUDIO_L</text>
+<path d="M1470 665 L1535 665" class="wire"/>
+<circle cx="1535" cy="665" r="2.8" class="dot"/>
+<text x="1461" y="669" class="pin" text-anchor="end">R  analog right</text>
+<text x="1541" y="659" class="net" text-anchor="start">AUDIO_R</text>
+<path d="M1470 690 L1535 690" class="wire"/>
+<circle cx="1535" cy="690" r="2.8" class="dot"/>
+<text x="1461" y="694" class="pin" text-anchor="end">GND  audio reference</text>
+<text x="1541" y="684" class="net" text-anchor="start">GND</text>
+<text x="1130" y="817" class="part" text-anchor="middle">C5  100 µF / 16 V</text>
+<text x="1060" y="834" class="net" text-anchor="end">5V_SYS</text>
+<text x="1200" y="834" class="net" text-anchor="start">GND</text>
+<circle cx="1065" cy="840" r="2.8" class="dot"/>
+<circle cx="1195" cy="840" r="2.8" class="dot"/>
+<path d="M1065 840 L1107 840" class="wire"/>
+<path d="M1153 840 L1195 840" class="wire"/>
+<path d="M1107 840 L1126 840" class="wire"/>
+<path d="M1134 840 L1153 840" class="wire"/>
+<path d="M1126 828 L1126 852" class="wire"/>
+<path d="M1134 828 L1134 852" class="wire"/>
+<text x="1116" y="827" class="pin" text-anchor="middle">+</text>
+<text x="1540" y="817" class="part" text-anchor="middle">C6  100 nF</text>
+<text x="1470" y="834" class="net" text-anchor="end">5V_SYS</text>
+<text x="1610" y="834" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="840" r="2.8" class="dot"/>
+<circle cx="1605" cy="840" r="2.8" class="dot"/>
+<path d="M1475 840 L1517 840" class="wire"/>
+<path d="M1563 840 L1605 840" class="wire"/>
+<path d="M1517 840 L1536 840" class="wire"/>
+<path d="M1544 840 L1563 840" class="wire"/>
+<path d="M1536 828 L1536 852" class="wire"/>
+<path d="M1544 828 L1544 852" class="wire"/>
+<text x="1130" y="875" class="part" text-anchor="middle">L1  10 µH / 680 mA</text>
+<text x="1060" y="892" class="net" text-anchor="end">5V_SYS</text>
+<text x="1200" y="892" class="net" text-anchor="start">5V_FILT</text>
+<circle cx="1065" cy="898" r="2.8" class="dot"/>
+<circle cx="1195" cy="898" r="2.8" class="dot"/>
+<path d="M1065 898 L1107 898" class="wire"/>
+<path d="M1153 898 L1195 898" class="wire"/>
+<path d="M1107 898 q5 -16 11.5 0 q5 -16 11.5 0 q5 -16 11.5 0 q5 -16 11.5 0" class="wire"/>
+<text x="1540" y="875" class="part" text-anchor="middle">C7  100 µF / 16 V</text>
+<text x="1470" y="892" class="net" text-anchor="end">5V_FILT</text>
+<text x="1610" y="892" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="898" r="2.8" class="dot"/>
+<circle cx="1605" cy="898" r="2.8" class="dot"/>
+<path d="M1475 898 L1517 898" class="wire"/>
+<path d="M1563 898 L1605 898" class="wire"/>
+<path d="M1517 898 L1536 898" class="wire"/>
+<path d="M1544 898 L1563 898" class="wire"/>
+<path d="M1536 886 L1536 910" class="wire"/>
+<path d="M1544 886 L1544 910" class="wire"/>
+<text x="1526" y="885" class="pin" text-anchor="middle">+</text>
+<text x="1130" y="933" class="part" text-anchor="middle">C8  100 nF</text>
+<text x="1060" y="950" class="net" text-anchor="end">5V_FILT</text>
+<text x="1200" y="950" class="net" text-anchor="start">GND</text>
+<circle cx="1065" cy="956" r="2.8" class="dot"/>
+<circle cx="1195" cy="956" r="2.8" class="dot"/>
+<path d="M1065 956 L1107 956" class="wire"/>
+<path d="M1153 956 L1195 956" class="wire"/>
+<path d="M1107 956 L1126 956" class="wire"/>
+<path d="M1134 956 L1153 956" class="wire"/>
+<path d="M1126 944 L1126 968" class="wire"/>
+<path d="M1134 944 L1134 968" class="wire"/>
+<text x="1540" y="933" class="part" text-anchor="middle">C9  100 µF / 16 V · DNP</text>
+<text x="1470" y="950" class="net" text-anchor="end">3V3_AUDIO</text>
+<text x="1610" y="950" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="956" r="2.8" class="dot"/>
+<circle cx="1605" cy="956" r="2.8" class="dot"/>
+<path d="M1475 956 L1517 956" class="wire"/>
+<path d="M1563 956 L1605 956" class="wire"/>
+<path d="M1517 956 L1536 956" class="wire"/>
+<path d="M1544 956 L1563 956" class="wire"/>
+<path d="M1536 944 L1536 968" class="wire"/>
+<path d="M1544 944 L1544 968" class="wire"/>
+<text x="1526" y="943" class="pin" text-anchor="middle">+</text>
+<text x="1130" y="991" class="part" text-anchor="middle">C10  100 nF</text>
+<text x="1060" y="1008" class="net" text-anchor="end">3V3_AUDIO</text>
+<text x="1200" y="1008" class="net" text-anchor="start">GND</text>
+<circle cx="1065" cy="1014" r="2.8" class="dot"/>
+<circle cx="1195" cy="1014" r="2.8" class="dot"/>
+<path d="M1065 1014 L1107 1014" class="wire"/>
+<path d="M1153 1014 L1195 1014" class="wire"/>
+<path d="M1107 1014 L1126 1014" class="wire"/>
+<path d="M1134 1014 L1153 1014" class="wire"/>
+<path d="M1126 1002 L1126 1026" class="wire"/>
+<path d="M1134 1002 L1134 1026" class="wire"/>
+<text x="1540" y="991" class="part" text-anchor="middle">C11  100 nF</text>
+<text x="1470" y="1008" class="net" text-anchor="end">3V3_LOG</text>
+<text x="1610" y="1008" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="1014" r="2.8" class="dot"/>
+<circle cx="1605" cy="1014" r="2.8" class="dot"/>
+<path d="M1475 1014 L1517 1014" class="wire"/>
+<path d="M1563 1014 L1605 1014" class="wire"/>
+<path d="M1517 1014 L1536 1014" class="wire"/>
+<path d="M1544 1014 L1563 1014" class="wire"/>
+<path d="M1536 1002 L1536 1026" class="wire"/>
+<path d="M1544 1002 L1544 1026" class="wire"/>
+<text x="1130" y="1049" class="part" text-anchor="middle">C12  100 µF / 16 V</text>
+<text x="1060" y="1066" class="net" text-anchor="end">5V_SYS</text>
+<text x="1200" y="1066" class="net" text-anchor="start">GND</text>
+<circle cx="1065" cy="1072" r="2.8" class="dot"/>
+<circle cx="1195" cy="1072" r="2.8" class="dot"/>
+<path d="M1065 1072 L1107 1072" class="wire"/>
+<path d="M1153 1072 L1195 1072" class="wire"/>
+<path d="M1107 1072 L1126 1072" class="wire"/>
+<path d="M1134 1072 L1153 1072" class="wire"/>
+<path d="M1126 1060 L1126 1084" class="wire"/>
+<path d="M1134 1060 L1134 1084" class="wire"/>
+<text x="1116" y="1059" class="pin" text-anchor="middle">+</text>
+<text x="930" y="1109" class="note" text-anchor="start">• U2 3V3 is OUTPUT; do not join 3V3_AUDIO to it. Do not feed USB and vehicle 5 V together.</text>
+<text x="930" y="1131" class="note" text-anchor="start">• * Check delivered DAC header, 3.3 V input and SCK/PLL straps; use onboard format straps.</text>
+<text x="930" y="1153" class="note" text-anchor="start">• C9 DNP until AMS1117 output ESR/stability checked; LC network requires damping check.</text>
+<text x="930" y="1175" class="note" text-anchor="start">• C18 audio reference uses shield return; no load current through C18. Verify level/ground loop.</text>
+<rect x="30" y="1245" width="860" height="1048" rx="8" class="panel"/>
+<text x="50" y="1275" class="sect" text-anchor="start">03 / VW CD changer interface</text>
+<text x="50" y="1298" class="sub" text-anchor="start">5 V buffer • receive divider only for confirmed 5 V push-pull C14</text>
+<rect x="310" y="1315" width="280" height="240" rx="5" class="chip"/>
+<text x="450" y="1335" class="chiptitle" text-anchor="middle">U5  SN74AHCT125N · DIP14</text>
+<path d="M310 1355 L245 1355" class="wire"/>
+<circle cx="245" cy="1355" r="2.8" class="dot"/>
+<text x="319" y="1359" class="pin" text-anchor="start">1  /1OE</text>
+<text x="239" y="1349" class="net" text-anchor="end">CDC_OE_N</text>
+<path d="M310 1380 L245 1380" class="wire"/>
+<circle cx="245" cy="1380" r="2.8" class="dot"/>
+<text x="319" y="1384" class="pin" text-anchor="start">2  1A</text>
+<text x="239" y="1374" class="net" text-anchor="end">CDC_TX</text>
+<path d="M310 1405 L245 1405" class="wire"/>
+<circle cx="245" cy="1405" r="2.8" class="dot"/>
+<text x="319" y="1409" class="pin" text-anchor="start">4  /2OE</text>
+<text x="239" y="1399" class="net" text-anchor="end">CDC_OE_N</text>
+<path d="M310 1430 L245 1430" class="wire"/>
+<circle cx="245" cy="1430" r="2.8" class="dot"/>
+<text x="319" y="1434" class="pin" text-anchor="start">5  2A</text>
+<text x="239" y="1424" class="net" text-anchor="end">CDC_CLK</text>
+<path d="M310 1455 L245 1455" class="wire"/>
+<circle cx="245" cy="1455" r="2.8" class="dot"/>
+<text x="319" y="1459" class="pin" text-anchor="start">9  3A</text>
+<text x="239" y="1449" class="net" text-anchor="end">GND</text>
+<path d="M310 1480 L245 1480" class="wire"/>
+<circle cx="245" cy="1480" r="2.8" class="dot"/>
+<text x="319" y="1484" class="pin" text-anchor="start">10  /3OE</text>
+<text x="239" y="1474" class="net" text-anchor="end">5V_SYS</text>
+<path d="M310 1505 L245 1505" class="wire"/>
+<circle cx="245" cy="1505" r="2.8" class="dot"/>
+<text x="319" y="1509" class="pin" text-anchor="start">12  4A</text>
+<text x="239" y="1499" class="net" text-anchor="end">GND</text>
+<path d="M310 1530 L245 1530" class="wire"/>
+<circle cx="245" cy="1530" r="2.8" class="dot"/>
+<text x="319" y="1534" class="pin" text-anchor="start">13  /4OE</text>
+<text x="239" y="1524" class="net" text-anchor="end">5V_SYS</text>
+<path d="M590 1355 L655 1355" class="wire"/>
+<circle cx="655" cy="1355" r="2.8" class="dot"/>
+<text x="581" y="1359" class="pin" text-anchor="end">3  1Y</text>
+<text x="661" y="1349" class="net" text-anchor="start">CDC_DATA_BUF</text>
+<path d="M590 1380 L655 1380" class="wire"/>
+<circle cx="655" cy="1380" r="2.8" class="dot"/>
+<text x="581" y="1384" class="pin" text-anchor="end">6  2Y</text>
+<text x="661" y="1374" class="net" text-anchor="start">CDC_CLK_BUF</text>
+<path d="M590 1405 L655 1405" class="wire"/>
+<path d="M651 1401 L659 1409" class="ncwire"/>
+<path d="M651 1409 L659 1401" class="ncwire"/>
+<text x="581" y="1409" class="pin" text-anchor="end">8  3Y</text>
+<text x="661" y="1399" class="nc" text-anchor="start">NC</text>
+<path d="M590 1430 L655 1430" class="wire"/>
+<path d="M651 1426 L659 1434" class="ncwire"/>
+<path d="M651 1434 L659 1426" class="ncwire"/>
+<text x="581" y="1434" class="pin" text-anchor="end">11  4Y</text>
+<text x="661" y="1424" class="nc" text-anchor="start">NC</text>
+<path d="M590 1455 L655 1455" class="wire"/>
+<circle cx="655" cy="1455" r="2.8" class="dot"/>
+<text x="581" y="1459" class="pin" text-anchor="end">14  VCC</text>
+<text x="661" y="1449" class="net" text-anchor="start">5V_SYS</text>
+<path d="M590 1480 L655 1480" class="wire"/>
+<circle cx="655" cy="1480" r="2.8" class="dot"/>
+<text x="581" y="1484" class="pin" text-anchor="end">7  GND</text>
+<text x="661" y="1474" class="net" text-anchor="start">GND</text>
+<rect x="310" y="1572" width="280" height="90" rx="5" class="chip"/>
+<text x="450" y="1592" class="chiptitle" text-anchor="middle">Q3  2N5551-CF · NPN enable</text>
+<path d="M310 1612 L245 1612" class="wire"/>
+<circle cx="245" cy="1612" r="2.8" class="dot"/>
+<text x="319" y="1616" class="pin" text-anchor="start">B  base</text>
+<text x="239" y="1606" class="net" text-anchor="end">OE_BASE</text>
+<path d="M590 1612 L655 1612" class="wire"/>
+<circle cx="655" cy="1612" r="2.8" class="dot"/>
+<text x="581" y="1616" class="pin" text-anchor="end">C  collector</text>
+<text x="661" y="1606" class="net" text-anchor="start">CDC_OE_N</text>
+<path d="M590 1637 L655 1637" class="wire"/>
+<circle cx="655" cy="1637" r="2.8" class="dot"/>
+<text x="581" y="1641" class="pin" text-anchor="end">E  emitter</text>
+<text x="661" y="1631" class="net" text-anchor="start">GND</text>
+<text x="250" y="1689" class="part" text-anchor="middle">R5  10 kΩ</text>
+<text x="180" y="1706" class="net" text-anchor="end">5V_SYS</text>
+<text x="320" y="1706" class="net" text-anchor="start">CDC_OE_N</text>
+<circle cx="185" cy="1712" r="2.8" class="dot"/>
+<circle cx="315" cy="1712" r="2.8" class="dot"/>
+<path d="M185 1712 L227 1712" class="wire"/>
+<path d="M273 1712 L315 1712" class="wire"/>
+<rect x="227" y="1705" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="1689" class="part" text-anchor="middle">R6  4.7 kΩ</text>
+<text x="590" y="1706" class="net" text-anchor="end">CDC_EN</text>
+<text x="730" y="1706" class="net" text-anchor="start">OE_BASE</text>
+<circle cx="595" cy="1712" r="2.8" class="dot"/>
+<circle cx="725" cy="1712" r="2.8" class="dot"/>
+<path d="M595 1712 L637 1712" class="wire"/>
+<path d="M683 1712 L725 1712" class="wire"/>
+<rect x="637" y="1705" width="46" height="14" rx="0" class="symbol"/>
+<text x="250" y="1747" class="part" text-anchor="middle">R7  100 kΩ</text>
+<text x="180" y="1764" class="net" text-anchor="end">OE_BASE</text>
+<text x="320" y="1764" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="1770" r="2.8" class="dot"/>
+<circle cx="315" cy="1770" r="2.8" class="dot"/>
+<path d="M185 1770 L227 1770" class="wire"/>
+<path d="M273 1770 L315 1770" class="wire"/>
+<rect x="227" y="1763" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="1747" class="part" text-anchor="middle">R8  10 kΩ</text>
+<text x="590" y="1764" class="net" text-anchor="end">CDC_TX</text>
+<text x="730" y="1764" class="net" text-anchor="start">GND</text>
+<circle cx="595" cy="1770" r="2.8" class="dot"/>
+<circle cx="725" cy="1770" r="2.8" class="dot"/>
+<path d="M595 1770 L637 1770" class="wire"/>
+<path d="M683 1770 L725 1770" class="wire"/>
+<rect x="637" y="1763" width="46" height="14" rx="0" class="symbol"/>
+<text x="250" y="1805" class="part" text-anchor="middle">R9  10 kΩ</text>
+<text x="180" y="1822" class="net" text-anchor="end">CDC_CLK</text>
+<text x="320" y="1822" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="1828" r="2.8" class="dot"/>
+<circle cx="315" cy="1828" r="2.8" class="dot"/>
+<path d="M185 1828 L227 1828" class="wire"/>
+<path d="M273 1828 L315 1828" class="wire"/>
+<rect x="227" y="1821" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="1805" class="part" text-anchor="middle">C13  100 nF</text>
+<text x="590" y="1822" class="net" text-anchor="end">5V_SYS</text>
+<text x="730" y="1822" class="net" text-anchor="start">GND</text>
+<circle cx="595" cy="1828" r="2.8" class="dot"/>
+<circle cx="725" cy="1828" r="2.8" class="dot"/>
+<path d="M595 1828 L637 1828" class="wire"/>
+<path d="M683 1828 L725 1828" class="wire"/>
+<path d="M637 1828 L656 1828" class="wire"/>
+<path d="M664 1828 L683 1828" class="wire"/>
+<path d="M656 1816 L656 1840" class="wire"/>
+<path d="M664 1816 L664 1840" class="wire"/>
+<text x="250" y="1863" class="part" text-anchor="middle">R10  1 kΩ*</text>
+<text x="180" y="1880" class="net" text-anchor="end">CDC_DATA_BUF</text>
+<text x="320" y="1880" class="net" text-anchor="start">CDC_DATA_OUT</text>
+<circle cx="185" cy="1886" r="2.8" class="dot"/>
+<circle cx="315" cy="1886" r="2.8" class="dot"/>
+<path d="M185 1886 L227 1886" class="wire"/>
+<path d="M273 1886 L315 1886" class="wire"/>
+<rect x="227" y="1879" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="1863" class="part" text-anchor="middle">R11  1 kΩ*</text>
+<text x="590" y="1880" class="net" text-anchor="end">CDC_CLK_BUF</text>
+<text x="730" y="1880" class="net" text-anchor="start">CDC_CLK_OUT</text>
+<circle cx="595" cy="1886" r="2.8" class="dot"/>
+<circle cx="725" cy="1886" r="2.8" class="dot"/>
+<path d="M595 1886 L637 1886" class="wire"/>
+<path d="M683 1886 L725 1886" class="wire"/>
+<rect x="637" y="1879" width="46" height="14" rx="0" class="symbol"/>
+<text x="250" y="1921" class="part" text-anchor="middle">JP3  link · OPEN</text>
+<text x="180" y="1938" class="net" text-anchor="end">CDC_DATA_OUT</text>
+<text x="320" y="1938" class="net" text-anchor="start">C13_CAND</text>
+<circle cx="185" cy="1944" r="2.8" class="dot"/>
+<circle cx="315" cy="1944" r="2.8" class="dot"/>
+<path d="M185 1944 L227 1944" class="wire"/>
+<path d="M273 1944 L315 1944" class="wire"/>
+<path d="M227 1944 L237 1944" class="wire"/>
+<path d="M263 1944 L273 1944" class="wire"/>
+<circle cx="237" cy="1944" r="3" class="symbol"/><circle cx="263" cy="1944" r="3" class="symbol"/>
+<path d="M237 1942 L258 1932" class="wire"/>
+<text x="660" y="1921" class="part" text-anchor="middle">JP4  link · OPEN</text>
+<text x="590" y="1938" class="net" text-anchor="end">CDC_CLK_OUT</text>
+<text x="730" y="1938" class="net" text-anchor="start">C15_CAND</text>
+<circle cx="595" cy="1944" r="2.8" class="dot"/>
+<circle cx="725" cy="1944" r="2.8" class="dot"/>
+<path d="M595 1944 L637 1944" class="wire"/>
+<path d="M683 1944 L725 1944" class="wire"/>
+<path d="M637 1944 L647 1944" class="wire"/>
+<path d="M673 1944 L683 1944" class="wire"/>
+<circle cx="647" cy="1944" r="3" class="symbol"/><circle cx="673" cy="1944" r="3" class="symbol"/>
+<path d="M647 1942 L668 1932" class="wire"/>
+<text x="250" y="1979" class="part" text-anchor="middle">JP5  link · OPEN</text>
+<text x="180" y="1996" class="net" text-anchor="end">C14_CAND</text>
+<text x="320" y="1996" class="net" text-anchor="start">CDC_IN</text>
+<circle cx="185" cy="2002" r="2.8" class="dot"/>
+<circle cx="315" cy="2002" r="2.8" class="dot"/>
+<path d="M185 2002 L227 2002" class="wire"/>
+<path d="M273 2002 L315 2002" class="wire"/>
+<path d="M227 2002 L237 2002" class="wire"/>
+<path d="M263 2002 L273 2002" class="wire"/>
+<circle cx="237" cy="2002" r="3" class="symbol"/><circle cx="263" cy="2002" r="3" class="symbol"/>
+<path d="M237 2000 L258 1990" class="wire"/>
+<text x="660" y="1979" class="part" text-anchor="middle">R12  2.2 kΩ</text>
+<text x="590" y="1996" class="net" text-anchor="end">CDC_IN</text>
+<text x="730" y="1996" class="net" text-anchor="start">CDC_RX</text>
+<circle cx="595" cy="2002" r="2.8" class="dot"/>
+<circle cx="725" cy="2002" r="2.8" class="dot"/>
+<path d="M595 2002 L637 2002" class="wire"/>
+<path d="M683 2002 L725 2002" class="wire"/>
+<rect x="637" y="1995" width="46" height="14" rx="0" class="symbol"/>
+<text x="250" y="2037" class="part" text-anchor="middle">R13  3.3 kΩ</text>
+<text x="180" y="2054" class="net" text-anchor="end">CDC_RX</text>
+<text x="320" y="2054" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="2060" r="2.8" class="dot"/>
+<circle cx="315" cy="2060" r="2.8" class="dot"/>
+<path d="M185 2060 L227 2060" class="wire"/>
+<path d="M273 2060 L315 2060" class="wire"/>
+<rect x="227" y="2053" width="46" height="14" rx="0" class="symbol"/>
+<text x="660" y="2037" class="part" text-anchor="middle">D4  BAT85 · DNP</text>
+<text x="590" y="2054" class="net" text-anchor="end">GND</text>
+<text x="730" y="2054" class="net" text-anchor="start">CDC_RX</text>
+<circle cx="595" cy="2060" r="2.8" class="dot"/>
+<circle cx="725" cy="2060" r="2.8" class="dot"/>
+<path d="M595 2060 L637 2060" class="wire"/>
+<path d="M683 2060 L725 2060" class="wire"/>
+<path d="M637 2060 L651 2060" class="wire"/>
+<path d="M669 2060 L683 2060" class="wire"/>
+<path d="M651 2050 L669 2060 L651 2070 Z" class="symbol"/>
+<path d="M669 2049 L669 2071" class="wire"/>
+<path d="M669 2049 L665 2049" class="wire"/>
+<path d="M669 2071 L673 2071" class="wire"/>
+<text x="250" y="2095" class="part" text-anchor="middle">D5  BAT85 · DNP</text>
+<text x="180" y="2112" class="net" text-anchor="end">CDC_RX</text>
+<text x="320" y="2112" class="net" text-anchor="start">3V3_LOG</text>
+<circle cx="185" cy="2118" r="2.8" class="dot"/>
+<circle cx="315" cy="2118" r="2.8" class="dot"/>
+<path d="M185 2118 L227 2118" class="wire"/>
+<path d="M273 2118 L315 2118" class="wire"/>
+<path d="M227 2118 L241 2118" class="wire"/>
+<path d="M259 2118 L273 2118" class="wire"/>
+<path d="M241 2108 L259 2118 L241 2128 Z" class="symbol"/>
+<path d="M259 2107 L259 2129" class="wire"/>
+<path d="M259 2107 L255 2107" class="wire"/>
+<path d="M259 2129 L263 2129" class="wire"/>
+<text x="50" y="2155" class="note" text-anchor="start">• /OE pulled HIGH at reset; GPIO18 high enables Q3, pulling /OE LOW.</text>
+<text x="50" y="2177" class="note" text-anchor="start">• * Series values are initial bench values; check rise times, levels and MCD input type.</text>
+<text x="50" y="2199" class="note" text-anchor="start">• C14 divider yields 3.0 V at 5.0 V. NOT suitable for unverified 3.3 V/12 V or open-drain.</text>
+<text x="50" y="2221" class="note" text-anchor="start">• D4/D5 optional only after injection-current and off-state analysis. JP3–JP5 open by default.</text>
+<text x="50" y="2243" class="note" text-anchor="start">• No direct powered-off bus connection; verify or redesign for backfeed before installation.</text>
+<rect x="910" y="1245" width="860" height="1048" rx="8" class="panel"/>
+<text x="930" y="1275" class="sect" text-anchor="start">04 / Low-speed fault-tolerant CAN</text>
+<text x="930" y="1298" class="sub" text-anchor="start">TJA1055T/3 • conditional on actual infotainment physical layer</text>
+<rect x="1190" y="1315" width="280" height="215" rx="5" class="chip"/>
+<text x="1330" y="1335" class="chiptitle" text-anchor="middle">U6  TJA1055T/3/2Z · SO14</text>
+<path d="M1190 1355 L1125 1355" class="wire"/>
+<path d="M1121 1351 L1129 1359" class="ncwire"/>
+<path d="M1121 1359 L1129 1351" class="ncwire"/>
+<text x="1199" y="1359" class="pin" text-anchor="start">1  INH</text>
+<text x="1119" y="1349" class="nc" text-anchor="end">NC</text>
+<path d="M1190 1380 L1125 1380" class="wire"/>
+<circle cx="1125" cy="1380" r="2.8" class="dot"/>
+<text x="1199" y="1384" class="pin" text-anchor="start">2  TXD</text>
+<text x="1119" y="1374" class="net" text-anchor="end">CAN_TXD</text>
+<path d="M1190 1405 L1125 1405" class="wire"/>
+<circle cx="1125" cy="1405" r="2.8" class="dot"/>
+<text x="1199" y="1409" class="pin" text-anchor="start">3  RXD</text>
+<text x="1119" y="1399" class="net" text-anchor="end">CAN_RX</text>
+<path d="M1190 1430 L1125 1430" class="wire"/>
+<circle cx="1125" cy="1430" r="2.8" class="dot"/>
+<text x="1199" y="1434" class="pin" text-anchor="start">4  /ERR</text>
+<text x="1119" y="1424" class="net" text-anchor="end">CAN_ERR</text>
+<path d="M1190 1455 L1125 1455" class="wire"/>
+<circle cx="1125" cy="1455" r="2.8" class="dot"/>
+<text x="1199" y="1459" class="pin" text-anchor="start">5  /STB</text>
+<text x="1119" y="1449" class="net" text-anchor="end">CAN_STB</text>
+<path d="M1190 1480 L1125 1480" class="wire"/>
+<circle cx="1125" cy="1480" r="2.8" class="dot"/>
+<text x="1199" y="1484" class="pin" text-anchor="start">6  EN</text>
+<text x="1119" y="1474" class="net" text-anchor="end">CAN_EN</text>
+<path d="M1190 1505 L1125 1505" class="wire"/>
+<circle cx="1125" cy="1505" r="2.8" class="dot"/>
+<text x="1199" y="1509" class="pin" text-anchor="start">7  /WAKE</text>
+<text x="1119" y="1499" class="net" text-anchor="end">CAN_BAT</text>
+<path d="M1470 1355 L1535 1355" class="wire"/>
+<circle cx="1535" cy="1355" r="2.8" class="dot"/>
+<text x="1461" y="1359" class="pin" text-anchor="end">14  BAT</text>
+<text x="1541" y="1349" class="net" text-anchor="start">CAN_BAT</text>
+<path d="M1470 1380 L1535 1380" class="wire"/>
+<circle cx="1535" cy="1380" r="2.8" class="dot"/>
+<text x="1461" y="1384" class="pin" text-anchor="end">13  GND</text>
+<text x="1541" y="1374" class="net" text-anchor="start">GND</text>
+<path d="M1470 1405 L1535 1405" class="wire"/>
+<circle cx="1535" cy="1405" r="2.8" class="dot"/>
+<text x="1461" y="1409" class="pin" text-anchor="end">12  CANL</text>
+<text x="1541" y="1399" class="net" text-anchor="start">CAN_L</text>
+<path d="M1470 1430 L1535 1430" class="wire"/>
+<circle cx="1535" cy="1430" r="2.8" class="dot"/>
+<text x="1461" y="1434" class="pin" text-anchor="end">11  CANH</text>
+<text x="1541" y="1424" class="net" text-anchor="start">CAN_H</text>
+<path d="M1470 1455 L1535 1455" class="wire"/>
+<circle cx="1535" cy="1455" r="2.8" class="dot"/>
+<text x="1461" y="1459" class="pin" text-anchor="end">10  VCC</text>
+<text x="1541" y="1449" class="net" text-anchor="start">5V_SYS</text>
+<path d="M1470 1480 L1535 1480" class="wire"/>
+<circle cx="1535" cy="1480" r="2.8" class="dot"/>
+<text x="1461" y="1484" class="pin" text-anchor="end">9  RTL</text>
+<text x="1541" y="1474" class="net" text-anchor="start">CAN_RTL</text>
+<path d="M1470 1505 L1535 1505" class="wire"/>
+<circle cx="1535" cy="1505" r="2.8" class="dot"/>
+<text x="1461" y="1509" class="pin" text-anchor="end">8  RTH</text>
+<text x="1541" y="1499" class="net" text-anchor="start">CAN_RTH</text>
+<text x="1130" y="1557" class="part" text-anchor="middle">R14  1 kΩ</text>
+<text x="1060" y="1574" class="net" text-anchor="end">12V_SW</text>
+<text x="1200" y="1574" class="net" text-anchor="start">CAN_BAT</text>
+<circle cx="1065" cy="1580" r="2.8" class="dot"/>
+<circle cx="1195" cy="1580" r="2.8" class="dot"/>
+<path d="M1065 1580 L1107 1580" class="wire"/>
+<path d="M1153 1580 L1195 1580" class="wire"/>
+<rect x="1107" y="1573" width="46" height="14" rx="0" class="symbol"/>
+<text x="1540" y="1557" class="part" text-anchor="middle">C14  10 nF / 50 V · ADD</text>
+<text x="1470" y="1574" class="net" text-anchor="end">CAN_BAT</text>
+<text x="1610" y="1574" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="1580" r="2.8" class="dot"/>
+<circle cx="1605" cy="1580" r="2.8" class="dot"/>
+<path d="M1475 1580 L1517 1580" class="wire"/>
+<path d="M1563 1580 L1605 1580" class="wire"/>
+<path d="M1517 1580 L1536 1580" class="wire"/>
+<path d="M1544 1580 L1563 1580" class="wire"/>
+<path d="M1536 1568 L1536 1592" class="wire"/>
+<path d="M1544 1568 L1544 1592" class="wire"/>
+<text x="1130" y="1615" class="part" text-anchor="middle">C15  100 nF</text>
+<text x="1060" y="1632" class="net" text-anchor="end">5V_SYS</text>
+<text x="1200" y="1632" class="net" text-anchor="start">GND</text>
+<circle cx="1065" cy="1638" r="2.8" class="dot"/>
+<circle cx="1195" cy="1638" r="2.8" class="dot"/>
+<path d="M1065 1638 L1107 1638" class="wire"/>
+<path d="M1153 1638 L1195 1638" class="wire"/>
+<path d="M1107 1638 L1126 1638" class="wire"/>
+<path d="M1134 1638 L1153 1638" class="wire"/>
+<path d="M1126 1626 L1126 1650" class="wire"/>
+<path d="M1134 1626 L1134 1650" class="wire"/>
+<text x="1540" y="1615" class="part" text-anchor="middle">C16  100 µF / 16 V</text>
+<text x="1470" y="1632" class="net" text-anchor="end">5V_SYS</text>
+<text x="1610" y="1632" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="1638" r="2.8" class="dot"/>
+<circle cx="1605" cy="1638" r="2.8" class="dot"/>
+<path d="M1475 1638 L1517 1638" class="wire"/>
+<path d="M1563 1638 L1605 1638" class="wire"/>
+<path d="M1517 1638 L1536 1638" class="wire"/>
+<path d="M1544 1638 L1563 1638" class="wire"/>
+<path d="M1536 1626 L1536 1650" class="wire"/>
+<path d="M1544 1626 L1544 1650" class="wire"/>
+<text x="1526" y="1625" class="pin" text-anchor="middle">+</text>
+<text x="1130" y="1673" class="part" text-anchor="middle">R15  3.3 kΩ</text>
+<text x="1060" y="1690" class="net" text-anchor="end">3V3_LOG</text>
+<text x="1200" y="1690" class="net" text-anchor="start">CAN_RX</text>
+<circle cx="1065" cy="1696" r="2.8" class="dot"/>
+<circle cx="1195" cy="1696" r="2.8" class="dot"/>
+<path d="M1065 1696 L1107 1696" class="wire"/>
+<path d="M1153 1696 L1195 1696" class="wire"/>
+<rect x="1107" y="1689" width="46" height="14" rx="0" class="symbol"/>
+<text x="1540" y="1673" class="part" text-anchor="middle">R16  3.3 kΩ</text>
+<text x="1470" y="1690" class="net" text-anchor="end">3V3_LOG</text>
+<text x="1610" y="1690" class="net" text-anchor="start">CAN_ERR</text>
+<circle cx="1475" cy="1696" r="2.8" class="dot"/>
+<circle cx="1605" cy="1696" r="2.8" class="dot"/>
+<path d="M1475 1696 L1517 1696" class="wire"/>
+<path d="M1563 1696 L1605 1696" class="wire"/>
+<rect x="1517" y="1689" width="46" height="14" rx="0" class="symbol"/>
+<text x="1130" y="1731" class="part" text-anchor="middle">R17  10 kΩ</text>
+<text x="1060" y="1748" class="net" text-anchor="end">3V3_LOG</text>
+<text x="1200" y="1748" class="net" text-anchor="start">CAN_TXD</text>
+<circle cx="1065" cy="1754" r="2.8" class="dot"/>
+<circle cx="1195" cy="1754" r="2.8" class="dot"/>
+<path d="M1065 1754 L1107 1754" class="wire"/>
+<path d="M1153 1754 L1195 1754" class="wire"/>
+<rect x="1107" y="1747" width="46" height="14" rx="0" class="symbol"/>
+<text x="1540" y="1731" class="part" text-anchor="middle">JP6  TX link · OPEN</text>
+<text x="1470" y="1748" class="net" text-anchor="end">CAN_TX</text>
+<text x="1610" y="1748" class="net" text-anchor="start">CAN_TXD</text>
+<circle cx="1475" cy="1754" r="2.8" class="dot"/>
+<circle cx="1605" cy="1754" r="2.8" class="dot"/>
+<path d="M1475 1754 L1517 1754" class="wire"/>
+<path d="M1563 1754 L1605 1754" class="wire"/>
+<path d="M1517 1754 L1527 1754" class="wire"/>
+<path d="M1553 1754 L1563 1754" class="wire"/>
+<circle cx="1527" cy="1754" r="3" class="symbol"/><circle cx="1553" cy="1754" r="3" class="symbol"/>
+<path d="M1527 1752 L1548 1742" class="wire"/>
+<text x="1130" y="1789" class="part" text-anchor="middle">R18  10 kΩ</text>
+<text x="1060" y="1806" class="net" text-anchor="end">CAN_EN</text>
+<text x="1200" y="1806" class="net" text-anchor="start">GND</text>
+<circle cx="1065" cy="1812" r="2.8" class="dot"/>
+<circle cx="1195" cy="1812" r="2.8" class="dot"/>
+<path d="M1065 1812 L1107 1812" class="wire"/>
+<path d="M1153 1812 L1195 1812" class="wire"/>
+<rect x="1107" y="1805" width="46" height="14" rx="0" class="symbol"/>
+<text x="1540" y="1789" class="part" text-anchor="middle">R19  10 kΩ</text>
+<text x="1470" y="1806" class="net" text-anchor="end">CAN_STB</text>
+<text x="1610" y="1806" class="net" text-anchor="start">GND</text>
+<circle cx="1475" cy="1812" r="2.8" class="dot"/>
+<circle cx="1605" cy="1812" r="2.8" class="dot"/>
+<path d="M1475 1812 L1517 1812" class="wire"/>
+<path d="M1563 1812 L1605 1812" class="wire"/>
+<rect x="1517" y="1805" width="46" height="14" rx="0" class="symbol"/>
+<text x="1130" y="1847" class="part" text-anchor="middle">R20  3.3 kΩ · DNP</text>
+<text x="1060" y="1864" class="net" text-anchor="end">CAN_RTH</text>
+<text x="1200" y="1864" class="net" text-anchor="start">CAN_H</text>
+<circle cx="1065" cy="1870" r="2.8" class="dot"/>
+<circle cx="1195" cy="1870" r="2.8" class="dot"/>
+<path d="M1065 1870 L1107 1870" class="wire"/>
+<path d="M1153 1870 L1195 1870" class="wire"/>
+<rect x="1107" y="1863" width="46" height="14" rx="0" class="symbol"/>
+<text x="1540" y="1847" class="part" text-anchor="middle">R21  3.3 kΩ · DNP</text>
+<text x="1470" y="1864" class="net" text-anchor="end">CAN_RTL</text>
+<text x="1610" y="1864" class="net" text-anchor="start">CAN_L</text>
+<circle cx="1475" cy="1870" r="2.8" class="dot"/>
+<circle cx="1605" cy="1870" r="2.8" class="dot"/>
+<path d="M1475 1870 L1517 1870" class="wire"/>
+<path d="M1563 1870 L1605 1870" class="wire"/>
+<rect x="1517" y="1863" width="46" height="14" rx="0" class="symbol"/>
+<text x="1130" y="1905" class="part" text-anchor="middle">JP7  link · OPEN</text>
+<text x="1060" y="1922" class="net" text-anchor="end">CAN_H</text>
+<text x="1200" y="1922" class="net" text-anchor="start">T10_5_CAND</text>
+<circle cx="1065" cy="1928" r="2.8" class="dot"/>
+<circle cx="1195" cy="1928" r="2.8" class="dot"/>
+<path d="M1065 1928 L1107 1928" class="wire"/>
+<path d="M1153 1928 L1195 1928" class="wire"/>
+<path d="M1107 1928 L1117 1928" class="wire"/>
+<path d="M1143 1928 L1153 1928" class="wire"/>
+<circle cx="1117" cy="1928" r="3" class="symbol"/><circle cx="1143" cy="1928" r="3" class="symbol"/>
+<path d="M1117 1926 L1138 1916" class="wire"/>
+<text x="1540" y="1905" class="part" text-anchor="middle">JP8  link · OPEN</text>
+<text x="1470" y="1922" class="net" text-anchor="end">CAN_L</text>
+<text x="1610" y="1922" class="net" text-anchor="start">T10_3_CAND</text>
+<circle cx="1475" cy="1928" r="2.8" class="dot"/>
+<circle cx="1605" cy="1928" r="2.8" class="dot"/>
+<path d="M1475 1928 L1517 1928" class="wire"/>
+<path d="M1563 1928 L1605 1928" class="wire"/>
+<path d="M1517 1928 L1527 1928" class="wire"/>
+<path d="M1553 1928 L1563 1928" class="wire"/>
+<circle cx="1527" cy="1928" r="3" class="symbol"/><circle cx="1553" cy="1928" r="3" class="symbol"/>
+<path d="M1527 1926 L1548 1916" class="wire"/>
+<rect x="1190" y="1953" width="280" height="90" rx="5" class="chip"/>
+<text x="1330" y="1973" class="chiptitle" text-anchor="middle">D6  PESD2CAN · DNP</text>
+<path d="M1190 1993 L1125 1993" class="wire"/>
+<circle cx="1125" cy="1993" r="2.8" class="dot"/>
+<text x="1199" y="1997" class="pin" text-anchor="start">IO1  ESD line</text>
+<text x="1119" y="1987" class="net" text-anchor="end">CAN_H</text>
+<path d="M1190 2018 L1125 2018" class="wire"/>
+<circle cx="1125" cy="2018" r="2.8" class="dot"/>
+<text x="1199" y="2022" class="pin" text-anchor="start">IO2  ESD line</text>
+<text x="1119" y="2012" class="net" text-anchor="end">CAN_L</text>
+<path d="M1470 1993 L1535 1993" class="wire"/>
+<circle cx="1535" cy="1993" r="2.8" class="dot"/>
+<text x="1461" y="1997" class="pin" text-anchor="end">GND  return</text>
+<text x="1541" y="1987" class="net" text-anchor="start">GND</text>
+<text x="930" y="2072" class="note" text-anchor="start">• RXD and /ERR are open-drain on /3 variant. Pull up to 3V3_LOG, not 5 V.</text>
+<text x="930" y="2094" class="note" text-anchor="start">• Unused /WAKE tied to BAT. INH left open. EN and /STB both high for normal mode.</text>
+<text x="930" y="2116" class="note" text-anchor="start">• TX link OPEN holds TXD recessive independently of firmware; use TWAI listen-only too.</text>
+<text x="930" y="2138" class="note" text-anchor="start">• R20/R21 go to RTH/RTL, NOT supply rails. Values conditional on existing bus; do not fit blindly.</text>
+<text x="930" y="2160" class="note" text-anchor="start">• D6 pin mapping and standoff depend on delivered variant; no 120 Ω across bus.</text>
+<rect x="30" y="2313" width="860" height="670" rx="8" class="panel"/>
+<text x="50" y="2343" class="sect" text-anchor="start">05 / K-Line diagnostics</text>
+<text x="50" y="2366" class="sub" text-anchor="start">L9637D • read-only diagnostic scope • not a FIS transport</text>
+<rect x="310" y="2383" width="280" height="140" rx="5" class="chip"/>
+<text x="450" y="2403" class="chiptitle" text-anchor="middle">U7  L9637D · SO8</text>
+<path d="M310 2423 L245 2423" class="wire"/>
+<circle cx="245" cy="2423" r="2.8" class="dot"/>
+<text x="319" y="2427" class="pin" text-anchor="start">1  RX</text>
+<text x="239" y="2417" class="net" text-anchor="end">K_RX</text>
+<path d="M310 2448 L245 2448" class="wire"/>
+<path d="M241 2444 L249 2452" class="ncwire"/>
+<path d="M241 2452 L249 2444" class="ncwire"/>
+<text x="319" y="2452" class="pin" text-anchor="start">2  LO</text>
+<text x="239" y="2442" class="nc" text-anchor="end">NC</text>
+<path d="M310 2473 L245 2473" class="wire"/>
+<circle cx="245" cy="2473" r="2.8" class="dot"/>
+<text x="319" y="2477" class="pin" text-anchor="start">3  VCC</text>
+<text x="239" y="2467" class="net" text-anchor="end">3V3_LOG</text>
+<path d="M310 2498 L245 2498" class="wire"/>
+<circle cx="245" cy="2498" r="2.8" class="dot"/>
+<text x="319" y="2502" class="pin" text-anchor="start">4  TX</text>
+<text x="239" y="2492" class="net" text-anchor="end">K_TXD</text>
+<path d="M590 2423 L655 2423" class="wire"/>
+<circle cx="655" cy="2423" r="2.8" class="dot"/>
+<text x="581" y="2427" class="pin" text-anchor="end">8  LI</text>
+<text x="661" y="2417" class="net" text-anchor="start">GND</text>
+<path d="M590 2448 L655 2448" class="wire"/>
+<circle cx="655" cy="2448" r="2.8" class="dot"/>
+<text x="581" y="2452" class="pin" text-anchor="end">7  VS</text>
+<text x="661" y="2442" class="net" text-anchor="start">12V_SW</text>
+<path d="M590 2473 L655 2473" class="wire"/>
+<circle cx="655" cy="2473" r="2.8" class="dot"/>
+<text x="581" y="2477" class="pin" text-anchor="end">6  K</text>
+<text x="661" y="2467" class="net" text-anchor="start">K_BUS</text>
+<path d="M590 2498 L655 2498" class="wire"/>
+<circle cx="655" cy="2498" r="2.8" class="dot"/>
+<text x="581" y="2502" class="pin" text-anchor="end">5  GND</text>
+<text x="661" y="2492" class="net" text-anchor="start">GND</text>
+<text x="250" y="2550" class="part" text-anchor="middle">C17  100 nF / 50 V</text>
+<text x="180" y="2567" class="net" text-anchor="end">12V_SW</text>
+<text x="320" y="2567" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="2573" r="2.8" class="dot"/>
+<circle cx="315" cy="2573" r="2.8" class="dot"/>
+<path d="M185 2573 L227 2573" class="wire"/>
+<path d="M273 2573 L315 2573" class="wire"/>
+<path d="M227 2573 L246 2573" class="wire"/>
+<path d="M254 2573 L273 2573" class="wire"/>
+<path d="M246 2561 L246 2585" class="wire"/>
+<path d="M254 2561 L254 2585" class="wire"/>
+<text x="660" y="2550" class="part" text-anchor="middle">C18  100 µF / 50 V</text>
+<text x="590" y="2567" class="net" text-anchor="end">12V_SW</text>
+<text x="730" y="2567" class="net" text-anchor="start">GND</text>
+<circle cx="595" cy="2573" r="2.8" class="dot"/>
+<circle cx="725" cy="2573" r="2.8" class="dot"/>
+<path d="M595 2573 L637 2573" class="wire"/>
+<path d="M683 2573 L725 2573" class="wire"/>
+<path d="M637 2573 L656 2573" class="wire"/>
+<path d="M664 2573 L683 2573" class="wire"/>
+<path d="M656 2561 L656 2585" class="wire"/>
+<path d="M664 2561 L664 2585" class="wire"/>
+<text x="646" y="2560" class="pin" text-anchor="middle">+</text>
+<text x="250" y="2608" class="part" text-anchor="middle">C19  100 nF</text>
+<text x="180" y="2625" class="net" text-anchor="end">3V3_LOG</text>
+<text x="320" y="2625" class="net" text-anchor="start">GND</text>
+<circle cx="185" cy="2631" r="2.8" class="dot"/>
+<circle cx="315" cy="2631" r="2.8" class="dot"/>
+<path d="M185 2631 L227 2631" class="wire"/>
+<path d="M273 2631 L315 2631" class="wire"/>
+<path d="M227 2631 L246 2631" class="wire"/>
+<path d="M254 2631 L273 2631" class="wire"/>
+<path d="M246 2619 L246 2643" class="wire"/>
+<path d="M254 2619 L254 2643" class="wire"/>
+<text x="660" y="2608" class="part" text-anchor="middle">R22  10 kΩ</text>
+<text x="590" y="2625" class="net" text-anchor="end">3V3_LOG</text>
+<text x="730" y="2625" class="net" text-anchor="start">K_TXD</text>
+<circle cx="595" cy="2631" r="2.8" class="dot"/>
+<circle cx="725" cy="2631" r="2.8" class="dot"/>
+<path d="M595 2631 L637 2631" class="wire"/>
+<path d="M683 2631 L725 2631" class="wire"/>
+<rect x="637" y="2624" width="46" height="14" rx="0" class="symbol"/>
+<text x="250" y="2666" class="part" text-anchor="middle">JP9  TX link · OPEN</text>
+<text x="180" y="2683" class="net" text-anchor="end">K_TX</text>
+<text x="320" y="2683" class="net" text-anchor="start">K_TXD</text>
+<circle cx="185" cy="2689" r="2.8" class="dot"/>
+<circle cx="315" cy="2689" r="2.8" class="dot"/>
+<path d="M185 2689 L227 2689" class="wire"/>
+<path d="M273 2689 L315 2689" class="wire"/>
+<path d="M227 2689 L237 2689" class="wire"/>
+<path d="M263 2689 L273 2689" class="wire"/>
+<circle cx="237" cy="2689" r="3" class="symbol"/><circle cx="263" cy="2689" r="3" class="symbol"/>
+<path d="M237 2687 L258 2677" class="wire"/>
+<text x="660" y="2666" class="part" text-anchor="middle">JP10  bus link · OPEN</text>
+<text x="590" y="2683" class="net" text-anchor="end">K_BUS</text>
+<text x="730" y="2683" class="net" text-anchor="start">A3_CAND</text>
+<circle cx="595" cy="2689" r="2.8" class="dot"/>
+<circle cx="725" cy="2689" r="2.8" class="dot"/>
+<path d="M595 2689 L637 2689" class="wire"/>
+<path d="M683 2689 L725 2689" class="wire"/>
+<path d="M637 2689 L647 2689" class="wire"/>
+<path d="M673 2689 L683 2689" class="wire"/>
+<circle cx="647" cy="2689" r="3" class="symbol"/><circle cx="673" cy="2689" r="3" class="symbol"/>
+<path d="M647 2687 L668 2677" class="wire"/>
+<text x="250" y="2724" class="part" text-anchor="middle">R23  510 Ω / 1 W · DNP / ADD</text>
+<text x="180" y="2741" class="net" text-anchor="end">12V_SW</text>
+<text x="320" y="2741" class="net" text-anchor="start">K_BUS</text>
+<circle cx="185" cy="2747" r="2.8" class="dot"/>
+<circle cx="315" cy="2747" r="2.8" class="dot"/>
+<path d="M185 2747 L227 2747" class="wire"/>
+<path d="M273 2747 L315 2747" class="wire"/>
+<rect x="227" y="2740" width="46" height="14" rx="0" class="symbol"/>
+<text x="50" y="2784" class="note" text-anchor="start">• VCC=3.3 V per ST electrical range; VS is separately protected 12 V. RX pull-up internal.</text>
+<text x="50" y="2806" class="note" text-anchor="start">• Unused LI held low, LO unconnected. TX idle high; do not enable diagnostic TX at reset.</text>
+<text x="50" y="2828" class="note" text-anchor="start">• R23 represents tester pull-up provision only; verify total bus loading and dissipation first.</text>
+<text x="50" y="2850" class="note" text-anchor="start">• Never fit R23 or close JP9/JP10 without testing off-state and external tester coexistence.</text>
+<text x="50" y="2872" class="note" text-anchor="start">• Do not use this for ECU coding, flashing, DTC clearing, actuation or safety-system control.</text>
+<rect x="910" y="2313" width="860" height="670" rx="8" class="panel"/>
+<text x="930" y="2343" class="sect" text-anchor="start">06 / Vehicle connectors and installation boundary</text>
+<text x="930" y="2366" class="sub" text-anchor="start">Candidate pinouts • verify actual radio and cluster before any installation</text>
+<rect x="1190" y="2383" width="280" height="140" rx="5" class="chip"/>
+<text x="1330" y="2403" class="chiptitle" text-anchor="middle">J1  Blue Mini-ISO C3 · CDC</text>
+<path d="M1190 2423 L1125 2423" class="wire"/>
+<circle cx="1125" cy="2423" r="2.8" class="dot"/>
+<text x="1199" y="2427" class="pin" text-anchor="start">C13  data to MCD</text>
+<text x="1119" y="2417" class="net" text-anchor="end">C13_CAND</text>
+<path d="M1190 2448 L1125 2448" class="wire"/>
+<circle cx="1125" cy="2448" r="2.8" class="dot"/>
+<text x="1199" y="2452" class="pin" text-anchor="start">C14  data from MCD</text>
+<text x="1119" y="2442" class="net" text-anchor="end">C14_CAND</text>
+<path d="M1190 2473 L1125 2473" class="wire"/>
+<circle cx="1125" cy="2473" r="2.8" class="dot"/>
+<text x="1199" y="2477" class="pin" text-anchor="start">C15  clock to MCD</text>
+<text x="1119" y="2467" class="net" text-anchor="end">C15_CAND</text>
+<path d="M1190 2498 L1125 2498" class="wire"/>
+<circle cx="1125" cy="2498" r="2.8" class="dot"/>
+<text x="1199" y="2502" class="pin" text-anchor="start">C16  CDC supply?</text>
+<text x="1119" y="2492" class="net" text-anchor="end">C16_CAND</text>
+<path d="M1470 2423 L1535 2423" class="wire"/>
+<circle cx="1535" cy="2423" r="2.8" class="dot"/>
+<text x="1461" y="2427" class="pin" text-anchor="end">C17  enable?</text>
+<text x="1541" y="2417" class="net" text-anchor="start">C17_CAND</text>
+<path d="M1470 2448 L1535 2448" class="wire"/>
+<circle cx="1535" cy="2448" r="2.8" class="dot"/>
+<text x="1461" y="2452" class="pin" text-anchor="end">C18  audio reference</text>
+<text x="1541" y="2442" class="net" text-anchor="start">GND</text>
+<path d="M1470 2473 L1535 2473" class="wire"/>
+<circle cx="1535" cy="2473" r="2.8" class="dot"/>
+<text x="1461" y="2477" class="pin" text-anchor="end">C19  audio L</text>
+<text x="1541" y="2467" class="net" text-anchor="start">AUDIO_L</text>
+<path d="M1470 2498 L1535 2498" class="wire"/>
+<circle cx="1535" cy="2498" r="2.8" class="dot"/>
+<text x="1461" y="2502" class="pin" text-anchor="end">C20  audio R</text>
+<text x="1541" y="2492" class="net" text-anchor="start">AUDIO_R</text>
+<rect x="1190" y="2540" width="280" height="65" rx="5" class="chip"/>
+<text x="1330" y="2560" class="chiptitle" text-anchor="middle">J2  Black ISO A · parallel branch</text>
+<path d="M1190 2580 L1125 2580" class="wire"/>
+<circle cx="1125" cy="2580" r="2.8" class="dot"/>
+<text x="1199" y="2584" class="pin" text-anchor="start">A3  K-Line?</text>
+<text x="1119" y="2574" class="net" text-anchor="end">A3_CAND</text>
+<path d="M1470 2580 L1535 2580" class="wire"/>
+<circle cx="1535" cy="2580" r="2.8" class="dot"/>
+<text x="1461" y="2584" class="pin" text-anchor="end">A8  power ground</text>
+<text x="1541" y="2574" class="net" text-anchor="start">GND</text>
+<rect x="1190" y="2622" width="280" height="65" rx="5" class="chip"/>
+<text x="1330" y="2642" class="chiptitle" text-anchor="middle">J3  Red T10 · parallel branch</text>
+<path d="M1190 2662 L1125 2662" class="wire"/>
+<circle cx="1125" cy="2662" r="2.8" class="dot"/>
+<text x="1199" y="2666" class="pin" text-anchor="start">T10/3  CAN-L?</text>
+<text x="1119" y="2656" class="net" text-anchor="end">T10_3_CAND</text>
+<path d="M1470 2662 L1535 2662" class="wire"/>
+<circle cx="1535" cy="2662" r="2.8" class="dot"/>
+<text x="1461" y="2666" class="pin" text-anchor="end">T10/5  CAN-H?</text>
+<text x="1541" y="2656" class="net" text-anchor="start">T10_5_CAND</text>
+<rect x="1190" y="2704" width="280" height="90" rx="5" class="chip"/>
+<text x="1330" y="2724" class="chiptitle" text-anchor="middle">J4  Green Mini-ISO C2 · 3LB reserve</text>
+<path d="M1190 2744 L1125 2744" class="wire"/>
+<circle cx="1125" cy="2744" r="2.8" class="dot"/>
+<text x="1199" y="2748" class="pin" text-anchor="start">C8  clock?</text>
+<text x="1119" y="2738" class="net" text-anchor="end">3LB_8</text>
+<path d="M1190 2769 L1125 2769" class="wire"/>
+<circle cx="1125" cy="2769" r="2.8" class="dot"/>
+<text x="1199" y="2773" class="pin" text-anchor="start">C9  data?</text>
+<text x="1119" y="2763" class="net" text-anchor="end">3LB_9</text>
+<path d="M1470 2744 L1535 2744" class="wire"/>
+<circle cx="1535" cy="2744" r="2.8" class="dot"/>
+<text x="1461" y="2748" class="pin" text-anchor="end">C10  enable?</text>
+<text x="1541" y="2738" class="net" text-anchor="start">3LB_10</text>
+<text x="930" y="2823" class="note" text-anchor="start">• J4 is intentionally isolated: 3LB signals have no assigned GPIO or direct connection.</text>
+<text x="930" y="2845" class="note" text-anchor="start">• No factory wire cutting. Use short twisted CAN pair, suitable taps and shielded audio.</text>
+<text x="930" y="2867" class="note" text-anchor="start">• Power return at A8; audio reference at C18. Connect grounds locally; verify noise/loops.</text>
+<text x="930" y="2889" class="note" text-anchor="start">• All JP links are bench test links, not a released vehicle harness. Use physical disconnects.</text>
+<text x="930" y="2911" class="note" text-anchor="start">• NC = leave unconnected. DNP = do not populate. ADD = not in original procurement BOM.</text>
+<text x="930" y="2933" class="note" text-anchor="start">• Same net label means electrical connection across all sheets; unlike labels do not connect.</text>
+<text x="30" y="3040" class="warning" text-anchor="start">BENCH REVIEW ONLY — candidate connector pins, automotive protection, module markings, bus termination and off-state behavior remain unverified.</text>
+</svg>

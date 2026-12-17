@@ -1,5 +1,7 @@
 # A0-W1 — provisional placement and wiring
 
+**Superseded drawing revision:** see [A0-W2](../A0-W2/README.md) for the current orthogonal wiring layout. This directory is retained for historical reference.
+
 This directory preserves the 144 connection records from the A0-W1 drawing package and provides SVG views regenerated directly from those endpoint coordinates. These SVGs are **coordinate-derived views**, not byte-identical copies of the original local PNG/SVG artwork; outlines are approximate. No electrical change or validation is implied. The original 20-file ZIP is available in the project conversation.
 
 **Do not connect to a vehicle until validated.** DNP entries are not to be fitted yet. See [A0 electrical notes](../../schematics/rev-A0.md), [validation gates](../../../docs/validation.md), and the [Hungarian assembly notes](OLVASS_EL.md).

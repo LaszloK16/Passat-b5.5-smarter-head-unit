@@ -1,0 +1,145 @@
+﻿Azonosító;Funkció;Net;Honnan;Oszlop;Sor;Hová;Oszlop;Sor;Állapot
+W001;power;12V_PROT;Q1.S;13;7;D2.K;14;9;A0 előzetes – ellenőrizendő
+W002;power;12V_PROT;D2.K;14;9;D3.K;13;11;A0 előzetes – ellenőrizendő
+W003;power;12V_PROT;D3.K;13;11;C2.1;12;13;A0 előzetes – ellenőrizendő
+W004;power;12V_PROT;Q1.S;13;7;D1.K;7;8;A0 előzetes – ellenőrizendő
+W005;power;12V_PROT;D1.K;7;8;C1.+;3;12;A0 előzetes – ellenőrizendő
+W006;power;12V_PROT;C1.+;3;12;R1.1;2;16;A0 előzetes – ellenőrizendő
+W007;power;12V_SW;Q1.D;12;7;U1.IN+;6;21;A0 előzetes – ellenőrizendő
+W008;power;12V_SW;U1.IN+;6;21;R14.1;10;27;A0 előzetes – ellenőrizendő
+W009;power;12V_SW;R14.1;10;27;C18.+;18;37;A0 előzetes – ellenőrizendő
+W010;power;12V_SW;C18.+;18;37;C17.1;23;33;A0 előzetes – ellenőrizendő
+W011;power;12V_SW;C17.1;23;33;U7.7;23;28;A0 előzetes – ellenőrizendő
+W012;power;3V3_AUDIO;U3.OUT;35;31;C10.1;37;31;A0 előzetes – ellenőrizendő
+W013;power;3V3_AUDIO;U3.OUT;35;31;U4.VCC;28;33;A0 előzetes – ellenőrizendő
+W014;power;3V3_AUDIO;U4.VCC;28;33;C9.+;28;30;DNP – ne kösd be
+W015;power;3V3_LOG;U2.3V3;26;16;C11.1;25;24;A0 előzetes – ellenőrizendő
+W016;power;3V3_LOG;C11.1;25;24;U7.3;17;29;A0 előzetes – ellenőrizendő
+W017;power;3V3_LOG;U7.3;17;29;R22.1;17;33;A0 előzetes – ellenőrizendő
+W018;power;3V3_LOG;U7.3;17;29;R15.1;10;29;A0 előzetes – ellenőrizendő
+W019;power;3V3_LOG;R15.1;10;29;R16.1;10;31;A0 előzetes – ellenőrizendő
+W020;power;3V3_LOG;R16.1;10;31;R17.1;10;33;A0 előzetes – ellenőrizendő
+W021;power;3V3_LOG;R22.1;17;33;C19.1;23;37;A0 előzetes – ellenőrizendő
+W022;power;3V3_LOG;U2.3V3;26;16;D5.K;39;21;DNP – ne kösd be
+W023;power;5V_FILT;L1.2;35;24;C7.+;37;25;A0 előzetes – ellenőrizendő
+W024;power;5V_FILT;C7.+;37;25;C8.1;37;28;A0 előzetes – ellenőrizendő
+W025;power;5V_FILT;C8.1;37;28;U3.IN;31;31;A0 előzetes – ellenőrizendő
+W026;power;5V_SYS;U1.OUT+;14;21;C3.+;17;21;A0 előzetes – ellenőrizendő
+W027;power;5V_SYS;C3.+;17;21;C4.1;21;20;A0 előzetes – ellenőrizendő
+W028;power;5V_SYS;C4.1;21;20;C6.1;21;22;A0 előzetes – ellenőrizendő
+W029;power;5V_SYS;C4.1;21;20;C12.+;24;21;A0 előzetes – ellenőrizendő
+W030;power;5V_SYS;C3.+;17;21;U2.5V;16;16;A0 előzetes – ellenőrizendő
+W031;power;5V_SYS;C12.+;24;21;C5.+;28;25;A0 előzetes – ellenőrizendő
+W032;power;5V_SYS;C5.+;28;25;L1.1;31;24;A0 előzetes – ellenőrizendő
+W033;power;5V_SYS;U1.OUT+;14;21;C16.+;3;24;A0 előzetes – ellenőrizendő
+W034;power;5V_SYS;C16.+;3;24;U6.10;8;32;A0 előzetes – ellenőrizendő
+W035;power;5V_SYS;U6.10;8;32;C15.1;7;36;A0 előzetes – ellenőrizendő
+W036;power;5V_SYS;C12.+;24;21;R5.1;29;9;A0 előzetes – ellenőrizendő
+W037;power;5V_SYS;R5.1;29;9;U5.14;30;3;A0 előzetes – ellenőrizendő
+W038;power;5V_SYS;U5.14;30;3;U5.13;31;3;A0 előzetes – ellenőrizendő
+W039;power;5V_SYS;U5.13;31;3;U5.10;34;3;A0 előzetes – ellenőrizendő
+W040;power;5V_SYS;U5.10;34;3;C13.1;38;7;A0 előzetes – ellenőrizendő
+W041;audio;AUDIO_L;U4.L;37;39;PAD.AUDIO_L;39;39;A0 előzetes – ellenőrizendő
+W042;audio;AUDIO_R;U4.R;38;39;PAD.AUDIO_R;39;38;A0 előzetes – ellenőrizendő
+W043;power;CAN_BAT;U6.14;8;28;R14.2;14;27;A0 előzetes – ellenőrizendő
+W044;power;CAN_BAT;U6.14;8;28;U6.7;2;34;A0 előzetes – ellenőrizendő
+W045;can;CAN_EN;U2.GPIO32;16;7;R18.1;10;35;A0 előzetes – ellenőrizendő
+W046;can;CAN_EN;R18.1;10;35;U6.6;2;33;A0 előzetes – ellenőrizendő
+W047;can;CAN_ERR;U2.GPIO34;16;5;R16.2;14;31;A0 előzetes – ellenőrizendő
+W048;can;CAN_ERR;R16.2;14;31;U6.4;2;31;A0 előzetes – ellenőrizendő
+W049;can;CAN_H;U6.11;8;31;PAD.CAN_H;11;39;A0 előzetes – ellenőrizendő
+W050;can;CAN_H;U6.11;8;31;R20.2;6;36;DNP – ne kösd be
+W051;can;CAN_H;PAD.CAN_H;11;39;D6.IO1;7;39;DNP – ne kösd be
+W052;can;CAN_L;U6.12;8;30;PAD.CAN_L;13;39;A0 előzetes – ellenőrizendő
+W053;can;CAN_L;PAD.CAN_L;13;39;R21.2;6;38;DNP – ne kösd be
+W054;can;CAN_L;PAD.CAN_L;13;39;D6.IO2;9;39;DNP – ne kösd be
+W055;can;CAN_RTH;U6.8;8;34;R20.1;2;36;DNP – ne kösd be
+W056;can;CAN_RTL;U6.9;8;33;R21.1;2;38;DNP – ne kösd be
+W057;can;CAN_RX;U2.GPIO17;26;10;R15.2;14;29;A0 előzetes – ellenőrizendő
+W058;can;CAN_RX;R15.2;14;29;U6.3;2;30;A0 előzetes – ellenőrizendő
+W059;can;CAN_STB;U2.GPIO33;16;8;U6.5;2;32;A0 előzetes – ellenőrizendő
+W060;can;CAN_STB;U6.5;2;32;R19.1;10;37;A0 előzetes – ellenőrizendő
+W061;can;CAN_TX;U2.GPIO16;26;11;PAD.CAN_TX_A;16;25;A0 előzetes – ellenőrizendő
+W062;can;CAN_TXD;U6.2;2;29;R17.2;14;33;A0 előzetes – ellenőrizendő
+W063;can;CAN_TXD;R17.2;14;33;PAD.CAN_TX_B;15;26;A0 előzetes – ellenőrizendő
+W064;cdc;CDC_CLK;U2.GPIO21;26;6;U5.5;34;7;A0 előzetes – ellenőrizendő
+W065;cdc;CDC_CLK;U5.5;34;7;R9.1;29;15;A0 előzetes – ellenőrizendő
+W066;cdc;CDC_CLK_BUF;U5.6;35;7;R11.1;35;17;A0 előzetes – ellenőrizendő
+W067;cdc;CDC_CLK_OUT;R11.2;39;17;PAD.CDC_CLK;39;24;A0 előzetes – ellenőrizendő
+W068;cdc;CDC_DATA_BUF;U5.3;32;7;R10.1;35;15;A0 előzetes – ellenőrizendő
+W069;cdc;CDC_DATA_OUT;R10.2;39;15;PAD.CDC_DATA;39;23;A0 előzetes – ellenőrizendő
+W070;cdc;CDC_EN;U2.GPIO18;26;8;R6.1;35;9;A0 előzetes – ellenőrizendő
+W071;cdc;CDC_IN;R12.1;29;17;PAD.CDC_IN;39;12;A0 előzetes – ellenőrizendő
+W072;cdc;CDC_OE_N;U5.1;30;7;U5.4;33;7;A0 előzetes – ellenőrizendő
+W073;cdc;CDC_OE_N;U5.4;33;7;R5.2;33;9;A0 előzetes – ellenőrizendő
+W074;cdc;CDC_OE_N;R5.2;33;9;Q3.C;38;13;A0 előzetes – ellenőrizendő
+W075;cdc;CDC_RX;U2.GPIO19;26;7;R12.2;33;17;A0 előzetes – ellenőrizendő
+W076;cdc;CDC_RX;R12.2;33;17;R13.1;29;19;A0 előzetes – ellenőrizendő
+W077;cdc;CDC_RX;R12.2;33;17;D4.K;39;19;DNP – ne kösd be
+W078;cdc;CDC_RX;R12.2;33;17;D5.A;35;21;DNP – ne kösd be
+W079;cdc;CDC_TX;U2.GPIO23;26;2;U5.2;31;7;A0 előzetes – ellenőrizendő
+W080;cdc;CDC_TX;U5.2;31;7;R8.1;29;13;A0 előzetes – ellenőrizendő
+W081;power;ENABLE12;R3.1;10;19;PAD.ENABLE12;1;20;A0 előzetes – ellenőrizendő
+W082;power;FUSED;F1.2;9;6;D1.A;2;8;A0 előzetes – ellenőrizendő
+W083;gnd;GND;D2.A;9;9;C1.-;5;12;A0 előzetes – ellenőrizendő
+W084;gnd;GND;C1.-;5;12;Q2.E;8;15;A0 előzetes – ellenőrizendő
+W085;gnd;GND;Q2.E;8;15;R4.2;6;18;A0 előzetes – ellenőrizendő
+W086;gnd;GND;Q2.E;8;15;C2.2;13;13;A0 előzetes – ellenőrizendő
+W087;gnd;GND;C2.2;13;13;U2.GND_L;16;15;A0 előzetes – ellenőrizendő
+W088;gnd;GND;R4.2;6;18;PAD.GND;1;21;A0 előzetes – ellenőrizendő
+W089;gnd;GND;PAD.GND;1;21;C16.-;4;24;A0 előzetes – ellenőrizendő
+W090;gnd;GND;C16.-;4;24;U1.IN−;6;25;A0 előzetes – ellenőrizendő
+W091;gnd;GND;U1.IN−;6;25;U6.13;8;29;A0 előzetes – ellenőrizendő
+W092;gnd;GND;U2.GND_L;16;15;C3.-;19;21;A0 előzetes – ellenőrizendő
+W093;gnd;GND;C3.-;19;21;C4.2;22;20;A0 előzetes – ellenőrizendő
+W094;gnd;GND;C4.2;22;20;C6.2;22;22;A0 előzetes – ellenőrizendő
+W095;gnd;GND;C4.2;22;20;C12.-;25;21;A0 előzetes – ellenőrizendő
+W096;gnd;GND;C12.-;25;21;C11.2;26;24;A0 előzetes – ellenőrizendő
+W097;gnd;GND;C11.2;26;24;C5.-;29;25;A0 előzetes – ellenőrizendő
+W098;gnd;GND;C11.2;26;24;U7.8;23;27;A0 előzetes – ellenőrizendő
+W099;gnd;GND;U7.8;23;27;U7.5;23;30;A0 előzetes – ellenőrizendő
+W100;gnd;GND;U7.5;23;30;C17.2;24;33;A0 előzetes – ellenőrizendő
+W101;gnd;GND;C17.2;24;33;C19.2;24;37;A0 előzetes – ellenőrizendő
+W102;gnd;GND;C19.2;24;37;C18.-;20;37;A0 előzetes – ellenőrizendő
+W103;gnd;GND;C17.2;24;33;U4.GND;29;33;A0 előzetes – ellenőrizendő
+W104;gnd;GND;U4.GND;29;33;U4.SCK;33;33;A0 előzetes – ellenőrizendő
+W105;gnd;GND;U4.SCK;33;33;U3.GND;33;31;A0 előzetes – ellenőrizendő
+W106;gnd;GND;U3.GND;33;31;C10.2;38;31;A0 előzetes – ellenőrizendő
+W107;gnd;GND;C10.2;38;31;C8.2;38;28;A0 előzetes – ellenőrizendő
+W108;gnd;GND;C8.2;38;28;C7.-;38;25;A0 előzetes – ellenőrizendő
+W109;gnd;GND;C18.-;20;37;R19.2;14;37;A0 előzetes – ellenőrizendő
+W110;gnd;GND;R19.2;14;37;R18.2;14;35;A0 előzetes – ellenőrizendő
+W111;gnd;GND;C12.-;25;21;U2.GND_R;26;15;A0 előzetes – ellenőrizendő
+W112;gnd;GND;R19.2;14;37;C15.2;8;36;A0 előzetes – ellenőrizendő
+W113;gnd;GND;U4.SCK;33;33;PAD.AUDIO_GND;35;39;A0 előzetes – ellenőrizendő
+W114;gnd;GND;PAD.AUDIO_GND;35;39;U4.AGND;36;39;A0 előzetes – ellenőrizendő
+W115;gnd;GND;C3.-;19;21;U1.OUT−;14;25;A0 előzetes – ellenőrizendő
+W116;gnd;GND;U2.GND_R;26;15;R9.2;33;15;A0 előzetes – ellenőrizendő
+W117;gnd;GND;R9.2;33;15;R8.2;33;13;A0 előzetes – ellenőrizendő
+W118;gnd;GND;R8.2;33;13;R7.2;33;11;A0 előzetes – ellenőrizendő
+W119;gnd;GND;R8.2;33;13;Q3.E;36;13;A0 előzetes – ellenőrizendő
+W120;gnd;GND;R9.2;33;15;R13.2;33;19;A0 előzetes – ellenőrizendő
+W121;gnd;GND;R7.2;33;11;U5.7;36;7;A0 előzetes – ellenőrizendő
+W122;gnd;GND;U5.7;36;7;C13.2;39;7;A0 előzetes – ellenőrizendő
+W123;gnd;GND;U5.7;36;7;U5.9;35;3;A0 előzetes – ellenőrizendő
+W124;gnd;GND;U5.9;35;3;U5.12;32;3;A0 előzetes – ellenőrizendő
+W125;gnd;GND;R13.2;33;19;D4.A;35;19;DNP – ne kösd be
+W126;gnd;GND;C15.2;8;36;D6.GND;8;37;DNP – ne kösd be
+W127;gnd;GND;U4.GND;29;33;C9.-;29;30;DNP – ne kösd be
+W128;audio;I2S_BCK;U2.GPIO26;16;10;U4.BCK;32;33;A0 előzetes – ellenőrizendő
+W129;audio;I2S_DATA;U2.GPIO22;26;3;U4.DIN;31;33;A0 előzetes – ellenőrizendő
+W130;audio;I2S_LR;U2.GPIO25;16;9;U4.LCK;30;33;A0 előzetes – ellenőrizendő
+W131;kline;K_BUS;U7.6;23;29;PAD.K_BUS;22;39;A0 előzetes – ellenőrizendő
+W132;kline;K_RX;U2.GPIO35;16;6;U7.1;17;27;A0 előzetes – ellenőrizendő
+W133;kline;K_TX;U2.GPIO27;16;11;PAD.K_TX_A;15;38;A0 előzetes – ellenőrizendő
+W134;kline;K_TXD;U7.4;17;30;R22.2;21;33;A0 előzetes – ellenőrizendő
+W135;kline;K_TXD;R22.2;21;33;PAD.K_TX_B;21;39;A0 előzetes – ellenőrizendő
+W136;cdc;OE_BASE;R6.2;39;9;Q3.B;37;13;A0 előzetes – ellenőrizendő
+W137;cdc;OE_BASE;Q3.B;37;13;R7.1;29;11;A0 előzetes – ellenőrizendő
+W138;power;P_BASE;Q2.B;9;15;R3.2;14;19;A0 előzetes – ellenőrizendő
+W139;power;P_BASE;Q2.B;9;15;R4.1;2;18;A0 előzetes – ellenőrizendő
+W140;power;P_GATE;Q1.G;11;7;D3.A;8;11;A0 előzetes – ellenőrizendő
+W141;power;P_GATE;D3.A;8;11;R1.2;6;16;A0 előzetes – ellenőrizendő
+W142;power;P_GATE;R1.2;6;16;R2.1;10;17;A0 előzetes – ellenőrizendő
+W143;power;P_SINK;Q2.C;10;15;R2.2;14;17;A0 előzetes – ellenőrizendő
+W144;power;VIN12;F1.1;2;6;PAD.VIN12;1;2;A0 előzetes – ellenőrizendő

@@ -1,0 +1,9 @@
+{
+  "wire_count": 144,
+  "unique_endpoints_all": 206,
+  "no_duplicate_pad_coordinates": true,
+  "orthogonal": true,
+  "no_foreign_pad_crossing": true,
+  "no_collinear_overlap_different_nets": true,
+  "optional_wire_count": 13
+}

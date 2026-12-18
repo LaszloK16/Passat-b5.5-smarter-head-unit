@@ -19,6 +19,8 @@ No firmware is committed yet; no hardware milestone is considered tested. Priori
 
 ## Optional companion-app Easter eggs (future backlog)
 
+- [ ] **Tism Mode:** owner-proposed name for the companion app's optional master toggle that reveals and enables the Easter egg feature settings. Default OFF; turning it OFF disables all novelty triggers, sounds, display messages and achievements without affecting ordinary retrofit operation. Individual features remain independently configurable. Safety, privacy and permission gates always apply, regardless of this setting. The label is intentionally irreverent and may be revisited before a public release if desired.
+
 Deliberately playful, community-facing features built on the validated read-only telemetry, audio and display interfaces. These are optional, disabled by default, and must not delay the core retrofit milestones. No new vehicle control functions or physical pedal modifications are needed or permitted for this feature set.
 
 - [ ] **Vehicle Screenshot:** recognize a deliberate simultaneous brake-and-accelerator press, once per gesture, only with ignition on, engine stopped, vehicle stationary and verified fresh pedal/speed/RPM readings. If any prerequisite is unavailable or stale, do nothing. Debounce, rate-limit and rearm only after pedal release; emit an authenticated companion-app event, never a vehicle-control command.

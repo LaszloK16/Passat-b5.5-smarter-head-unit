@@ -16,3 +16,18 @@
 - [ ] Vehicle integration, audio/noise/thermal/current tests, enclosure and release documentation.
 
 No firmware is committed yet; no hardware milestone is considered tested. Prioritize audio/CDC before optional bus features.
+
+## Optional companion-app Easter eggs (future backlog)
+
+Deliberately playful, community-facing features built on the validated read-only telemetry, audio and display interfaces. These are optional, disabled by default, and must not delay the core retrofit milestones. No new vehicle control functions or physical pedal modifications are needed or permitted for this feature set.
+
+- [ ] **Vehicle Screenshot:** recognize a deliberate simultaneous brake-and-accelerator press, once per gesture, only with ignition on, engine stopped, vehicle stationary and verified fresh pedal/speed/RPM readings. If any prerequisite is unavailable or stale, do nothing. Debounce, rate-limit and rearm only after pedal release; emit an authenticated companion-app event, never a vehicle-control command.
+  - Save a rendered vehicle snapshot (available gauges, odometer, timestamp, current display/audio metadata) as a PNG in the phone's gallery, optionally in a dedicated Passat Screenshots album.
+  - Optionally save the actual phone screen as a separate image only during an explicitly authorized Android screen-capture session; do not bypass OS permissions or protected content.
+  - Provide a distinctive camera shutter sound via the phone or existing audio path and an optional brief screenshot-saved status on the validated display interface. Make success feedback conditional on capture actually succeeding.
+- [ ] **Achievements:** opt-in local achievement system based on verified vehicle data (e.g. Just Broken In at 300,000 km, This Car Takes Screenshots, Cold Start Enjoyer below -10 °C, Still Running at the vehicle's 25th anniversary). Do not encourage unsafe driving or unnecessary engine operation.
+- [ ] **Save Game:** locally save the parking location and optional trip summary, with user consent and location permission.
+- [ ] **Other playful UI:** optional startup sound, diesel.exe startup message, uptime, Task Manager-style ESP32 diagnostics, patch notes and prestige milestones. Use original, appropriately licensed or user-supplied audio, not bundled proprietary sound assets.
+- [ ] **Check Wallet:** optional humorous companion-app notification for a verified low-fuel condition; never replace or obscure the original warning.
+
+Keep image generation, achievement history and other nonessential processing on the companion device where practical. Respect OS permissions, privacy and offline operation. Never interfere with vehicle safety functions, factory warnings or audio/navigation priorities. Restrict novelty display/sound interactions to appropriate stationary conditions; suppress or defer distracting feedback while driving. All features are proposals, dependent on validated interfaces and available data, not current functionality.
